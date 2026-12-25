@@ -1,75 +1,9 @@
 {
-  "4414553099667": {
-    "hash": "a5fddd1f780adbcfd76958c1cf164bd4ce08b444232117ce9e07a34333bdb03e",
-    "slug": "graphql-api-tutorial-pair-and-assign-content-to-screen",
-    "title": "GraphQL API Tutorial: Pair and Assign Content to Screen",
-    "updated_at": "2026-12-18T17:38:45Z"
-  },
-  "28295074995859": {
-    "hash": "1a684431d35b82bc5795b7a4ee665726fd387e355a63c4a264ef8bc5bf60fdb7",
-    "slug": "how-to-manage-and-edit-your-playlist-settings",
-    "title": "How to Manage and Edit Your Playlist Settings",
-    "updated_at": "2026-12-23T01:43:13Z"
-  },
-  "4404827608467": {
-    "hash": "596b926d54533e6f41ed062e0db9f7ba0bdf428b9e635e080ee36893f5778aef",
-    "slug": "how-to-unpin-optisigns-app-on-your-managed-android-stick-player",
-    "title": "How to \"unpin\" OptiSigns app on your Managed Android Stick Player",
-    "updated_at": "2026-12-17T20:44:08Z"
-  },
-  "4404608957075": {
-    "hash": "e413fa6996f7f00a8ecb94173803444cf2c5631766031cfde154607998f1848a",
-    "slug": "how-to-delete-your-account-from-optisigns",
-    "title": "How to Delete Your Account from OptiSigns",
-    "updated_at": "2026-12-17T20:44:07Z"
-  },
-  "6091289267475": {
-    "hash": "eac8f050542d7a257de36be8816e2376473541b8b936ce7dc2087f12f7380d0e",
-    "slug": "how-to-use-the-matterport-app",
-    "title": "How to Use the Matterport App",
-    "updated_at": "2026-12-18T19:38:29Z"
-  },
   "360060919453": {
     "hash": "572e49c595497b274b9ce0db786b0521ec79ca2fdc89328a53ab6902badbcc23",
     "slug": "how-to-use-the-zendesk-app",
     "title": "How to Use the Zendesk App",
     "updated_at": "2026-12-18T19:36:50Z"
-  },
-  "4403332894867": {
-    "hash": "56afa007ee65fc19f97f386f4e0de8503e6d660c4abd0f26e005925e22ed08a5",
-    "slug": "setting-up-audit-logging",
-    "title": "Setting Up Audit Logging",
-    "updated_at": "2026-12-17T20:44:06Z"
-  },
-  "360016990233": {
-    "hash": "2cf94c6be239e9166f9d14211056101cb372a925cdafc03a274cc2ff7b54efe4",
-    "slug": "multi-users-invite-your-team-members-to-your-account",
-    "title": "Multi-users: Invite your team members to your account",
-    "updated_at": "2026-12-17T20:43:49Z"
-  },
-  "360056655633": {
-    "hash": "f4143bfa60c7e5c8cad50e6627036d20cc336adef0b1ad5f59341b34f1ac5349",
-    "slug": "how-to-change-time-zone-on-your-raspberry-pi-device",
-    "title": "How to Change Time Zone on Your Raspberry Pi device",
-    "updated_at": "2026-12-17T20:43:49Z"
-  },
-  "360061576673": {
-    "hash": "557096ff12e22929f89f5375281e11f0eb95fa425c100715f16a991d1757388a",
-    "slug": "advanced-enforce-sso-login-for-your-account",
-    "title": "Advanced: Enforce SSO login for your account",
-    "updated_at": "2026-12-17T20:43:50Z"
-  },
-  "360046859534": {
-    "hash": "1f1a890a8e81c7210979671257c50fccded1466cfba8e709f14f71d88babadf0",
-    "slug": "how-to-use-the-twitch-app",
-    "title": "How to Use the Twitch App",
-    "updated_at": "2026-12-18T19:35:06Z"
-  },
-  "8099928867475": {
-    "hash": "8eb7ecae63d5bcb68e42f165bdca2d004f9fc3ac3d870ebf9cb731611cb6264f",
-    "slug": "how-to-get-the-mac-address-on-your-media-player",
-    "title": "How to get the MAC Address on your media player",
-    "updated_at": "2026-12-17T20:44:09Z"
   },
   "360046356113": {
     "hash": "e42e593e4e117392861b7c36702d5b7e06fa0b5efc0896650aaa69566df7502e",
@@ -77,11 +11,17 @@
     "title": "Advanced Security: Managing User Roles",
     "updated_at": "2026-12-18T17:07:20Z"
   },
-  "4403015887763": {
-    "hash": "b8f7f51310917e0371b71cfa5b5affd260c66c3beece202cc1eafc40664cf837",
-    "slug": "how-to-moderate-your-social-media-feeds",
-    "title": "How to Moderate Your Social Media Feeds",
+  "4403332894867": {
+    "hash": "56afa007ee65fc19f97f386f4e0de8503e6d660c4abd0f26e005925e22ed08a5",
+    "slug": "setting-up-audit-logging",
+    "title": "Setting Up Audit Logging",
     "updated_at": "2026-12-17T20:44:06Z"
+  },
+  "4404827608467": {
+    "hash": "596b926d54533e6f41ed062e0db9f7ba0bdf428b9e635e080ee36893f5778aef",
+    "slug": "how-to-unpin-optisigns-app-on-your-managed-android-stick-player",
+    "title": "How to \"unpin\" OptiSigns app on your Managed Android Stick Player",
+    "updated_at": "2026-12-17T20:44:08Z"
   },
   "360049159814": {
     "hash": "0e738162c3835e7f24dcfbdc8062257c7dc50bfae7e1c8f1545d4d93562d8d63",
@@ -89,17 +29,47 @@
     "title": "How to Use the Walls.io App",
     "updated_at": "2026-12-18T19:33:22Z"
   },
-  "15268811715347": {
-    "hash": "d3b279adf5f45cd729f8642f1bcb8cb67a505f2c3c802a91c5d82807a6cfa191",
-    "slug": "cannot-find-the-optisigns-app-on-your-samsung-smart-tv",
-    "title": "Cannot find the OptiSigns app on Your Samsung Smart TV",
-    "updated_at": "2026-12-17T20:43:41Z"
+  "6091289267475": {
+    "hash": "eac8f050542d7a257de36be8816e2376473541b8b936ce7dc2087f12f7380d0e",
+    "slug": "how-to-use-the-matterport-app",
+    "title": "How to Use the Matterport App",
+    "updated_at": "2026-12-18T19:38:29Z"
   },
-  "20750060900883": {
-    "hash": "7eddbfd5b30142e4696c89ef60d57066f78b824776e9c9f31c1f4f6037cee215",
-    "slug": "your-facebook-page-doesnt-show-in-the-dropdown-list",
-    "title": "Your Facebook Page Doesn't Show in The Dropdown List",
-    "updated_at": "2026-12-17T20:43:43Z"
+  "4404608957075": {
+    "hash": "e413fa6996f7f00a8ecb94173803444cf2c5631766031cfde154607998f1848a",
+    "slug": "how-to-delete-your-account-from-optisigns",
+    "title": "How to Delete Your Account from OptiSigns",
+    "updated_at": "2026-12-17T20:44:07Z"
+  },
+  "360056655633": {
+    "hash": "f4143bfa60c7e5c8cad50e6627036d20cc336adef0b1ad5f59341b34f1ac5349",
+    "slug": "how-to-change-time-zone-on-your-raspberry-pi-device",
+    "title": "How to Change Time Zone on Your Raspberry Pi device",
+    "updated_at": "2026-12-17T20:43:49Z"
+  },
+  "42830652820115": {
+    "hash": "cd090f225907efc271d540129169c075f7cc7f786c4ebdc34483927da35dae92",
+    "slug": "your-templates",
+    "title": "Your Templates",
+    "updated_at": "2026-12-17T20:44:05Z"
+  },
+  "360061576673": {
+    "hash": "557096ff12e22929f89f5375281e11f0eb95fa425c100715f16a991d1757388a",
+    "slug": "advanced-enforce-sso-login-for-your-account",
+    "title": "Advanced: Enforce SSO login for your account",
+    "updated_at": "2026-12-17T20:43:50Z"
+  },
+  "4403015887763": {
+    "hash": "b8f7f51310917e0371b71cfa5b5affd260c66c3beece202cc1eafc40664cf837",
+    "slug": "how-to-moderate-your-social-media-feeds",
+    "title": "How to Moderate Your Social Media Feeds",
+    "updated_at": "2026-12-17T20:44:06Z"
+  },
+  "8099928867475": {
+    "hash": "8eb7ecae63d5bcb68e42f165bdca2d004f9fc3ac3d870ebf9cb731611cb6264f",
+    "slug": "how-to-get-the-mac-address-on-your-media-player",
+    "title": "How to get the MAC Address on your media player",
+    "updated_at": "2026-12-17T20:44:09Z"
   },
   "360016375153": {
     "hash": "91aa330d8942b86ca6c2e15a9f0aad7aae458ce2674094acbb690eb0bca2a73a",
@@ -113,17 +83,29 @@
     "title": "Resolve Autostart issues on your Android TV devices",
     "updated_at": "2026-12-17T20:43:40Z"
   },
-  "42830652820115": {
-    "hash": "cd090f225907efc271d540129169c075f7cc7f786c4ebdc34483927da35dae92",
-    "slug": "your-templates",
-    "title": "Your Templates",
-    "updated_at": "2026-12-17T20:44:05Z"
+  "20750060900883": {
+    "hash": "7eddbfd5b30142e4696c89ef60d57066f78b824776e9c9f31c1f4f6037cee215",
+    "slug": "your-facebook-page-doesnt-show-in-the-dropdown-list",
+    "title": "Your Facebook Page Doesn't Show in The Dropdown List",
+    "updated_at": "2026-12-17T20:43:43Z"
   },
-  "12947300131731": {
-    "hash": "7da0e78bddf22ceb6ce4d3e9bf266562bbb733bf4c1a2dec39eab1623fff4001",
-    "slug": "showhide-downloading-status-on-your-player",
-    "title": "Show/Hide downloading status on your Player",
-    "updated_at": "2026-12-17T20:43:38Z"
+  "15268811715347": {
+    "hash": "d3b279adf5f45cd729f8642f1bcb8cb67a505f2c3c802a91c5d82807a6cfa191",
+    "slug": "cannot-find-the-optisigns-app-on-your-samsung-smart-tv",
+    "title": "Cannot find the OptiSigns app on Your Samsung Smart TV",
+    "updated_at": "2026-12-17T20:43:41Z"
+  },
+  "29232460955539": {
+    "hash": "c9ff06af806ffa4c53f7e3c27221c4c210843625767acefa5019e2af54e52fce",
+    "slug": "how-to-create-an-attract-screen-for-your-kiosk",
+    "title": "How to Create an Attract Screen for Your Kiosk",
+    "updated_at": "2026-12-17T20:43:45Z"
+  },
+  "18381542133779": {
+    "hash": "43f94e75c5981abde8529554568da789e41d36cd7a38afc973bc01f1e218ebb0",
+    "slug": "how-to-configure-multi-factor-authentication-with-your-optisigns-account",
+    "title": "How to Configure Multi-Factor Authentication with your OptiSigns account.",
+    "updated_at": "2026-12-17T20:43:42Z"
   },
   "360047275934": {
     "hash": "d268c467dcc84aa7710afba1d0c9e4068147a60d367329269383e16a1198890f",
@@ -137,11 +119,17 @@
     "title": "How to enable SSH for your Raspberry Pi",
     "updated_at": "2026-12-17T20:43:39Z"
   },
-  "29232460955539": {
-    "hash": "c9ff06af806ffa4c53f7e3c27221c4c210843625767acefa5019e2af54e52fce",
-    "slug": "how-to-create-an-attract-screen-for-your-kiosk",
-    "title": "How to Create an Attract Screen for Your Kiosk",
-    "updated_at": "2026-12-17T20:43:45Z"
+  "10159088954387": {
+    "hash": "3139ddac65b68c7a5128e879291be3752924d75b05e048f3c626564ca69865dc",
+    "slug": "how-to-put-live-tv-on-your-screens-with-optisigns",
+    "title": "How to put Live TV on your screens with OptiSigns",
+    "updated_at": "2026-12-17T20:43:37Z"
+  },
+  "4414553099667": {
+    "hash": "a5fddd1f780adbcfd76958c1cf164bd4ce08b444232117ce9e07a34333bdb03e",
+    "slug": "graphql-api-tutorial-pair-and-assign-content-to-screen",
+    "title": "GraphQL API Tutorial: Pair and Assign Content to Screen",
+    "updated_at": "2026-12-18T17:38:45Z"
   },
   "7592123111699": {
     "hash": "f19405008665e4a5f5bb6fed698772ff4f0aff10ce339ecad8b9a73c2124cf0d",
@@ -149,23 +137,23 @@
     "title": "Host your HTML/JS or Create your own Web App with Hosted Website",
     "updated_at": "2026-12-17T20:43:37Z"
   },
-  "18381542133779": {
-    "hash": "43f94e75c5981abde8529554568da789e41d36cd7a38afc973bc01f1e218ebb0",
-    "slug": "how-to-configure-multi-factor-authentication-with-your-optisigns-account",
-    "title": "How to Configure Multi-Factor Authentication with your OptiSigns account.",
-    "updated_at": "2026-12-17T20:43:42Z"
+  "360046859534": {
+    "hash": "1f1a890a8e81c7210979671257c50fccded1466cfba8e709f14f71d88babadf0",
+    "slug": "how-to-use-the-twitch-app",
+    "title": "How to Use the Twitch App",
+    "updated_at": "2026-12-18T19:35:06Z"
   },
-  "4472060158355": {
-    "hash": "1960c32af0e3bc3cc19ac3081622a41ed6f6c6f6733831c98f7dc3abe62a0cd2",
-    "slug": "how-to-get-the-list-of-playlists-where-the-asset-is-used",
-    "title": "How to get the list of playlists where the asset is used",
-    "updated_at": "2026-12-17T20:43:25Z"
+  "12947300131731": {
+    "hash": "7da0e78bddf22ceb6ce4d3e9bf266562bbb733bf4c1a2dec39eab1623fff4001",
+    "slug": "showhide-downloading-status-on-your-player",
+    "title": "Show/Hide downloading status on your Player",
+    "updated_at": "2026-12-17T20:43:38Z"
   },
-  "10159088954387": {
-    "hash": "3139ddac65b68c7a5128e879291be3752924d75b05e048f3c626564ca69865dc",
-    "slug": "how-to-put-live-tv-on-your-screens-with-optisigns",
-    "title": "How to put Live TV on your screens with OptiSigns",
-    "updated_at": "2026-12-17T20:43:37Z"
+  "360016990233": {
+    "hash": "2cf94c6be239e9166f9d14211056101cb372a925cdafc03a274cc2ff7b54efe4",
+    "slug": "multi-users-invite-your-team-members-to-your-account",
+    "title": "Multi-users: Invite your team members to your account",
+    "updated_at": "2026-12-17T20:43:49Z"
   },
   "360050855313": {
     "hash": "c2b8ce5c661ce0a219b0957bed339f31868fc83bfe14207a601fd170983af292",
@@ -173,29 +161,11 @@
     "title": "How to link Instagram Business or Creator Account to Facebook Account",
     "updated_at": "2026-12-17T20:43:20Z"
   },
-  "360063693093": {
-    "hash": "d4615f33cb482fe19e669169f027e98ccd191ca2e27d15ff345c25567ab2b57d",
-    "slug": "how-to-use-approval-workflow-feature",
-    "title": "How to use Approval Workflow feature",
-    "updated_at": "2026-12-17T20:43:23Z"
-  },
-  "4408052029587": {
-    "hash": "a138ae08d5d271b636278e8e77729636d428048cf477f6e95ea1f391f6880f0e",
-    "slug": "how-to-use-weather-apps-based-on-device-location",
-    "title": "How to Use Weather Apps Based on Device Location",
-    "updated_at": "2026-12-17T20:43:24Z"
-  },
   "8369526604435": {
     "hash": "7253489536d02ebaca2f0f33e6632fe75deaa00cf92e1c5bd6b0dfdfe8af1711",
     "slug": "how-to-use-the-video-stream-app",
     "title": "How to use the Video Stream app",
     "updated_at": "2026-12-17T20:43:27Z"
-  },
-  "360059386254": {
-    "hash": "94f36cb53970d197313051ead15c7399cd126cea11b5f758a50ef1db8596a47a",
-    "slug": "how-to-use-the-youtube-playlist-app-with-optisigns",
-    "title": "How to Use the YouTube Playlist App with OptiSigns",
-    "updated_at": "2026-12-17T20:43:21Z"
   },
   "360044619014": {
     "hash": "124380f99a2831982b3a11b0eff072937af2b83ca4178cfdbe486b88f6f8a3df",
@@ -203,17 +173,11 @@
     "title": "How to Use the Facebook Counter App",
     "updated_at": "2026-12-17T20:43:18Z"
   },
-  "360016382473": {
-    "hash": "7d1a25021c745c1b989985262ae0d46b144b3d55bcb5fa3824245639b5d8e8f6",
-    "slug": "how-to-use-the-website-app-and-display-urls-on-optisigns",
-    "title": "How to Use the Website App and Display URLs on OptiSigns",
-    "updated_at": "2026-12-17T20:43:13Z"
-  },
-  "360040991534": {
-    "hash": "98c218becd3ce0a7074af9fd648533eb2500309a43ba21a7facab1888235118c",
-    "slug": "how-to-use-the-techcrunch-news-app",
-    "title": "How to use the TechCrunch News App",
-    "updated_at": "2026-12-17T20:43:16Z"
+  "4408052029587": {
+    "hash": "a138ae08d5d271b636278e8e77729636d428048cf477f6e95ea1f391f6880f0e",
+    "slug": "how-to-use-weather-apps-based-on-device-location",
+    "title": "How to Use Weather Apps Based on Device Location",
+    "updated_at": "2026-12-17T20:43:24Z"
   },
   "31960461758611": {
     "hash": "175eb1465a3dd69b6f5ba47d1bfc84279771a628e00a16f93722213069b09b12",
@@ -221,11 +185,35 @@
     "title": "How to Order a Preconfigured OptiSigns Android Stick",
     "updated_at": "2026-12-17T20:43:12Z"
   },
-  "360038769394": {
-    "hash": "b832639d62832fda18da8617fa7cc4a6c39426e25cf2c9f0881ef3c0f80c8e70",
-    "slug": "how-to-create-and-use-the-yelp-app",
-    "title": "How to Create and Use the Yelp App",
-    "updated_at": "2026-12-17T20:43:15Z"
+  "360016382473": {
+    "hash": "7d1a25021c745c1b989985262ae0d46b144b3d55bcb5fa3824245639b5d8e8f6",
+    "slug": "how-to-use-the-website-app-and-display-urls-on-optisigns",
+    "title": "How to Use the Website App and Display URLs on OptiSigns",
+    "updated_at": "2026-12-17T20:43:13Z"
+  },
+  "360063693093": {
+    "hash": "d4615f33cb482fe19e669169f027e98ccd191ca2e27d15ff345c25567ab2b57d",
+    "slug": "how-to-use-approval-workflow-feature",
+    "title": "How to use Approval Workflow feature",
+    "updated_at": "2026-12-17T20:43:23Z"
+  },
+  "360040991534": {
+    "hash": "98c218becd3ce0a7074af9fd648533eb2500309a43ba21a7facab1888235118c",
+    "slug": "how-to-use-the-techcrunch-news-app",
+    "title": "How to use the TechCrunch News App",
+    "updated_at": "2026-12-17T20:43:16Z"
+  },
+  "360059386254": {
+    "hash": "94f36cb53970d197313051ead15c7399cd126cea11b5f758a50ef1db8596a47a",
+    "slug": "how-to-use-the-youtube-playlist-app-with-optisigns",
+    "title": "How to Use the YouTube Playlist App with OptiSigns",
+    "updated_at": "2026-12-17T20:43:21Z"
+  },
+  "28295074995859": {
+    "hash": "1a684431d35b82bc5795b7a4ee665726fd387e355a63c4a264ef8bc5bf60fdb7",
+    "slug": "how-to-manage-and-edit-your-playlist-settings",
+    "title": "How to Manage and Edit Your Playlist Settings",
+    "updated_at": "2026-12-23T01:43:13Z"
   },
   "360041476213": {
     "hash": "ec5b7014f3aabcb098d1e0e62219fa65b16bb252f95cdced25e4dcfa3a027f6d",
@@ -233,23 +221,17 @@
     "title": "How to use the CNN Wall App",
     "updated_at": "2026-12-17T20:43:17Z"
   },
-  "21708242980755": {
-    "hash": "68e6aa43a6c710605c01725c794c89c5fe6a2191b598afdfbbfc0540f5107eff",
-    "slug": "sharing-playlists-and-folders-with-external-users",
-    "title": "Sharing Playlists and Folders with External Users",
-    "updated_at": "2026-12-17T20:43:09Z"
+  "360038769394": {
+    "hash": "b832639d62832fda18da8617fa7cc4a6c39426e25cf2c9f0881ef3c0f80c8e70",
+    "slug": "how-to-create-and-use-the-yelp-app",
+    "title": "How to Create and Use the Yelp App",
+    "updated_at": "2026-12-17T20:43:15Z"
   },
   "24338756617747": {
     "hash": "52cf8a9f9b5643987a2da807bcd6b9d00b2d456821d1c3e94b2549131c1ef6d5",
     "slug": "feeds-and-how-to-use-them",
     "title": "Feeds and How to Use Them",
     "updated_at": "2026-12-17T20:43:10Z"
-  },
-  "1500011611322": {
-    "hash": "7b2f0194450c4852ac8d8d78da457ee6191c1490e657ee338b35cae7e31c008a",
-    "slug": "how-to-use-the-cbc-news-app",
-    "title": "How to use the CBC News App",
-    "updated_at": "2026-12-17T20:43:08Z"
   },
   "360016252654": {
     "hash": "358d8cc8b3e409b75dde3576b2c69643923d6097c42b03184ced5fe6b2b8c096",
@@ -263,11 +245,35 @@
     "title": "How to add a QR Code in designs using OptiSigns’ Designer",
     "updated_at": "2026-12-17T20:43:11Z"
   },
+  "360016376793": {
+    "hash": "c7c259e1df4dce355b93ab1ac869c6ebec89f46b57ae30350230dde4e96f9248",
+    "slug": "what-happen-if-internet-connection-is-lost",
+    "title": "What happen if internet connection is lost?",
+    "updated_at": "2026-12-17T15:40:44Z"
+  },
+  "4472060158355": {
+    "hash": "1960c32af0e3bc3cc19ac3081622a41ed6f6c6f6733831c98f7dc3abe62a0cd2",
+    "slug": "how-to-get-the-list-of-playlists-where-the-asset-is-used",
+    "title": "How to get the list of playlists where the asset is used",
+    "updated_at": "2026-12-17T20:43:25Z"
+  },
+  "1500011611322": {
+    "hash": "7b2f0194450c4852ac8d8d78da457ee6191c1490e657ee338b35cae7e31c008a",
+    "slug": "how-to-use-the-cbc-news-app",
+    "title": "How to use the CBC News App",
+    "updated_at": "2026-12-17T20:43:08Z"
+  },
   "29838866920211": {
     "hash": "54ce3ba29a6a90090cc123a80dcee3c223ab09cc6b9b375c91b262eef43141a8",
     "slug": "how-to-add-google-sheets-as-a-datasource-for-optisync",
     "title": "How to add Google Sheets as a DataSource for OptiSync",
     "updated_at": "2026-12-17T15:40:06Z"
+  },
+  "21708242980755": {
+    "hash": "68e6aa43a6c710605c01725c794c89c5fe6a2191b598afdfbbfc0540f5107eff",
+    "slug": "sharing-playlists-and-folders-with-external-users",
+    "title": "Sharing Playlists and Folders with External Users",
+    "updated_at": "2026-12-17T20:43:09Z"
   },
   "360016252394": {
     "hash": "6e9bf9373840a9958e42d932ded245fc54ce551c213472e94cc6682c2725a328",
@@ -275,11 +281,11 @@
     "title": "Web browser as OptiSigns player",
     "updated_at": "2026-12-17T15:38:43Z"
   },
-  "360016376793": {
-    "hash": "c7c259e1df4dce355b93ab1ac869c6ebec89f46b57ae30350230dde4e96f9248",
-    "slug": "what-happen-if-internet-connection-is-lost",
-    "title": "What happen if internet connection is lost?",
-    "updated_at": "2026-12-17T15:40:44Z"
+  "44650391786131": {
+    "hash": "ee8898a7da0e71d2da441ae885e7dfa21dec6ccf60bad81950d7b91258bede73",
+    "slug": "kiosk-setup-hub",
+    "title": "Kiosk Setup Hub",
+    "updated_at": "2026-12-17T15:39:05Z"
   },
   "25607930101907": {
     "hash": "8fc247c4f5f5146fb43e1912e3158dd7b1c56805b2ab1a8534e1173ed5fe96a5",
@@ -287,59 +293,17 @@
     "title": "How to get the most out of your Digital Signs",
     "updated_at": "2026-12-17T15:37:23Z"
   },
-  "17882306279315": {
-    "hash": "dc75f84713c15f2fb0483a5d98b1b8456db67c2931ec61ae9e46708959cab37e",
-    "slug": "samsung-smart-signage-platform-sssp-supported-model-list",
-    "title": "Samsung Smart Signage Platform (SSSP) Supported Model List",
-    "updated_at": "2026-12-17T15:35:08Z"
-  },
   "360021856013": {
     "hash": "6b880647d490e8c4174ec2e159bf62ee35c661b063854a9ba1c950699065400a",
     "slug": "use-your-macwindows-device-as-a-test-screen",
     "title": "Use Your Mac/Windows Device as a Test Screen",
     "updated_at": "2026-12-17T15:36:09Z"
   },
-  "44650391786131": {
-    "hash": "ee8898a7da0e71d2da441ae885e7dfa21dec6ccf60bad81950d7b91258bede73",
-    "slug": "kiosk-setup-hub",
-    "title": "Kiosk Setup Hub",
-    "updated_at": "2026-12-17T15:39:05Z"
-  },
   "29863080711059": {
     "hash": "34cc3d71d6381952dd84f95b32c105e273b6579c405248b3e01a5f0dc947543f",
     "slug": "how-to-add-a-microsoft-365-excel-spreadsheet-as-a-datasource-for-optisync",
     "title": "How to add a Microsoft 365 Excel Spreadsheet as a DataSource for OptiSync",
     "updated_at": "2026-12-17T15:38:25Z"
-  },
-  "360049919933": {
-    "hash": "8cab756410598685fbb379308309acf627ac643afeebe8283461e578997387be",
-    "slug": "how-to-use-the-crypto-index-crypto-exchange-app",
-    "title": "How to Use the Crypto Index & Crypto Exchange App",
-    "updated_at": "2026-12-16T16:51:28Z"
-  },
-  "360049156234": {
-    "hash": "c9bf0e0e07cc8d99e4a932a69b7a66e5b5464ee06ac8283db1bfead65a1b9c4f",
-    "slug": "how-to-use-the-currency-exchange-app",
-    "title": "How to Use the Currency Exchange App",
-    "updated_at": "2026-12-16T16:48:32Z"
-  },
-  "10259143299219": {
-    "hash": "13d46f3c9d4d59e7eea9912a0bf1a011663d7a49148c1427ffea95820e6adf0d",
-    "slug": "how-to-use-the-website-screenshot-app",
-    "title": "How to Use the Website Screenshot app",
-    "updated_at": "2026-12-16T16:44:38Z"
-  },
-  "1500009382101": {
-    "hash": "3bf7616a9b3255c70bd29ce5951d288296558fdb65e2c66cd78806a6fd233038",
-    "slug": "installupdate-optisigns-player-on-rpi-via-script",
-    "title": "Install/Update OptiSigns player on RPi via script",
-    "updated_at": "2026-12-15T17:51:47Z"
-  },
-  "360044614514": {
-    "hash": "be3f7062ef8617248463e12b8a104cfe7732b9685fb2cc6019fe95b02d90b9a2",
-    "slug": "theres-no-sounds-output-for-my-raspberry-pi",
-    "title": "There's no sounds output for my Raspberry Pi",
-    "updated_at": "2026-12-15T17:52:07Z"
   },
   "360016484473": {
     "hash": "be13f459bf326f0029c1a8f60b13b5072e50069332685a0d1a206810a8f5dd44",
@@ -353,23 +317,41 @@
     "title": "What types of files are supported?",
     "updated_at": "2026-12-17T15:34:44Z"
   },
-  "20153471319187": {
-    "hash": "e703197e8e65837beae276d0bf42c9d15ef7b786496d223665dc780b8985644c",
-    "slug": "external-storage-on-optisigns-devices",
-    "title": "External Storage on OptiSigns Devices",
-    "updated_at": "2026-12-15T20:48:59Z"
-  },
   "360056356414": {
     "hash": "05766ba6bea191dc07fd0113371b9663fe34caa2d15f8ea9498ba89dc322d45b",
     "slug": "how-to-use-scrolling-website-app",
     "title": "How to use Scrolling Website App",
     "updated_at": "2026-12-16T16:50:06Z"
   },
-  "28115946505107": {
-    "hash": "6b4c2c57f1e35ee9ce077fd70521993e3bb200e2ec1e61238466c8a19ffd9c65",
-    "slug": "how-to-change-engagekiosk-style-preferences",
-    "title": "How to Change Engage/Kiosk Style Preferences",
-    "updated_at": "2026-12-15T17:46:25Z"
+  "10259143299219": {
+    "hash": "13d46f3c9d4d59e7eea9912a0bf1a011663d7a49148c1427ffea95820e6adf0d",
+    "slug": "how-to-use-the-website-screenshot-app",
+    "title": "How to Use the Website Screenshot app",
+    "updated_at": "2026-12-16T16:44:38Z"
+  },
+  "360049156234": {
+    "hash": "c9bf0e0e07cc8d99e4a932a69b7a66e5b5464ee06ac8283db1bfead65a1b9c4f",
+    "slug": "how-to-use-the-currency-exchange-app",
+    "title": "How to Use the Currency Exchange App",
+    "updated_at": "2026-12-16T16:48:32Z"
+  },
+  "17882306279315": {
+    "hash": "dc75f84713c15f2fb0483a5d98b1b8456db67c2931ec61ae9e46708959cab37e",
+    "slug": "samsung-smart-signage-platform-sssp-supported-model-list",
+    "title": "Samsung Smart Signage Platform (SSSP) Supported Model List",
+    "updated_at": "2026-12-17T15:35:08Z"
+  },
+  "360049919933": {
+    "hash": "8cab756410598685fbb379308309acf627ac643afeebe8283461e578997387be",
+    "slug": "how-to-use-the-crypto-index-crypto-exchange-app",
+    "title": "How to Use the Crypto Index & Crypto Exchange App",
+    "updated_at": "2026-12-16T16:51:28Z"
+  },
+  "20153471319187": {
+    "hash": "e703197e8e65837beae276d0bf42c9d15ef7b786496d223665dc780b8985644c",
+    "slug": "external-storage-on-optisigns-devices",
+    "title": "External Storage on OptiSigns Devices",
+    "updated_at": "2026-12-15T20:48:59Z"
   },
   "11784310183571": {
     "hash": "fd53f433ea46bf4ab1e5dd63dd6160f120a000bcdd162fdf88448c0ac7ee5a67",
@@ -383,29 +365,17 @@
     "title": "Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector",
     "updated_at": "2026-12-15T17:56:17Z"
   },
-  "54095075680275": {
-    "hash": "5278001957f9198e13bb363da21db07e9faef5c48fd676aa9c8ba8d95f792a93",
-    "slug": "optidev-add-on-free-trial-and-pricing",
-    "title": "OptiDev Add-on - Free Trial and Pricing",
-    "updated_at": "2026-12-15T17:56:15Z"
+  "28115946505107": {
+    "hash": "6b4c2c57f1e35ee9ce077fd70521993e3bb200e2ec1e61238466c8a19ffd9c65",
+    "slug": "how-to-change-engagekiosk-style-preferences",
+    "title": "How to Change Engage/Kiosk Style Preferences",
+    "updated_at": "2026-12-15T17:46:25Z"
   },
-  "360058259834": {
-    "hash": "4e1a15bd2029d460c5e0c3d6573ce1f0feff75e8efbd3fa2f74d719bc147b52d",
-    "slug": "audience-intelligence-ai-camera-faqs",
-    "title": "Audience Intelligence (AI Camera) FAQs",
-    "updated_at": "2026-12-15T17:47:09Z"
-  },
-  "360041638433": {
-    "hash": "2a8729fab6c05191776118e14534e9ef0e1fba00df94c7b22344eb76ac17a1b8",
-    "slug": "how-to-use-the-countdown-app",
-    "title": "How to Use the CountDown App",
-    "updated_at": "2026-12-15T17:44:30Z"
-  },
-  "57688527779219": {
-    "hash": "4df7bab9ee185695fbde3697b0efd8f1e3d252e614e8efb5d5bdaf1f91403f05",
-    "slug": "ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector",
-    "title": "AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector",
-    "updated_at": "2026-12-15T17:46:47Z"
+  "360044614514": {
+    "hash": "be3f7062ef8617248463e12b8a104cfe7732b9685fb2cc6019fe95b02d90b9a2",
+    "slug": "theres-no-sounds-output-for-my-raspberry-pi",
+    "title": "There's no sounds output for my Raspberry Pi",
+    "updated_at": "2026-12-15T17:52:07Z"
   },
   "360016388733": {
     "hash": "9bf01bac7a2ea77ade5454c793fb5460bb40dcb609674c5b4ec9f14b85a9b568",
@@ -413,23 +383,11 @@
     "title": "How to Use the Instagram App",
     "updated_at": "2026-12-15T18:58:45Z"
   },
-  "42313875427859": {
-    "hash": "a5161958c8983db3dac0139a426273e4604e025ee5fa171ecb8dd9a229749d3d",
-    "slug": "brand-kit-and-enforcing-brand-guidelines",
-    "title": "Brand Kit and Enforcing Brand Guidelines",
-    "updated_at": "2026-12-15T17:20:34Z"
-  },
-  "28295104605843": {
-    "hash": "70a4ff3066b62be151f2d4fd5aea9395b4e643dcd3ba4145cdfa777dc8bea3e4",
-    "slug": "how-to-create-use-playlists",
-    "title": "How to Create & Use Playlists",
-    "updated_at": "2026-12-15T17:49:16Z"
-  },
-  "20428606424723": {
-    "hash": "18c76fb128eb1e4f1eaf7bf51847d4ac76eee23be3b7fb0996424ee8fd1ce5a1",
-    "slug": "how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-desi",
-    "title": "How to Use Coordinate-Based Positioning and Sizing of Elements in OptiSigns' Designer",
-    "updated_at": "2026-12-15T17:20:08Z"
+  "1500009382101": {
+    "hash": "3bf7616a9b3255c70bd29ce5951d288296558fdb65e2c66cd78806a6fd233038",
+    "slug": "installupdate-optisigns-player-on-rpi-via-script",
+    "title": "Install/Update OptiSigns player on RPi via script",
+    "updated_at": "2026-12-15T17:51:47Z"
   },
   "360041222994": {
     "hash": "8ee66f50e0d6c2fe7c2662d149f9e979578c9cb091519e8b858e27ac16ba6154",
@@ -437,17 +395,23 @@
     "title": "How to Use the CountUp App",
     "updated_at": "2026-12-15T17:44:20Z"
   },
-  "13097501958291": {
-    "hash": "e9ca42af06d18b516138a9ad53c98f970dd1f12484d34a500d16975c5b2fcfd2",
-    "slug": "optisigns-iot-sensor-add-on-quick-start",
-    "title": "OptiSigns IoT Sensor Add-on - Quick Start",
-    "updated_at": "2026-12-15T17:20:40Z"
+  "54095075680275": {
+    "hash": "5278001957f9198e13bb363da21db07e9faef5c48fd676aa9c8ba8d95f792a93",
+    "slug": "optidev-add-on-free-trial-and-pricing",
+    "title": "OptiDev Add-on - Free Trial and Pricing",
+    "updated_at": "2026-12-15T17:56:15Z"
   },
-  "40671590645651": {
-    "hash": "ca338939e4ff390cb87ac2242e6b9299eba6d30a4515d2ddd02c340c6715332b",
-    "slug": "how-to-play-licensed-background-music-on-digital-signs-with-optisound",
-    "title": "How to Play Licensed Background Music on Digital Signs with OptiSound",
-    "updated_at": "2026-12-15T16:13:56Z"
+  "57688527779219": {
+    "hash": "4df7bab9ee185695fbde3697b0efd8f1e3d252e614e8efb5d5bdaf1f91403f05",
+    "slug": "ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector",
+    "title": "AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector",
+    "updated_at": "2026-12-15T17:46:47Z"
+  },
+  "360058259834": {
+    "hash": "4e1a15bd2029d460c5e0c3d6573ce1f0feff75e8efbd3fa2f74d719bc147b52d",
+    "slug": "audience-intelligence-ai-camera-faqs",
+    "title": "Audience Intelligence (AI Camera) FAQs",
+    "updated_at": "2026-12-15T17:47:09Z"
   },
   "6604468198291": {
     "hash": "f91556891aaf8110d82314ee315b2767b6fc682fed63f9fc181e9e86406e246c",
@@ -455,17 +419,47 @@
     "title": "How to Use the CAP Alert App",
     "updated_at": "2026-12-15T17:41:34Z"
   },
+  "28295104605843": {
+    "hash": "70a4ff3066b62be151f2d4fd5aea9395b4e643dcd3ba4145cdfa777dc8bea3e4",
+    "slug": "how-to-create-use-playlists",
+    "title": "How to Create & Use Playlists",
+    "updated_at": "2026-12-15T17:49:16Z"
+  },
+  "42313875427859": {
+    "hash": "a5161958c8983db3dac0139a426273e4604e025ee5fa171ecb8dd9a229749d3d",
+    "slug": "brand-kit-and-enforcing-brand-guidelines",
+    "title": "Brand Kit and Enforcing Brand Guidelines",
+    "updated_at": "2026-12-15T17:20:34Z"
+  },
+  "360041638433": {
+    "hash": "2a8729fab6c05191776118e14534e9ef0e1fba00df94c7b22344eb76ac17a1b8",
+    "slug": "how-to-use-the-countdown-app",
+    "title": "How to Use the CountDown App",
+    "updated_at": "2026-12-15T17:44:30Z"
+  },
+  "20428606424723": {
+    "hash": "18c76fb128eb1e4f1eaf7bf51847d4ac76eee23be3b7fb0996424ee8fd1ce5a1",
+    "slug": "how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-desi",
+    "title": "How to Use Coordinate-Based Positioning and Sizing of Elements in OptiSigns' Designer",
+    "updated_at": "2026-12-15T17:20:08Z"
+  },
+  "13097501958291": {
+    "hash": "e9ca42af06d18b516138a9ad53c98f970dd1f12484d34a500d16975c5b2fcfd2",
+    "slug": "optisigns-iot-sensor-add-on-quick-start",
+    "title": "OptiSigns IoT Sensor Add-on - Quick Start",
+    "updated_at": "2026-12-15T17:20:40Z"
+  },
   "360037965133": {
     "hash": "f9afa78c0a76b4040225047f3c01ba61d1ee9ad02164b0af4aa8bba5cd739dac",
     "slug": "how-to-use-rss-feeds-with-optisigns",
     "title": "How to Use RSS feeds with OptiSigns",
     "updated_at": "2026-12-15T15:54:46Z"
   },
-  "22875592994195": {
-    "hash": "1be54c3b22fe4c554e3234c7eb63d66f094c2f212784a463efcbe5e762d5fd1b",
-    "slug": "how-to-integrate-api-and-publish-api-data-via-optisync",
-    "title": "How to Integrate API and Publish API Data via OptiSync",
-    "updated_at": "2026-12-15T15:54:47Z"
+  "58353855836307": {
+    "hash": "47f5f0feeaccf62e074f96d3990881646683ac3c5aec94029239669b0c13a595",
+    "slug": "how-to-use-trash-to-restore-deleted-content",
+    "title": "How to Use Trash to Restore Deleted Content",
+    "updated_at": "2026-12-11T18:06:45Z"
   },
   "28421615261971": {
     "hash": "34f7f0090f79b16c9096d94346c008c21e09be7ccf6c648a5beb1da0e5e37504",
@@ -473,17 +467,23 @@
     "title": "Roku Troubleshooting guide",
     "updated_at": "2026-12-14T18:23:22Z"
   },
+  "22875592994195": {
+    "hash": "1be54c3b22fe4c554e3234c7eb63d66f094c2f212784a463efcbe5e762d5fd1b",
+    "slug": "how-to-integrate-api-and-publish-api-data-via-optisync",
+    "title": "How to Integrate API and Publish API Data via OptiSync",
+    "updated_at": "2026-12-15T15:54:47Z"
+  },
+  "40671590645651": {
+    "hash": "ca338939e4ff390cb87ac2242e6b9299eba6d30a4515d2ddd02c340c6715332b",
+    "slug": "how-to-play-licensed-background-music-on-digital-signs-with-optisound",
+    "title": "How to Play Licensed Background Music on Digital Signs with OptiSound",
+    "updated_at": "2026-12-15T16:13:56Z"
+  },
   "29465595849235": {
     "hash": "d7d8977348e484ba14d52320a2e41c83ca92211934e4775983ae5ed1196a5098",
     "slug": "list-of-supported-cities-for-weather-wall-city-themes",
     "title": "List of Supported Cities for Weather Wall City Themes",
     "updated_at": "2026-12-11T17:03:14Z"
-  },
-  "58353855836307": {
-    "hash": "47f5f0feeaccf62e074f96d3990881646683ac3c5aec94029239669b0c13a595",
-    "slug": "how-to-use-trash-to-restore-deleted-content",
-    "title": "How to Use Trash to Restore Deleted Content",
-    "updated_at": "2026-12-11T18:06:45Z"
   },
   "27463953562899": {
     "hash": "08b12009eb9387b1b27929b21ce69654a118110cbef39ab5f5604a951faf0fea",
@@ -497,11 +497,11 @@
     "title": "How to Create and Use the Split Screen App",
     "updated_at": "2026-12-10T22:25:30Z"
   },
-  "360037391854": {
-    "hash": "4a5d04780b0407c3fc12c2cb1d6ff93d9c2d341c8c1fd4aed9c17b7a6bdddef5",
-    "slug": "how-to-display-content-from-websites-that-require-a-login",
-    "title": "How to Display Content From Websites That Require a Login",
-    "updated_at": "2026-12-10T17:55:16Z"
+  "360048914673": {
+    "hash": "b7d41e3ddf23fa8afea4cc17e6b7c486fab46d64475576fd3ef17978fc88a618",
+    "slug": "edit-screen-what-does-each-option-do",
+    "title": "Edit Screen: What Does Each Option Do?",
+    "updated_at": "2026-12-10T21:10:18Z"
   },
   "1500002383502": {
     "hash": "6429309cc7c14aa1be8a7fa83250edee4c2531f253ed4344ca7f949b7df54a92",
@@ -509,17 +509,17 @@
     "title": "How to install OptiSigns as Screensaver on Roku",
     "updated_at": "2026-12-10T17:19:36Z"
   },
+  "360037391854": {
+    "hash": "4a5d04780b0407c3fc12c2cb1d6ff93d9c2d341c8c1fd4aed9c17b7a6bdddef5",
+    "slug": "how-to-display-content-from-websites-that-require-a-login",
+    "title": "How to Display Content From Websites That Require a Login",
+    "updated_at": "2026-12-10T17:55:16Z"
+  },
   "360042143333": {
     "hash": "df87a227aa472e9e8d77399c8b55005b1b507f82ebe2f85d3ccc748da259c427",
     "slug": "roku-release-notes-limitation",
     "title": "Roku Release Notes & Limitation",
     "updated_at": "2026-12-10T12:26:44Z"
-  },
-  "1500002042241": {
-    "hash": "73b648711d75b47899f72a4b590e8bca7b947330a16071ff128ed171b24bcc59",
-    "slug": "how-to-use-hdmi-other-video-input-sources-in-with-optisigns",
-    "title": "How to use HDMI & Other Video Input Sources in with OptiSigns",
-    "updated_at": "2026-12-09T17:31:29Z"
   },
   "28026588373139": {
     "hash": "762f35f5f6b3219744eefdc3e3c1667dcc86d4b58ecd15222509a93d75a373a8",
@@ -527,17 +527,11 @@
     "title": "How to Fix the Scaling Issue on OptiSigns Android Devices",
     "updated_at": "2026-12-09T17:33:15Z"
   },
-  "8098889840531": {
-    "hash": "41238789c86b502f42a0b8dc69299ba24d2ba7839debcfd779ba5dece6e81068",
-    "slug": "how-to-use-rtsp-streams-on-optisigns-devices",
-    "title": "How to Use RTSP Streams on OptiSigns Devices",
-    "updated_at": "2026-12-09T17:44:19Z"
-  },
-  "360048914673": {
-    "hash": "b7d41e3ddf23fa8afea4cc17e6b7c486fab46d64475576fd3ef17978fc88a618",
-    "slug": "edit-screen-what-does-each-option-do",
-    "title": "Edit Screen: What Does Each Option Do?",
-    "updated_at": "2026-12-10T21:10:18Z"
+  "1500002042241": {
+    "hash": "73b648711d75b47899f72a4b590e8bca7b947330a16071ff128ed171b24bcc59",
+    "slug": "how-to-use-hdmi-other-video-input-sources-in-with-optisigns",
+    "title": "How to use HDMI & Other Video Input Sources in with OptiSigns",
+    "updated_at": "2026-12-09T17:31:29Z"
   },
   "360016174554": {
     "hash": "7f2311470a7c1d60fd380bf2336c8e418ef510e36a2ff422efba40a59cce8b72",
@@ -545,29 +539,11 @@
     "title": "How to Set Up and Manage OptiSigns on Amazon FireTV and Firesticks",
     "updated_at": "2026-12-09T17:39:58Z"
   },
-  "35577511423635": {
-    "hash": "fa28def611a5488a573bc721b7259f37f82fd5684864ed7157e40b76cbe35356",
-    "slug": "optisigns-pro-player-advanced-features",
-    "title": "OptiSigns Pro Player Advanced Features",
-    "updated_at": "2026-12-08T23:31:51Z"
-  },
-  "1500012522362": {
-    "hash": "98f3cc45ce212dcae764cc5a7f9b1a6a9a07a8826b78774045151253a6cebefd",
-    "slug": "how-to-use-the-web-scripting-app",
-    "title": "How to Use the Web Scripting App",
-    "updated_at": "2026-12-09T16:45:04Z"
-  },
   "360025661053": {
     "hash": "59297691624ad6edb1c394bf8055708159ec283c6fc644e9e639574522c67340",
     "slug": "how-can-i-removedelete-uploaded-files-or-assets",
     "title": "How Can I Remove/Delete Uploaded Files or Assets?",
     "updated_at": "2026-12-07T23:07:06Z"
-  },
-  "16364134190355": {
-    "hash": "fc1c76a0d685bd7545ae97adf33c92be1bec977b28013b82bd185d4f5899800d",
-    "slug": "how-to-use-streaming-app-with-optisigns",
-    "title": "How to use Streaming App with OptiSigns",
-    "updated_at": "2026-12-08T23:04:56Z"
   },
   "58092679349907": {
     "hash": "f0af005ba9fe5bbfa97a5ed1e5e500ee5508d61ce32a3b0367ec9feea0d17fa6",
@@ -575,17 +551,17 @@
     "title": "How to Use the 25Live App",
     "updated_at": "2026-12-09T18:21:27Z"
   },
-  "17639078588691": {
-    "hash": "1a7bfac53ef6417899f7d3f546e68996d2446da398c5641ee3317dc39add18c1",
-    "slug": "cancel-pause-or-downgrade-your-subscription",
-    "title": "Cancel, Pause or Downgrade Your Subscription",
-    "updated_at": "2026-12-08T23:28:29Z"
+  "34087061669523": {
+    "hash": "3a075c1cb0c0410cc7b6aebbdefbab6ca307e4133751d1dd8d9b0a05ad718f71",
+    "slug": "amazon-signage-devices-signage-sticks-and-signage-displays",
+    "title": "Amazon Signage Devices: Signage Sticks and Signage Displays",
+    "updated_at": "2026-12-08T23:09:28Z"
   },
-  "35626165056787": {
-    "hash": "6fa7abd5a6d59b03e28c8976c360c830357dd406ad267c3dc0eefd9aaec093bb",
-    "slug": "how-to-contact-optisigns-support",
-    "title": "How to Contact OptiSigns Support",
-    "updated_at": "2026-12-07T18:21:48Z"
+  "1500012522362": {
+    "hash": "98f3cc45ce212dcae764cc5a7f9b1a6a9a07a8826b78774045151253a6cebefd",
+    "slug": "how-to-use-the-web-scripting-app",
+    "title": "How to Use the Web Scripting App",
+    "updated_at": "2026-12-09T16:45:04Z"
   },
   "18823504383891": {
     "hash": "f2403b8171f42a442744508741c8de2c8d66f81849bf04cd4577cf745e3c4ae2",
@@ -593,11 +569,11 @@
     "title": "OptiSigns - Getting Started Guide",
     "updated_at": "2026-12-08T23:06:48Z"
   },
-  "360021855653": {
-    "hash": "a10a569dbca4e6ca2154afb06bea5ac4674ef8ba0375c35eae49998e353a98f5",
-    "slug": "what-hardware-and-devices-are-supported",
-    "title": "What hardware and devices are supported?",
-    "updated_at": "2026-12-07T17:10:39Z"
+  "8098889840531": {
+    "hash": "41238789c86b502f42a0b8dc69299ba24d2ba7839debcfd779ba5dece6e81068",
+    "slug": "how-to-use-rtsp-streams-on-optisigns-devices",
+    "title": "How to Use RTSP Streams on OptiSigns Devices",
+    "updated_at": "2026-12-09T17:44:19Z"
   },
   "1500000493782": {
     "hash": "8107d03876e9c4b990eeb8a301f32eb73e9595b6b2c6c83711b0a3f2e4af5ff6",
@@ -605,65 +581,41 @@
     "title": "Billing: Changing Plans or Screen Counts",
     "updated_at": "2026-12-07T21:28:22Z"
   },
+  "35577511423635": {
+    "hash": "fa28def611a5488a573bc721b7259f37f82fd5684864ed7157e40b76cbe35356",
+    "slug": "optisigns-pro-player-advanced-features",
+    "title": "OptiSigns Pro Player Advanced Features",
+    "updated_at": "2026-12-08T23:31:51Z"
+  },
+  "16364134190355": {
+    "hash": "fc1c76a0d685bd7545ae97adf33c92be1bec977b28013b82bd185d4f5899800d",
+    "slug": "how-to-use-streaming-app-with-optisigns",
+    "title": "How to use Streaming App with OptiSigns",
+    "updated_at": "2026-12-08T23:04:56Z"
+  },
+  "17639078588691": {
+    "hash": "1a7bfac53ef6417899f7d3f546e68996d2446da398c5641ee3317dc39add18c1",
+    "slug": "cancel-pause-or-downgrade-your-subscription",
+    "title": "Cancel, Pause or Downgrade Your Subscription",
+    "updated_at": "2026-12-08T23:28:29Z"
+  },
+  "360021855653": {
+    "hash": "a10a569dbca4e6ca2154afb06bea5ac4674ef8ba0375c35eae49998e353a98f5",
+    "slug": "what-hardware-and-devices-are-supported",
+    "title": "What hardware and devices are supported?",
+    "updated_at": "2026-12-07T17:10:39Z"
+  },
+  "35626165056787": {
+    "hash": "6fa7abd5a6d59b03e28c8976c360c830357dd406ad267c3dc0eefd9aaec093bb",
+    "slug": "how-to-contact-optisigns-support",
+    "title": "How to Contact OptiSigns Support",
+    "updated_at": "2026-12-07T18:21:48Z"
+  },
   "32129032857875": {
     "hash": "b3c8ac6cb694a132bcde86fc82327dc9cd4d41e961dfcc24bafa80a02c4792fa",
     "slug": "where-to-buy-optisigns-devices",
     "title": "Where to Buy OptiSigns Devices",
     "updated_at": "2026-12-08T23:26:03Z"
-  },
-  "360016981853": {
-    "hash": "966be5e6a82fbd3a5285d2985f7f98577f274272e7fddfe11716ab8a79a402e2",
-    "slug": "creating-and-using-schedules-with-optisigns",
-    "title": "Creating and Using Schedules with OptiSigns",
-    "updated_at": "2026-12-04T22:27:29Z"
-  },
-  "34087061669523": {
-    "hash": "3a075c1cb0c0410cc7b6aebbdefbab6ca307e4133751d1dd8d9b0a05ad718f71",
-    "slug": "amazon-signage-devices-signage-sticks-and-signage-displays",
-    "title": "Amazon Signage Devices: Signage Sticks and Signage Displays",
-    "updated_at": "2026-12-08T23:09:28Z"
-  },
-  "40736654972563": {
-    "hash": "950c2be667f6d86d2013644ebe323116b9218a3fa75a8170a36750bc894bcb53",
-    "slug": "optisigns-propromax-player-troubleshooting-guide",
-    "title": "OptiSigns Pro/ProMax Player Troubleshooting Guide",
-    "updated_at": "2026-12-04T20:40:15Z"
-  },
-  "360052827713": {
-    "hash": "15e70bec40fe74e5fab624c474cb4af4db0caf2f1a228f5c5be4b13ed8d8e7e0",
-    "slug": "how-to-use-the-flash-message-app",
-    "title": "How to Use the Flash Message App",
-    "updated_at": "2026-12-04T20:40:06Z"
-  },
-  "17129313173395": {
-    "hash": "a609407103d4bc36d00586523395dd1e67e335cf514efb077c6b106d000a888a",
-    "slug": "billing-for-multiple-locations-sub-accounts-and-team-billing",
-    "title": "Billing for Multiple Locations: Sub-Accounts and Team Billing",
-    "updated_at": "2026-12-07T18:55:03Z"
-  },
-  "38062664690195": {
-    "hash": "7c24e45ff3b0a2fb7a30f36131c490e8a7340dc1ff27ebb15568c22683bb583c",
-    "slug": "tagging-in-optisigns",
-    "title": "Tagging in OptiSigns",
-    "updated_at": "2026-12-04T20:40:10Z"
-  },
-  "360058936513": {
-    "hash": "245c2628b24bdd35dd0bae2fca836fa39fe20bced84d4416e430911033a5c24b",
-    "slug": "advanced-proof-of-play-or-playback-report",
-    "title": "Advanced: Proof of Play (or Playback report)",
-    "updated_at": "2026-12-04T20:40:08Z"
-  },
-  "40147900639891": {
-    "hash": "b2b469cb68c9869d27149df51bd9641b3b55453c1299192966647a7d47fbb7a7",
-    "slug": "optistick-troubleshooting-guide",
-    "title": "OptiStick Troubleshooting Guide",
-    "updated_at": "2026-12-04T20:40:12Z"
-  },
-  "21449362442003": {
-    "hash": "537ecd97d7fd37c20d66f341a6de5baaf981f580c1ca0639c7ab176979c27c02",
-    "slug": "update-optisigns-player-on-optisigns-pro-player-gen-2-via-script",
-    "title": "Update OptiSigns player on OptiSigns Pro Player (Gen 2) via script",
-    "updated_at": "2026-12-04T20:39:35Z"
   },
   "360055486554": {
     "hash": "35ab235ffdfd1269a5f1bc027029c8cbd55f46976785f4b450484e165ab0ad4b",
@@ -671,17 +623,41 @@
     "title": "Remotely Control and Command OptiSigns Devices",
     "updated_at": "2026-12-07T21:34:27Z"
   },
-  "42436941395475": {
-    "hash": "e875daa50657fc16da60a57fa6637e70240f880e5f346e0d23bb1940fdd25d61",
-    "slug": "widgets-in-designer",
-    "title": "Widgets in Designer",
-    "updated_at": "2026-12-07T20:01:44Z"
+  "40736654972563": {
+    "hash": "950c2be667f6d86d2013644ebe323116b9218a3fa75a8170a36750bc894bcb53",
+    "slug": "optisigns-propromax-player-troubleshooting-guide",
+    "title": "OptiSigns Pro/ProMax Player Troubleshooting Guide",
+    "updated_at": "2026-12-04T20:40:15Z"
   },
-  "360050665413": {
-    "hash": "8bd592c541310d8c9b512cc6b43e349e6a188509cdba36a320ecf39536cf0c32",
-    "slug": "how-to-use-the-dropbox-app",
-    "title": "How to Use the Dropbox App",
-    "updated_at": "2026-12-04T20:40:03Z"
+  "40147900639891": {
+    "hash": "b2b469cb68c9869d27149df51bd9641b3b55453c1299192966647a7d47fbb7a7",
+    "slug": "optistick-troubleshooting-guide",
+    "title": "OptiStick Troubleshooting Guide",
+    "updated_at": "2026-12-04T20:40:12Z"
+  },
+  "38062664690195": {
+    "hash": "7c24e45ff3b0a2fb7a30f36131c490e8a7340dc1ff27ebb15568c22683bb583c",
+    "slug": "tagging-in-optisigns",
+    "title": "Tagging in OptiSigns",
+    "updated_at": "2026-12-04T20:40:10Z"
+  },
+  "21449362442003": {
+    "hash": "537ecd97d7fd37c20d66f341a6de5baaf981f580c1ca0639c7ab176979c27c02",
+    "slug": "update-optisigns-player-on-optisigns-pro-player-gen-2-via-script",
+    "title": "Update OptiSigns player on OptiSigns Pro Player (Gen 2) via script",
+    "updated_at": "2026-12-04T20:39:35Z"
+  },
+  "360052827713": {
+    "hash": "15e70bec40fe74e5fab624c474cb4af4db0caf2f1a228f5c5be4b13ed8d8e7e0",
+    "slug": "how-to-use-the-flash-message-app",
+    "title": "How to Use the Flash Message App",
+    "updated_at": "2026-12-04T20:40:06Z"
+  },
+  "360016981853": {
+    "hash": "966be5e6a82fbd3a5285d2985f7f98577f274272e7fddfe11716ab8a79a402e2",
+    "slug": "creating-and-using-schedules-with-optisigns",
+    "title": "Creating and Using Schedules with OptiSigns",
+    "updated_at": "2026-12-04T22:27:29Z"
   },
   "27690296225555": {
     "hash": "04558c416edd768affdc87558ef5a9a97ee2eb02a292b6038e91337f78a1a991",
@@ -689,11 +665,17 @@
     "title": "AI Camera App - Quick Start",
     "updated_at": "2026-12-04T20:39:47Z"
   },
-  "23030445716883": {
-    "hash": "d683037dadfbe17313ded37e7b6af80a0923da3e975089b5a242f76962bbbf5e",
-    "slug": "how-to-setup-aericast-meet-wireless-video-conferencing",
-    "title": "How to setup AeriCast Meet (Wireless Video Conferencing)",
-    "updated_at": "2026-12-04T20:39:40Z"
+  "17129313173395": {
+    "hash": "a609407103d4bc36d00586523395dd1e67e335cf514efb077c6b106d000a888a",
+    "slug": "billing-for-multiple-locations-sub-accounts-and-team-billing",
+    "title": "Billing for Multiple Locations: Sub-Accounts and Team Billing",
+    "updated_at": "2026-12-07T18:55:03Z"
+  },
+  "360050665413": {
+    "hash": "8bd592c541310d8c9b512cc6b43e349e6a188509cdba36a320ecf39536cf0c32",
+    "slug": "how-to-use-the-dropbox-app",
+    "title": "How to Use the Dropbox App",
+    "updated_at": "2026-12-04T20:40:03Z"
   },
   "360050665253": {
     "hash": "664d02fdb3665a93e6220bfd6c8d3a9619b03a637ee4c4bab73ae7ba2ee263d3",
@@ -701,17 +683,53 @@
     "title": "How to Use the OneDrive App",
     "updated_at": "2026-12-04T20:40:01Z"
   },
-  "1500006130902": {
-    "hash": "c1dd1bd91045edc182dbcc570a1b5a4ad79dada37a5f1573e6b9b0b1d6678d55",
-    "slug": "how-to-use-the-live-tv-with-ads-app",
-    "title": "How to Use the Live TV with Ads App",
-    "updated_at": "2026-12-04T20:39:28Z"
+  "23030445716883": {
+    "hash": "d683037dadfbe17313ded37e7b6af80a0923da3e975089b5a242f76962bbbf5e",
+    "slug": "how-to-setup-aericast-meet-wireless-video-conferencing",
+    "title": "How to setup AeriCast Meet (Wireless Video Conferencing)",
+    "updated_at": "2026-12-04T20:39:40Z"
+  },
+  "19589190970771": {
+    "hash": "44455eadd4b72ffdb55cf24422fb577995a7355a0e1a6bb7ed86131d3aeac8ae",
+    "slug": "how-to-use-secured-dashboard-app",
+    "title": "How to use Secured Dashboard App",
+    "updated_at": "2026-12-04T20:39:30Z"
   },
   "20879903340947": {
     "hash": "2e296a921632c07bb429b3c87f244001eda3520eb0a60bfcd2dec440ec522a8b",
     "slug": "how-to-use-content-tags-in-the-playlist",
     "title": "How to Use Content Tags in The Playlist",
     "updated_at": "2026-12-04T20:39:33Z"
+  },
+  "360058936513": {
+    "hash": "245c2628b24bdd35dd0bae2fca836fa39fe20bced84d4416e430911033a5c24b",
+    "slug": "advanced-proof-of-play-or-playback-report",
+    "title": "Advanced: Proof of Play (or Playback report)",
+    "updated_at": "2026-12-04T20:40:08Z"
+  },
+  "42436941395475": {
+    "hash": "e875daa50657fc16da60a57fa6637e70240f880e5f346e0d23bb1940fdd25d61",
+    "slug": "widgets-in-designer",
+    "title": "Widgets in Designer",
+    "updated_at": "2026-12-07T20:01:44Z"
+  },
+  "4416542923667": {
+    "hash": "3e14b0f95211943b69c1e63e404332a9501ffdc876ccdea3079a7bf56c0ca6d0",
+    "slug": "how-to-perform-mass-provisioning-with-optisigns",
+    "title": "How to Perform Mass Provisioning with OptiSigns",
+    "updated_at": "2026-12-04T20:13:44Z"
+  },
+  "1500006130902": {
+    "hash": "c1dd1bd91045edc182dbcc570a1b5a4ad79dada37a5f1573e6b9b0b1d6678d55",
+    "slug": "how-to-use-the-live-tv-with-ads-app",
+    "title": "How to Use the Live TV with Ads App",
+    "updated_at": "2026-12-04T20:39:28Z"
+  },
+  "57946980891027": {
+    "hash": "7a0447ddabfdcb3312ba7c5c41471dffcf6b995a116fc123cfaa88490f8dd7f9",
+    "slug": "optisigns-meeting-viewer-for-zoom",
+    "title": "OptiSigns Meeting Viewer for Zoom",
+    "updated_at": "2026-11-30T17:51:01Z"
   },
   "14502723487379": {
     "hash": "205e13853f8f06ff70215f9f97e87f09d91b13ede127020e3615c104bae48248",
@@ -731,36 +749,6 @@
     "title": "How to Control and Schedule Playlist Items",
     "updated_at": "2026-12-04T14:34:18Z"
   },
-  "4416542923667": {
-    "hash": "3e14b0f95211943b69c1e63e404332a9501ffdc876ccdea3079a7bf56c0ca6d0",
-    "slug": "how-to-perform-mass-provisioning-with-optisigns",
-    "title": "How to Perform Mass Provisioning with OptiSigns",
-    "updated_at": "2026-12-04T20:13:44Z"
-  },
-  "1500005467601": {
-    "hash": "6624804b4d907157e749557cd92441f5a1335ffb6181bdd6a30e91060533bf4b",
-    "slug": "clean-install-of-optisigns-player-on-windows",
-    "title": "Clean install of OptiSigns Player on Windows",
-    "updated_at": "2026-11-25T20:02:43Z"
-  },
-  "360041587014": {
-    "hash": "6bed0568b81c758a1740cb1d00caee8cec388dc9ec6aa8b7e6f53efa6e166ba4",
-    "slug": "billing-details-failed-payments-receipts",
-    "title": "Billing Details, Failed Payments & Receipts",
-    "updated_at": "2026-11-25T20:26:20Z"
-  },
-  "4407493404307": {
-    "hash": "17d56c54df8db280c0ef42b84f01318dc95af5b07a3cf37d8d3a1a308e875584",
-    "slug": "how-to-set-up-saml-20-with-optisigns-and-google-workspace",
-    "title": "How to set up SAML 2.0 with OptiSigns and Google Workspace",
-    "updated_at": "2026-11-25T20:20:38Z"
-  },
-  "19589190970771": {
-    "hash": "44455eadd4b72ffdb55cf24422fb577995a7355a0e1a6bb7ed86131d3aeac8ae",
-    "slug": "how-to-use-secured-dashboard-app",
-    "title": "How to use Secured Dashboard App",
-    "updated_at": "2026-12-04T20:39:30Z"
-  },
   "4407128433299": {
     "hash": "3db561173bb77566295cdc26ff117b5a91cfeb1e7b1d39f3242f0f3b290a9e28",
     "slug": "saml-integration-strategies-best-practices",
@@ -779,29 +767,17 @@
     "title": "How to Display Datadog Dashboards on OptiSigns",
     "updated_at": "2026-12-01T04:08:56Z"
   },
-  "4417940565139": {
-    "hash": "bc6f2ad91ad952e90b7dceca673f8ee6e76475f91392f0035cf15b2752ff4347",
-    "slug": "how-to-display-microsoft-teams-chat-on-optisigns",
-    "title": "How to Display Microsoft Teams Chat on OptiSigns",
-    "updated_at": "2026-11-25T18:12:25Z"
+  "360041587014": {
+    "hash": "6bed0568b81c758a1740cb1d00caee8cec388dc9ec6aa8b7e6f53efa6e166ba4",
+    "slug": "billing-details-failed-payments-receipts",
+    "title": "Billing Details, Failed Payments & Receipts",
+    "updated_at": "2026-11-25T20:26:20Z"
   },
-  "57946980891027": {
-    "hash": "7a0447ddabfdcb3312ba7c5c41471dffcf6b995a116fc123cfaa88490f8dd7f9",
-    "slug": "optisigns-meeting-viewer-for-zoom",
-    "title": "OptiSigns Meeting Viewer for Zoom",
-    "updated_at": "2026-11-30T17:51:01Z"
-  },
-  "360039264133": {
-    "hash": "9f5058a0f414db0f992b8852dc038750dfc06dbc1f46680559b2064f35d4e924",
-    "slug": "how-to-create-and-use-qr-code-call-to-action-app",
-    "title": "How to create and use QR Code, Call To Action app",
-    "updated_at": "2026-11-25T18:12:36Z"
-  },
-  "8399990754195": {
-    "hash": "f338a331c451c92924ff2c347ab368dc831ef36d5b42b6078c51fb39cbe4dbf2",
-    "slug": "how-to-display-a-smartsheet-report-on-optisigns",
-    "title": "How to Display a Smartsheet Report on OptiSigns",
-    "updated_at": "2026-11-25T18:11:59Z"
+  "4407493404307": {
+    "hash": "17d56c54df8db280c0ef42b84f01318dc95af5b07a3cf37d8d3a1a308e875584",
+    "slug": "how-to-set-up-saml-20-with-optisigns-and-google-workspace",
+    "title": "How to set up SAML 2.0 with OptiSigns and Google Workspace",
+    "updated_at": "2026-11-25T20:20:38Z"
   },
   "4407252213395": {
     "hash": "b400da243b9aa465d8a6715393f68ea5072337db10274d656a24610609ddcf73",
@@ -815,17 +791,17 @@
     "title": "How to Use the Emergency Feed App",
     "updated_at": "2026-11-25T18:12:20Z"
   },
-  "19171222981523": {
-    "hash": "43b5f34064d72da96e7509aee359e39806d283c94a41247602a9d430962eb5e7",
-    "slug": "how-to-use-the-viva-engage-app-formerly-yammer-on-optisigns",
-    "title": "How to Use the Viva Engage app (formerly Yammer) on OptiSigns",
-    "updated_at": "2026-11-25T18:12:10Z"
+  "360039264133": {
+    "hash": "9f5058a0f414db0f992b8852dc038750dfc06dbc1f46680559b2064f35d4e924",
+    "slug": "how-to-create-and-use-qr-code-call-to-action-app",
+    "title": "How to create and use QR Code, Call To Action app",
+    "updated_at": "2026-11-25T18:12:36Z"
   },
-  "1500001985341": {
-    "hash": "285b436d5090d4982ea9881d6ce99668e2ffbd9ef793ac82c2c0f2b663728bf8",
-    "slug": "how-to-use-the-local-folder-app-in-optisigns",
-    "title": "How to Use the Local Folder App in OptiSigns",
-    "updated_at": "2026-11-25T18:12:04Z"
+  "1500005467601": {
+    "hash": "6624804b4d907157e749557cd92441f5a1335ffb6181bdd6a30e91060533bf4b",
+    "slug": "clean-install-of-optisigns-player-on-windows",
+    "title": "Clean install of OptiSigns Player on Windows",
+    "updated_at": "2026-11-25T20:02:43Z"
   },
   "35337746613139": {
     "hash": "325c8cb83e5d5c33821765a6c7680b7ef580023e5d9d9cc8f7a35de8876a0ba0",
@@ -833,29 +809,29 @@
     "title": "How to Create Custom News Feeds with OptiSync",
     "updated_at": "2026-11-25T20:19:52Z"
   },
+  "19171222981523": {
+    "hash": "43b5f34064d72da96e7509aee359e39806d283c94a41247602a9d430962eb5e7",
+    "slug": "how-to-use-the-viva-engage-app-formerly-yammer-on-optisigns",
+    "title": "How to Use the Viva Engage app (formerly Yammer) on OptiSigns",
+    "updated_at": "2026-11-25T18:12:10Z"
+  },
+  "4417940565139": {
+    "hash": "bc6f2ad91ad952e90b7dceca673f8ee6e76475f91392f0035cf15b2752ff4347",
+    "slug": "how-to-display-microsoft-teams-chat-on-optisigns",
+    "title": "How to Display Microsoft Teams Chat on OptiSigns",
+    "updated_at": "2026-11-25T18:12:25Z"
+  },
+  "8399990754195": {
+    "hash": "f338a331c451c92924ff2c347ab368dc831ef36d5b42b6078c51fb39cbe4dbf2",
+    "slug": "how-to-display-a-smartsheet-report-on-optisigns",
+    "title": "How to Display a Smartsheet Report on OptiSigns",
+    "updated_at": "2026-11-25T18:11:59Z"
+  },
   "360016254994": {
     "hash": "92f6bf0093163f60e77f2d253bad642b6821030b861befdff02bf05c32f41b96",
     "slug": "how-to-display-vimeo-videos-with-optisigns",
     "title": "How to Display Vimeo Videos with OptiSigns",
     "updated_at": "2026-11-25T18:10:02Z"
-  },
-  "360019517953": {
-    "hash": "91b5d1f8cf4ce8ae1568e8d7b80d498142f6b0256d483b4a25548d69d31147c5",
-    "slug": "how-to-use-google-calendar-with-optisigns",
-    "title": "How to use Google Calendar with OptiSigns",
-    "updated_at": "2026-11-25T18:09:57Z"
-  },
-  "360022393473": {
-    "hash": "5082550ee8c1393ba29dccd36dc40ba147729d3d1c430ebea0a46bc689f8189c",
-    "slug": "how-to-use-the-news-app",
-    "title": "How to Use the News App",
-    "updated_at": "2026-11-25T18:09:54Z"
-  },
-  "360023848334": {
-    "hash": "97f351206e3e45430c9bd5d2e4eb564eaca254ec928af17a711be76eb2dd86ed",
-    "slug": "how-to-use-the-facebook-page-app",
-    "title": "How to Use the Facebook Page App",
-    "updated_at": "2026-11-25T18:09:45Z"
   },
   "360016375573": {
     "hash": "174ec86205a447586aa86fa02b8503d5d754377093c38bb4f276eebe6b7af6ff",
@@ -863,53 +839,35 @@
     "title": "How to use published Google Slides with OptiSigns (old way)",
     "updated_at": "2026-11-25T18:09:50Z"
   },
-  "360040991474": {
-    "hash": "b46f61a58e85c7275b5119cdbc391cc4934f7c112dd30a84b8e6e9669ed314f5",
-    "slug": "how-to-use-the-espn-news-app",
-    "title": "How to Use the ESPN News App",
-    "updated_at": "2026-11-25T18:09:10Z"
+  "1500001985341": {
+    "hash": "285b436d5090d4982ea9881d6ce99668e2ffbd9ef793ac82c2c0f2b663728bf8",
+    "slug": "how-to-use-the-local-folder-app-in-optisigns",
+    "title": "How to Use the Local Folder App in OptiSigns",
+    "updated_at": "2026-11-25T18:12:04Z"
+  },
+  "360022393473": {
+    "hash": "5082550ee8c1393ba29dccd36dc40ba147729d3d1c430ebea0a46bc689f8189c",
+    "slug": "how-to-use-the-news-app",
+    "title": "How to Use the News App",
+    "updated_at": "2026-11-25T18:09:54Z"
+  },
+  "360019517953": {
+    "hash": "91b5d1f8cf4ce8ae1568e8d7b80d498142f6b0256d483b4a25548d69d31147c5",
+    "slug": "how-to-use-google-calendar-with-optisigns",
+    "title": "How to use Google Calendar with OptiSigns",
+    "updated_at": "2026-11-25T18:09:57Z"
+  },
+  "360023848334": {
+    "hash": "97f351206e3e45430c9bd5d2e4eb564eaca254ec928af17a711be76eb2dd86ed",
+    "slug": "how-to-use-the-facebook-page-app",
+    "title": "How to Use the Facebook Page App",
+    "updated_at": "2026-11-25T18:09:45Z"
   },
   "360035815114": {
     "hash": "13256fa82fb29957ec371539b70a18b958597c7d71a6d654678d35a0eec8bce6",
     "slug": "how-to-use-embed-app",
     "title": "How to use Embed App",
     "updated_at": "2026-11-25T18:09:38Z"
-  },
-  "360036250853": {
-    "hash": "44c264f8057f91de98702d1be5d0d21f0f10ac590da3be6459d11be9586bdf07",
-    "slug": "how-to-use-microsoft-outlook-calendar-with-optisigns",
-    "title": "How to Use Microsoft Outlook Calendar with OptiSigns",
-    "updated_at": "2026-11-25T18:09:29Z"
-  },
-  "360044115513": {
-    "hash": "d0a1ff286f2d647139de786fac087de1f2ec0521ec3d5ed2e79ec3cc75f3e0d6",
-    "slug": "how-to-use-the-stock-app",
-    "title": "How to Use the Stock App",
-    "updated_at": "2026-11-25T18:08:44Z"
-  },
-  "360041481553": {
-    "hash": "4e1ea8ca8acb01343d3a447a53ad9a96122b549c4c5df6a3e6bf7b090d21f75d",
-    "slug": "how-to-use-the-simple-calendar-app",
-    "title": "How to Use the Simple Calendar App",
-    "updated_at": "2026-11-25T18:09:03Z"
-  },
-  "360024859713": {
-    "hash": "69facfa779f826b9a289a50c30efa9f092cce30ccf5e949ddf63e92f0b31c5e2",
-    "slug": "how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns",
-    "title": "How to Display Microsoft Power BI Dashboards & Reports with OptiSigns",
-    "updated_at": "2026-11-25T18:09:41Z"
-  },
-  "360042950593": {
-    "hash": "9a676a12e066cdac8979d25a4876d2e0c077414254333f159bf56235ce18f0e2",
-    "slug": "how-to-use-the-simple-clock-app",
-    "title": "How to Use the Simple Clock App",
-    "updated_at": "2026-11-25T18:08:48Z"
-  },
-  "360045120133": {
-    "hash": "e0406c439faf5180ac03fdd04ed8dcdb22b74a910a88dfdd9b019dc1ac55c434",
-    "slug": "how-to-use-the-wall-street-journal-app",
-    "title": "How to Use the Wall Street Journal App",
-    "updated_at": "2026-11-25T18:08:40Z"
   },
   "360037463934": {
     "hash": "f27724cf6a74a06a39a1f0cec63670d54176780eff9d5f4ba226eb7fa7a219ca",
@@ -923,11 +881,47 @@
     "title": "How to use World Clock App",
     "updated_at": "2026-11-25T18:08:52Z"
   },
-  "360047501233": {
-    "hash": "37ebfdb4920736f841432610681ce90d5a9de4b24d0312793c3d2f2292d48cb3",
-    "slug": "how-to-use-instagram-counter-app",
-    "title": "How to use Instagram Counter App",
-    "updated_at": "2026-11-25T18:08:18Z"
+  "360024859713": {
+    "hash": "69facfa779f826b9a289a50c30efa9f092cce30ccf5e949ddf63e92f0b31c5e2",
+    "slug": "how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns",
+    "title": "How to Display Microsoft Power BI Dashboards & Reports with OptiSigns",
+    "updated_at": "2026-11-25T18:09:41Z"
+  },
+  "360044115513": {
+    "hash": "d0a1ff286f2d647139de786fac087de1f2ec0521ec3d5ed2e79ec3cc75f3e0d6",
+    "slug": "how-to-use-the-stock-app",
+    "title": "How to Use the Stock App",
+    "updated_at": "2026-11-25T18:08:44Z"
+  },
+  "360036250853": {
+    "hash": "44c264f8057f91de98702d1be5d0d21f0f10ac590da3be6459d11be9586bdf07",
+    "slug": "how-to-use-microsoft-outlook-calendar-with-optisigns",
+    "title": "How to Use Microsoft Outlook Calendar with OptiSigns",
+    "updated_at": "2026-11-25T18:09:29Z"
+  },
+  "360042950593": {
+    "hash": "9a676a12e066cdac8979d25a4876d2e0c077414254333f159bf56235ce18f0e2",
+    "slug": "how-to-use-the-simple-clock-app",
+    "title": "How to Use the Simple Clock App",
+    "updated_at": "2026-11-25T18:08:48Z"
+  },
+  "360041481553": {
+    "hash": "4e1ea8ca8acb01343d3a447a53ad9a96122b549c4c5df6a3e6bf7b090d21f75d",
+    "slug": "how-to-use-the-simple-calendar-app",
+    "title": "How to Use the Simple Calendar App",
+    "updated_at": "2026-11-25T18:09:03Z"
+  },
+  "360044613874": {
+    "hash": "89dacf6996d6dc1d3a1819d92d3a732948813bc10608b3aa608ed73de7b68901",
+    "slug": "how-to-use-the-guardian-news-app",
+    "title": "How to Use the Guardian News App",
+    "updated_at": "2026-11-25T18:08:36Z"
+  },
+  "360045120133": {
+    "hash": "e0406c439faf5180ac03fdd04ed8dcdb22b74a910a88dfdd9b019dc1ac55c434",
+    "slug": "how-to-use-the-wall-street-journal-app",
+    "title": "How to Use the Wall Street Journal App",
+    "updated_at": "2026-11-25T18:08:40Z"
   },
   "360045121233": {
     "hash": "cecf0030c9b15cdbcdf1fb96cbfedc5e512e45150e8e1e1f4dc547ca841a303e",
@@ -935,23 +929,35 @@
     "title": "How to Use the New York Times app",
     "updated_at": "2026-11-25T18:08:33Z"
   },
+  "360040991474": {
+    "hash": "b46f61a58e85c7275b5119cdbc391cc4934f7c112dd30a84b8e6e9669ed314f5",
+    "slug": "how-to-use-the-espn-news-app",
+    "title": "How to Use the ESPN News App",
+    "updated_at": "2026-11-25T18:09:10Z"
+  },
+  "360047501233": {
+    "hash": "37ebfdb4920736f841432610681ce90d5a9de4b24d0312793c3d2f2292d48cb3",
+    "slug": "how-to-use-instagram-counter-app",
+    "title": "How to use Instagram Counter App",
+    "updated_at": "2026-11-25T18:08:18Z"
+  },
   "360048660813": {
     "hash": "98a9e06958d633c563becbcdab80becfa710d63637d37e14a2ca91baf4f689a6",
     "slug": "how-to-use-facebook-live-stream-app",
     "title": "How to use Facebook Live Stream App",
     "updated_at": "2026-11-25T18:08:14Z"
   },
-  "360049872414": {
-    "hash": "4c3c0f728a3af9aa472c4dc215078f3c4cfba9a5e1652d943e761c757bc81122",
-    "slug": "how-to-use-facebook-video-app",
-    "title": "How to use Facebook Video App",
-    "updated_at": "2026-11-25T18:07:39Z"
-  },
   "360047499893": {
     "hash": "e695c4269ac06ce25621f647a1fd5bfa54e7677d81d0f1b3eefcca8581aec467",
     "slug": "how-to-use-google-traffic-app",
     "title": "How to use Google Traffic App",
     "updated_at": "2026-11-25T18:08:21Z"
+  },
+  "360049518313": {
+    "hash": "00dbdcc94aa006848e9df3e00c69e7fc2e19ad75b3ab9c8dab14a3021f885b88",
+    "slug": "how-to-use-the-google-drive-app",
+    "title": "How to Use the Google Drive App",
+    "updated_at": "2026-11-25T18:08:09Z"
   },
   "360050664913": {
     "hash": "297ca1c2c5fe3ac246936c4d0c55850130bace0f7cd422c9eda8665719c6c622",
@@ -965,23 +971,29 @@
     "title": "How to use Market Index App",
     "updated_at": "2026-11-25T18:08:05Z"
   },
-  "360044613874": {
-    "hash": "89dacf6996d6dc1d3a1819d92d3a732948813bc10608b3aa608ed73de7b68901",
-    "slug": "how-to-use-the-guardian-news-app",
-    "title": "How to Use the Guardian News App",
-    "updated_at": "2026-11-25T18:08:36Z"
-  },
-  "360049518313": {
-    "hash": "00dbdcc94aa006848e9df3e00c69e7fc2e19ad75b3ab9c8dab14a3021f885b88",
-    "slug": "how-to-use-the-google-drive-app",
-    "title": "How to Use the Google Drive App",
-    "updated_at": "2026-11-25T18:08:09Z"
+  "360049872414": {
+    "hash": "4c3c0f728a3af9aa472c4dc215078f3c4cfba9a5e1652d943e761c757bc81122",
+    "slug": "how-to-use-facebook-video-app",
+    "title": "How to use Facebook Video App",
+    "updated_at": "2026-11-25T18:07:39Z"
   },
   "360049875794": {
     "hash": "3cdf9e46731d68ccc4b324ef3ed876e84f27edf79f1d5f92f1af4a8df342f890",
     "slug": "how-to-use-the-follow-us-app",
     "title": "How to Use the Follow Us App",
     "updated_at": "2026-11-25T18:07:35Z"
+  },
+  "360050244454": {
+    "hash": "d850e84ae341dcf542b3886b245c88f35656cdbcf8bbc7c1602827bb4b6ad156",
+    "slug": "how-to-use-the-trello-app",
+    "title": "How to Use the Trello App",
+    "updated_at": "2026-11-25T18:07:28Z"
+  },
+  "360055900513": {
+    "hash": "e4dccef3934b4dd0c60a0d279547d6f4f68b24f6ca600595be500ca4df43e3fd",
+    "slug": "how-to-create-and-use-virtual-screen-app",
+    "title": "How to create and use Virtual Screen App",
+    "updated_at": "2026-11-25T18:07:01Z"
   },
   "360051317774": {
     "hash": "b6c2f8d73c196964e27283991e380fb559c1acff70032258036bec6b4c01a387",
@@ -995,35 +1007,11 @@
     "title": "How to Use the Data Studio App",
     "updated_at": "2026-11-25T18:07:17Z"
   },
-  "360051014713": {
-    "hash": "0c6928441f4e517e03a0fcd8fcb33b4a3a294852d3d6253205d4f43230dd66b2",
-    "slug": "how-to-use-youtube-with-optisigns",
-    "title": "How to Use YouTube with OptiSigns",
-    "updated_at": "2026-11-25T18:07:32Z"
-  },
-  "360052513253": {
-    "hash": "655f427815f41ca9739f0dee57d6e7a57ad6ea64167d28e8ec768f8f2c6d7098",
-    "slug": "how-to-use-the-emergency-messagealert-app",
-    "title": "How to Use the Emergency Message/Alert App",
-    "updated_at": "2026-11-25T18:07:13Z"
-  },
-  "360050244454": {
-    "hash": "d850e84ae341dcf542b3886b245c88f35656cdbcf8bbc7c1602827bb4b6ad156",
-    "slug": "how-to-use-the-trello-app",
-    "title": "How to Use the Trello App",
-    "updated_at": "2026-11-25T18:07:28Z"
-  },
   "360051495193": {
     "hash": "dee2c250cf889d490c5c4a57a574b4b00325fd6e0032b7d4f35694bd4bc09fc9",
     "slug": "how-to-use-the-instagram-business-app",
     "title": "How to Use the Instagram Business App",
     "updated_at": "2026-11-25T18:07:24Z"
-  },
-  "360053993934": {
-    "hash": "9c9195d42bffcbabb0998ea5478a56b7d8e212e48bb184ebeac54303915dc533",
-    "slug": "how-to-use-kiosk-lite-formerly-known-as-interactive-kiosk-app",
-    "title": "How to use Kiosk Lite (formerly known as Interactive Kiosk app)",
-    "updated_at": "2026-11-25T18:07:05Z"
   },
   "360058855273": {
     "hash": "b4fca97f7951184be86c9233f04e371a06bd1c2463894a40710e97da68da4cb9",
@@ -1031,35 +1019,29 @@
     "title": "How to use Google Docs with OptiSigns",
     "updated_at": "2026-11-25T18:06:52Z"
   },
+  "360052513253": {
+    "hash": "655f427815f41ca9739f0dee57d6e7a57ad6ea64167d28e8ec768f8f2c6d7098",
+    "slug": "how-to-use-the-emergency-messagealert-app",
+    "title": "How to Use the Emergency Message/Alert App",
+    "updated_at": "2026-11-25T18:07:13Z"
+  },
   "1500002131621": {
     "hash": "d9b76e1806a41096903dde95bd44b537c7642c2d9633bf9d5acd6e4bc02c02bd",
     "slug": "how-to-use-youtube-live-with-optisigns",
     "title": "How to use YouTube Live with OptiSigns",
     "updated_at": "2026-11-25T18:06:30Z"
   },
-  "360055900513": {
-    "hash": "e4dccef3934b4dd0c60a0d279547d6f4f68b24f6ca600595be500ca4df43e3fd",
-    "slug": "how-to-create-and-use-virtual-screen-app",
-    "title": "How to create and use Virtual Screen App",
-    "updated_at": "2026-11-25T18:07:01Z"
+  "360053993934": {
+    "hash": "9c9195d42bffcbabb0998ea5478a56b7d8e212e48bb184ebeac54303915dc533",
+    "slug": "how-to-use-kiosk-lite-formerly-known-as-interactive-kiosk-app",
+    "title": "How to use Kiosk Lite (formerly known as Interactive Kiosk app)",
+    "updated_at": "2026-11-25T18:07:05Z"
   },
-  "360060202914": {
-    "hash": "5f2e4d4dafea4017d93cad4c260812f69005b6fc34fcaa5d218ec9547f7f75da",
-    "slug": "how-to-use-youtube-channel-with-optisigns",
-    "title": "How to use YouTube Channel with OptiSigns ",
-    "updated_at": "2026-11-25T18:06:45Z"
-  },
-  "1500002233221": {
-    "hash": "e7203a463043c9bc8124231366332877184e624d189ce09eaa41948ec381ea1c",
-    "slug": "how-to-use-the-asana-app",
-    "title": "How to Use the Asana App",
-    "updated_at": "2026-11-25T18:06:27Z"
-  },
-  "360056977214": {
-    "hash": "0f57272a978a9b3a532236f7317714d075385d9c5ed052b63cc0e864ce9129da",
-    "slug": "how-to-use-google-sheets-with-optisigns",
-    "title": "How to Use Google Sheets with OptiSigns",
-    "updated_at": "2026-11-25T18:06:56Z"
+  "360051014713": {
+    "hash": "0c6928441f4e517e03a0fcd8fcb33b4a3a294852d3d6253205d4f43230dd66b2",
+    "slug": "how-to-use-youtube-with-optisigns",
+    "title": "How to Use YouTube with OptiSigns",
+    "updated_at": "2026-11-25T18:07:32Z"
   },
   "360060284174": {
     "hash": "86dd5fd2ed7d5ca50f3cef1f10d53af4a543eb11118202965e4c0564411da270",
@@ -1067,23 +1049,23 @@
     "title": "How to use YouTube Live Schedule with OptiSigns",
     "updated_at": "2026-11-25T18:06:41Z"
   },
-  "4403267825171": {
-    "hash": "1d24d0b9f0556431bd92f7b42147fc0351fc2e48b4b704587810a2d8b7f33038",
-    "slug": "how-to-use-the-social-mix-app",
-    "title": "How to Use the Social Mix App",
-    "updated_at": "2026-11-25T18:06:01Z"
+  "1500002233221": {
+    "hash": "e7203a463043c9bc8124231366332877184e624d189ce09eaa41948ec381ea1c",
+    "slug": "how-to-use-the-asana-app",
+    "title": "How to Use the Asana App",
+    "updated_at": "2026-11-25T18:06:27Z"
   },
-  "1500009492202": {
-    "hash": "7e8f0c37cf187183a2b8e588e009561a0f957633dabb63f4cda8adf655f6fbdb",
-    "slug": "how-to-use-the-on-this-day-app",
-    "title": "How to Use the On This Day App",
-    "updated_at": "2026-11-25T18:06:09Z"
+  "360060202914": {
+    "hash": "5f2e4d4dafea4017d93cad4c260812f69005b6fc34fcaa5d218ec9547f7f75da",
+    "slug": "how-to-use-youtube-channel-with-optisigns",
+    "title": "How to use YouTube Channel with OptiSigns ",
+    "updated_at": "2026-11-25T18:06:45Z"
   },
-  "1500005888781": {
-    "hash": "b37c8a85741701b5c0ab4422e87a78db726e41332f982a14d9080cd77abd0746",
-    "slug": "how-to-best-use-canva-with-optisigns",
-    "title": "How to Best Use Canva with OptiSigns",
-    "updated_at": "2026-11-25T18:06:20Z"
+  "360056977214": {
+    "hash": "0f57272a978a9b3a532236f7317714d075385d9c5ed052b63cc0e864ce9129da",
+    "slug": "how-to-use-google-sheets-with-optisigns",
+    "title": "How to Use Google Sheets with OptiSigns",
+    "updated_at": "2026-11-25T18:06:56Z"
   },
   "4404053129619": {
     "hash": "f405a719636b6cd6ea88e5abb70eec9b54a806acc80290f2a9b60b1676212b6d",
@@ -1097,17 +1079,17 @@
     "title": "How to Use the MindMeister App",
     "updated_at": "2026-11-25T18:06:16Z"
   },
-  "1500009343862": {
-    "hash": "7a049286330a763a74f3c711a71f912382fdf779dcef85b4e0cd8564cb78575d",
-    "slug": "how-to-use-the-taggbox-display-app",
-    "title": "How to Use the Taggbox Display App",
-    "updated_at": "2026-11-25T18:06:13Z"
+  "4407335862931": {
+    "hash": "a4293b0c52e45549a683d4b74bd19c30c7f9b88e3feec8c416e41b0b5c676430",
+    "slug": "how-to-use-the-slack-app",
+    "title": "How to Use the Slack App",
+    "updated_at": "2026-11-25T18:05:45Z"
   },
-  "4406180781203": {
-    "hash": "b9b5fcc36bd9a3c516f6d00833effe7a4640a4ea5e567cc1dd462a4866d436d0",
-    "slug": "how-to-use-the-linkedin-app",
-    "title": "How to Use the LinkedIn App",
-    "updated_at": "2026-11-25T18:05:53Z"
+  "1500009492202": {
+    "hash": "7e8f0c37cf187183a2b8e588e009561a0f957633dabb63f4cda8adf655f6fbdb",
+    "slug": "how-to-use-the-on-this-day-app",
+    "title": "How to Use the On This Day App",
+    "updated_at": "2026-11-25T18:06:09Z"
   },
   "4406214738707": {
     "hash": "326b6e53c1d637f979e71219616b8199e6ff80c38e1b02083f4cc73655d5dd79",
@@ -1115,17 +1097,23 @@
     "title": "How to Use the Microsoft Meeting Room App",
     "updated_at": "2026-11-25T18:05:49Z"
   },
-  "4407335862931": {
-    "hash": "a4293b0c52e45549a683d4b74bd19c30c7f9b88e3feec8c416e41b0b5c676430",
-    "slug": "how-to-use-the-slack-app",
-    "title": "How to Use the Slack App",
-    "updated_at": "2026-11-25T18:05:45Z"
+  "4403267825171": {
+    "hash": "1d24d0b9f0556431bd92f7b42147fc0351fc2e48b4b704587810a2d8b7f33038",
+    "slug": "how-to-use-the-social-mix-app",
+    "title": "How to Use the Social Mix App",
+    "updated_at": "2026-11-25T18:06:01Z"
   },
-  "4408052949139": {
-    "hash": "83639eaa3e281e77381f4e18e37d1cec37ed9bcd566374b2653a650f74e3b4c2",
-    "slug": "how-to-use-the-calendar-mix-app",
-    "title": "How to Use the Calendar Mix app",
-    "updated_at": "2026-11-25T18:05:40Z"
+  "4406180781203": {
+    "hash": "b9b5fcc36bd9a3c516f6d00833effe7a4640a4ea5e567cc1dd462a4866d436d0",
+    "slug": "how-to-use-the-linkedin-app",
+    "title": "How to Use the LinkedIn App",
+    "updated_at": "2026-11-25T18:05:53Z"
+  },
+  "1500009343862": {
+    "hash": "7a049286330a763a74f3c711a71f912382fdf779dcef85b4e0cd8564cb78575d",
+    "slug": "how-to-use-the-taggbox-display-app",
+    "title": "How to Use the Taggbox Display App",
+    "updated_at": "2026-11-25T18:06:13Z"
   },
   "4409448788499": {
     "hash": "bb4814e56b363ee05d6fad415d68aadba0f6d8aa2886b603b4b891883d203872",
@@ -1139,47 +1127,11 @@
     "title": "How to setup WIFI with OptiSigns Admin mobile app on OptiSigns Pre-Configured Android Player",
     "updated_at": "2026-11-25T18:05:32Z"
   },
-  "4410655948563": {
-    "hash": "76e5cd0d351d3f3d417a8eea0032230637e6f7c005d170261ec260495b922e10",
-    "slug": "how-to-use-livestreamcom-app",
-    "title": "How to use livestream.com app",
-    "updated_at": "2026-11-25T18:05:25Z"
-  },
-  "4411530012307": {
-    "hash": "93a84c179aca892383e1a09a47aad5477040e8bd127eb661401a6c7f5d53022a",
-    "slug": "how-to-use-microsoft-teams-live-app-with-optisigns",
-    "title": "How to Use Microsoft Teams Live app with OptiSigns",
-    "updated_at": "2026-11-25T18:05:20Z"
-  },
-  "6086986017299": {
-    "hash": "3b07127131db00cb14a0cbb9d49ec785301d0113496ae0028ca5b383081a0a11",
-    "slug": "how-to-use-optisigns-screen-capture-app",
-    "title": "How to use OptiSigns Screen Capture app",
-    "updated_at": "2026-11-25T18:04:54Z"
-  },
-  "9392587446675": {
-    "hash": "85dcf155de76c1a274add60d71d815722f2d77480399c527bc7aec4bd8ac9bec",
-    "slug": "how-to-use-airtable-with-optisigns",
-    "title": "How to use Airtable with OptiSigns",
-    "updated_at": "2026-11-25T18:04:18Z"
-  },
-  "6757989639827": {
-    "hash": "70f540791ff76dff3929a5814ceb59e6d3bbb05ab8063dc5113f718cc8abaa12",
-    "slug": "how-to-use-the-weather-alert-app",
-    "title": "How to Use the Weather Alert App",
-    "updated_at": "2026-11-25T18:04:42Z"
-  },
-  "4414355658899": {
-    "hash": "e769360f019ea6d9252f7fcf642ff0fe737721916e01f81f12d78c29dabdbb62",
-    "slug": "how-to-use-microsoft-powerpoint-with-optisigns",
-    "title": "How to Use Microsoft PowerPoint with OptiSigns",
-    "updated_at": "2026-11-25T18:05:16Z"
-  },
-  "8899727608083": {
-    "hash": "2d34b3ac74c48d73f8965c54785d3689262403e58dba21b81ace885bb437ad56",
-    "slug": "how-to-use-the-qr-scan-to-interact-touchless-qr-app",
-    "title": "How to use the QR Scan-to-Interact (Touchless QR) app",
-    "updated_at": "2026-11-25T18:04:27Z"
+  "1500005888781": {
+    "hash": "b37c8a85741701b5c0ab4422e87a78db726e41332f982a14d9080cd77abd0746",
+    "slug": "how-to-best-use-canva-with-optisigns",
+    "title": "How to Best Use Canva with OptiSigns",
+    "updated_at": "2026-11-25T18:06:20Z"
   },
   "4529298306963": {
     "hash": "7815342251b693fe1d89f099dcb69468efaaf2ba5cf533c15ee411675870183c",
@@ -1187,17 +1139,35 @@
     "title": "How to Use Microsoft Excel Online with OptiSigns",
     "updated_at": "2026-11-25T18:05:03Z"
   },
+  "4411530012307": {
+    "hash": "93a84c179aca892383e1a09a47aad5477040e8bd127eb661401a6c7f5d53022a",
+    "slug": "how-to-use-microsoft-teams-live-app-with-optisigns",
+    "title": "How to Use Microsoft Teams Live app with OptiSigns",
+    "updated_at": "2026-11-25T18:05:20Z"
+  },
+  "4408052949139": {
+    "hash": "83639eaa3e281e77381f4e18e37d1cec37ed9bcd566374b2653a650f74e3b4c2",
+    "slug": "how-to-use-the-calendar-mix-app",
+    "title": "How to Use the Calendar Mix app",
+    "updated_at": "2026-11-25T18:05:40Z"
+  },
   "5119724468371": {
     "hash": "ef0ee9b02acfb3d73a9dd285c41e716121c2c0826539cbe9726406078dedb6e2",
     "slug": "how-to-use-the-notion-app",
     "title": "How to Use the Notion App",
     "updated_at": "2026-11-25T18:04:59Z"
   },
-  "360060049534": {
-    "hash": "d2edb138278c28b7034a03b45c0c6b3341bf76880d155418f8b997c8f65c03cb",
-    "slug": "how-to-export-high-resolution-canvas-template-designs",
-    "title": "How to export high resolution canvas, template designs",
-    "updated_at": "2026-11-25T18:04:02Z"
+  "4410655948563": {
+    "hash": "76e5cd0d351d3f3d417a8eea0032230637e6f7c005d170261ec260495b922e10",
+    "slug": "how-to-use-livestreamcom-app",
+    "title": "How to use livestream.com app",
+    "updated_at": "2026-11-25T18:05:25Z"
+  },
+  "6086986017299": {
+    "hash": "3b07127131db00cb14a0cbb9d49ec785301d0113496ae0028ca5b383081a0a11",
+    "slug": "how-to-use-optisigns-screen-capture-app",
+    "title": "How to use OptiSigns Screen Capture app",
+    "updated_at": "2026-11-25T18:04:54Z"
   },
   "12498801963027": {
     "hash": "c8af23065adeafce7d58729639406924bfbd857d7ab6ae7d3a5c9ff3b78450cd",
@@ -1205,11 +1175,35 @@
     "title": "Show Offline Indicator Feature",
     "updated_at": "2026-11-25T18:04:05Z"
   },
-  "4414539282067": {
-    "hash": "640f66d23ff9f394fcee4f2fddd52a5a09543a165186c92882da7eb32bb0e050",
-    "slug": "displaying-sharepoint-sites-on-optisigns",
-    "title": "Displaying SharePoint Sites on OptiSigns",
-    "updated_at": "2026-11-25T18:05:11Z"
+  "9392587446675": {
+    "hash": "85dcf155de76c1a274add60d71d815722f2d77480399c527bc7aec4bd8ac9bec",
+    "slug": "how-to-use-airtable-with-optisigns",
+    "title": "How to use Airtable with OptiSigns",
+    "updated_at": "2026-11-25T18:04:18Z"
+  },
+  "8899727608083": {
+    "hash": "2d34b3ac74c48d73f8965c54785d3689262403e58dba21b81ace885bb437ad56",
+    "slug": "how-to-use-the-qr-scan-to-interact-touchless-qr-app",
+    "title": "How to use the QR Scan-to-Interact (Touchless QR) app",
+    "updated_at": "2026-11-25T18:04:27Z"
+  },
+  "4414355658899": {
+    "hash": "e769360f019ea6d9252f7fcf642ff0fe737721916e01f81f12d78c29dabdbb62",
+    "slug": "how-to-use-microsoft-powerpoint-with-optisigns",
+    "title": "How to Use Microsoft PowerPoint with OptiSigns",
+    "updated_at": "2026-11-25T18:05:16Z"
+  },
+  "6757989639827": {
+    "hash": "70f540791ff76dff3929a5814ceb59e6d3bbb05ab8063dc5113f718cc8abaa12",
+    "slug": "how-to-use-the-weather-alert-app",
+    "title": "How to Use the Weather Alert App",
+    "updated_at": "2026-11-25T18:04:42Z"
+  },
+  "360060049534": {
+    "hash": "d2edb138278c28b7034a03b45c0c6b3341bf76880d155418f8b997c8f65c03cb",
+    "slug": "how-to-export-high-resolution-canvas-template-designs",
+    "title": "How to export high resolution canvas, template designs",
+    "updated_at": "2026-11-25T18:04:02Z"
   },
   "4414558392339": {
     "hash": "07d32955eeb21ce4ad257539fd9b31cb56aebe07a4168dba03806b094e55a497",
@@ -1217,17 +1211,23 @@
     "title": "API Reference",
     "updated_at": "2026-11-25T18:03:59Z"
   },
+  "4414496579475": {
+    "hash": "8fbee8c7965b4edb62ec98e472dac832be5e5d11d22e3c4a64ac5937ccd0005b",
+    "slug": "lg-webos-signage-commercial-grade",
+    "title": "LG WebOS Signage (Commercial Grade)",
+    "updated_at": "2026-11-25T18:04:13Z"
+  },
   "11032964830227": {
     "hash": "fcb45f9b3bf861efa2b08a6b3fc4e9980bbb994fb62c12a11c3036ab236b2ed8",
     "slug": "how-to-use-the-mondaycom-app",
     "title": "How to Use the Monday.com App",
     "updated_at": "2026-11-25T18:03:56Z"
   },
-  "4414496579475": {
-    "hash": "8fbee8c7965b4edb62ec98e472dac832be5e5d11d22e3c4a64ac5937ccd0005b",
-    "slug": "lg-webos-signage-commercial-grade",
-    "title": "LG WebOS Signage (Commercial Grade)",
-    "updated_at": "2026-11-25T18:04:13Z"
+  "4414539282067": {
+    "hash": "640f66d23ff9f394fcee4f2fddd52a5a09543a165186c92882da7eb32bb0e050",
+    "slug": "displaying-sharepoint-sites-on-optisigns",
+    "title": "Displaying SharePoint Sites on OptiSigns",
+    "updated_at": "2026-11-25T18:05:11Z"
   },
   "360019710493": {
     "hash": "7f3d0327c5b3015b167d952ee59e1dc70841b594526635b20a8653ab54620f64",
@@ -1235,11 +1235,11 @@
     "title": "How to display Google Slide in Portrait Mode",
     "updated_at": "2026-11-25T18:03:44Z"
   },
-  "36558469962643": {
-    "hash": "1af58ce1c02c5d511ef35575bbfc2006562823b2d2dea274a52271fe57c0988b",
-    "slug": "subscription-function-in-graphql",
-    "title": "Subscription Function in GraphQL",
-    "updated_at": "2026-11-25T18:03:40Z"
+  "4414564078995": {
+    "hash": "70c2c7af9465a3fdb0bcf73948e8626142479322c4fae5e0e27805f686b0b845",
+    "slug": "error-handling",
+    "title": "Error Handling",
+    "updated_at": "2026-11-25T18:03:34Z"
   },
   "360016484393": {
     "hash": "ed4b3efb929428743a23572349b3908dea5e1506031be4303214d99f1c85ca60",
@@ -1247,35 +1247,17 @@
     "title": "How can I improve stability of Fire TV as Digital Signage player?",
     "updated_at": "2026-11-25T18:03:38Z"
   },
-  "4414564078995": {
-    "hash": "70c2c7af9465a3fdb0bcf73948e8626142479322c4fae5e0e27805f686b0b845",
-    "slug": "error-handling",
-    "title": "Error Handling",
-    "updated_at": "2026-11-25T18:03:34Z"
-  },
   "11116333259283": {
     "hash": "8232aedaab1868d893479a65b7453995e16471d85b3c1c9a2c25d510bb15029a",
     "slug": "setting-up-your-samsung-smart-signage-platform-sssp-commercial-grade",
     "title": "Setting Up Your Samsung Smart Signage Platform (SSSP - Commercial Grade)",
     "updated_at": "2026-11-25T18:03:51Z"
   },
-  "4414558369811": {
-    "hash": "53ba9e50d05c7cf8a65ddb7d6b2dd8b3e37d03e83d0801a2959abf14761c38ba",
-    "slug": "pagination",
-    "title": "Pagination",
-    "updated_at": "2026-11-25T18:03:08Z"
-  },
-  "1500009042742": {
-    "hash": "8e266e3d11cd262c671927a4de2605d8372dd66e25497c95c0c1e78b001059c1",
-    "slug": "fireos-tvs-amazon-insigna-toshiba-tcl",
-    "title": "FireOS TVs (Amazon, Insigna, Toshiba, TCL)",
-    "updated_at": "2026-11-25T18:03:12Z"
-  },
-  "42915219118739": {
-    "hash": "5c179edf60b655ecca015afced0c76e186a2fe878c860c921f58a0b8512c9785",
-    "slug": "legacy-datasources",
-    "title": "Legacy DataSources",
-    "updated_at": "2026-11-25T18:02:24Z"
+  "36558469962643": {
+    "hash": "1af58ce1c02c5d511ef35575bbfc2006562823b2d2dea274a52271fe57c0988b",
+    "slug": "subscription-function-in-graphql",
+    "title": "Subscription Function in GraphQL",
+    "updated_at": "2026-11-25T18:03:40Z"
   },
   "5090125683219": {
     "hash": "b3970fec860f66847ff7da10e8b0620cba365c5f4df082f36a7d307e94e6a74d",
@@ -1283,29 +1265,29 @@
     "title": "BrightSign Players",
     "updated_at": "2026-11-25T18:03:30Z"
   },
+  "1500009042742": {
+    "hash": "8e266e3d11cd262c671927a4de2605d8372dd66e25497c95c0c1e78b001059c1",
+    "slug": "fireos-tvs-amazon-insigna-toshiba-tcl",
+    "title": "FireOS TVs (Amazon, Insigna, Toshiba, TCL)",
+    "updated_at": "2026-11-25T18:03:12Z"
+  },
+  "4414558369811": {
+    "hash": "53ba9e50d05c7cf8a65ddb7d6b2dd8b3e37d03e83d0801a2959abf14761c38ba",
+    "slug": "pagination",
+    "title": "Pagination",
+    "updated_at": "2026-11-25T18:03:08Z"
+  },
   "4404616314515": {
     "hash": "a117f0ee36767db1812a921cca57523fe2ae8f9c95270f854cbfdcbf6fe6cd21",
     "slug": "how-to-change-account-owners",
     "title": "How to Change Account Owners",
     "updated_at": "2026-11-25T18:02:14Z"
   },
-  "12454101966355": {
-    "hash": "74bc9ee9713fc4ad6240701c18651cc7b72fb169a96f406ef2420bc8092b720d",
-    "slug": "how-to-use-the-musthavemenus-app",
-    "title": "How to Use the MustHaveMenus App",
-    "updated_at": "2026-11-25T18:03:04Z"
-  },
   "14502378549907": {
     "hash": "5bdcb0b2125f5a07cf074e7fcc77b5da28ca96460d9439dddf6cfe25a830a545",
     "slug": "present-or-share-your-screen-with-optisigns-and-the-aericast-add-on",
     "title": "Present or Share Your Screen with OptiSigns and the AeriCast Add-on",
     "updated_at": "2026-11-25T18:02:41Z"
-  },
-  "36562094987795": {
-    "hash": "61896d58eedbfc5f4606272ec036fa30bab9f6005b3e49fd0caa96f19a57c19c",
-    "slug": "tutorial-creating-or-updating-website-assets-using-graphql",
-    "title": "Tutorial: Creating or Updating Website Assets Using GraphQL",
-    "updated_at": "2026-11-25T18:01:58Z"
   },
   "36558834998291": {
     "hash": "6ca03446dac9411e575674736094bb44a001f0dd536ca6d96f29cf7682216fea",
@@ -1319,29 +1301,17 @@
     "title": "How to Install OptiSigns as an APK File on Android Devices",
     "updated_at": "2026-11-25T18:02:18Z"
   },
-  "42307234534547": {
-    "hash": "7de8bd5df059012b72f1a15d1e725f1a4a6ab03b4cd1e0c34a4a50f34052a99d",
-    "slug": "shapes-and-elements",
-    "title": "Shapes and Elements",
-    "updated_at": "2026-11-25T18:02:28Z"
+  "42915219118739": {
+    "hash": "5c179edf60b655ecca015afced0c76e186a2fe878c860c921f58a0b8512c9785",
+    "slug": "legacy-datasources",
+    "title": "Legacy DataSources",
+    "updated_at": "2026-11-25T18:02:24Z"
   },
-  "360016374813": {
-    "hash": "3f5c1ac1748cf5d6e8c400aa72bee375227d2d3bcfe7b33de2c26af6ef70aea6",
-    "slug": "set-up-add-or-unpair-a-screen",
-    "title": "Set Up, Add, or Unpair a Screen",
-    "updated_at": "2026-11-25T18:01:47Z"
-  },
-  "1500008112642": {
-    "hash": "c2409b68ec5af2ca11aeda498b60c77905ce232df4db23f335d44f29af57204a",
-    "slug": "how-to-install-optisigns-player-on-android-boxes",
-    "title": "How to install OptiSigns Player on Android Boxes",
-    "updated_at": "2026-11-25T18:01:35Z"
-  },
-  "4411762539027": {
-    "hash": "95bff2011a023dcdee1662374f92bfc43deeac22c7bf2b9be20aa8209f8630a4",
-    "slug": "multilingual-and-multi-currency-options",
-    "title": "Multilingual and Multi-Currency Options",
-    "updated_at": "2026-11-25T18:01:32Z"
+  "12454101966355": {
+    "hash": "74bc9ee9713fc4ad6240701c18651cc7b72fb169a96f406ef2420bc8092b720d",
+    "slug": "how-to-use-the-musthavemenus-app",
+    "title": "How to Use the MustHaveMenus App",
+    "updated_at": "2026-11-25T18:03:04Z"
   },
   "46299245284243": {
     "hash": "af228dc1c7e267b71cc823c97a45ec4b3416487be435a21313c53cfd94458d72",
@@ -1349,41 +1319,41 @@
     "title": "Kiosk50",
     "updated_at": "2026-11-25T18:01:51Z"
   },
+  "36562094987795": {
+    "hash": "61896d58eedbfc5f4606272ec036fa30bab9f6005b3e49fd0caa96f19a57c19c",
+    "slug": "tutorial-creating-or-updating-website-assets-using-graphql",
+    "title": "Tutorial: Creating or Updating Website Assets Using GraphQL",
+    "updated_at": "2026-11-25T18:01:58Z"
+  },
+  "1500008112642": {
+    "hash": "c2409b68ec5af2ca11aeda498b60c77905ce232df4db23f335d44f29af57204a",
+    "slug": "how-to-install-optisigns-player-on-android-boxes",
+    "title": "How to install OptiSigns Player on Android Boxes",
+    "updated_at": "2026-11-25T18:01:35Z"
+  },
+  "360016374813": {
+    "hash": "3f5c1ac1748cf5d6e8c400aa72bee375227d2d3bcfe7b33de2c26af6ef70aea6",
+    "slug": "set-up-add-or-unpair-a-screen",
+    "title": "Set Up, Add, or Unpair a Screen",
+    "updated_at": "2026-11-25T18:01:47Z"
+  },
   "360034379693": {
     "hash": "a18a7178edfea854233203bcac4566aea7b0fd2e6f3062e2ea111dd29ddacc26",
     "slug": "raspberry-pi",
     "title": "Raspberry Pi",
     "updated_at": "2026-11-25T18:01:40Z"
   },
-  "4414558295955": {
-    "hash": "9003be49f3a32c4c9bace4613d2cbaad367d08142c6392d211f3e4ef181bea19",
-    "slug": "tutorial-create-update-add-remove-items-from-playlists",
-    "title": "Tutorial: Create, Update, Add, Remove items from Playlists",
-    "updated_at": "2026-11-25T18:01:29Z"
+  "4411762539027": {
+    "hash": "95bff2011a023dcdee1662374f92bfc43deeac22c7bf2b9be20aa8209f8630a4",
+    "slug": "multilingual-and-multi-currency-options",
+    "title": "Multilingual and Multi-Currency Options",
+    "updated_at": "2026-11-25T18:01:32Z"
   },
-  "27070013297427": {
-    "hash": "736e1d14ca39843591d16badf9738fb46a03cca961b7909d65096519ebfdfbd2",
-    "slug": "display-device-info-onscreen",
-    "title": "Display Device Info Onscreen",
-    "updated_at": "2026-11-25T18:01:24Z"
-  },
-  "42157810188179": {
-    "hash": "ce246086c4e5384f40ed3978e0306b697680332b0048f9d6e390f9cd2f846a77",
-    "slug": "customize-text",
-    "title": "Customize Text",
-    "updated_at": "2026-11-25T18:01:54Z"
-  },
-  "29979283289235": {
-    "hash": "5ce1695cba548776edce1c773947b0784e2a647e29d910988bf4057e64c351df",
-    "slug": "how-to-display-birthday-lists-with-optisync-data-mapping-and-google-sheets",
-    "title": "How to Display Birthday Lists with OptiSync Data Mapping and Google Sheets",
-    "updated_at": "2026-11-25T18:01:21Z"
-  },
-  "360017964153": {
-    "hash": "7df4f89b79a024816a4c43a5863a31cf1337e7f9e7e354ffe36ec1ea31650fba",
-    "slug": "how-to-use-weather-apps-in-optisigns",
-    "title": "How to Use Weather Apps in OptiSigns",
-    "updated_at": "2026-11-25T18:01:07Z"
+  "42307234534547": {
+    "hash": "7de8bd5df059012b72f1a15d1e725f1a4a6ab03b4cd1e0c34a4a50f34052a99d",
+    "slug": "shapes-and-elements",
+    "title": "Shapes and Elements",
+    "updated_at": "2026-11-25T18:02:28Z"
   },
   "1500004699122": {
     "hash": "5efaf7ea9f3e0621cdad564554eb62906490899425336c52551ec8e515c1d43b",
@@ -1391,17 +1361,17 @@
     "title": "Android TV / ChromeCast",
     "updated_at": "2026-11-25T18:00:56Z"
   },
+  "4414558295955": {
+    "hash": "9003be49f3a32c4c9bace4613d2cbaad367d08142c6392d211f3e4ef181bea19",
+    "slug": "tutorial-create-update-add-remove-items-from-playlists",
+    "title": "Tutorial: Create, Update, Add, Remove items from Playlists",
+    "updated_at": "2026-11-25T18:01:29Z"
+  },
   "14726570281875": {
     "hash": "ce9b74c0c4150d4c26832e423de2a704eddac2cab459e16d2ddc682adbdb7833",
     "slug": "installing-optisigns-on-samsung-tizen-smart-tvs",
     "title": "Installing OptiSigns on Samsung Tizen Smart TVs",
     "updated_at": "2026-11-25T18:00:46Z"
-  },
-  "44669013147923": {
-    "hash": "c2bb646e6627c3215212a21279d8e00c26a17bf171ec58af00f2134a06d9bb54",
-    "slug": "kiosk32",
-    "title": "Kiosk32",
-    "updated_at": "2026-11-25T18:01:12Z"
   },
   "33468569218067": {
     "hash": "e25cebb39d3523d45ba107e38a61aaa5b016d585179b49503f2c3db3932fd7ed",
@@ -1409,11 +1379,29 @@
     "title": "How to Display Dynamic Event Schedules Using OptiSync",
     "updated_at": "2026-11-25T18:00:37Z"
   },
-  "360034379573": {
-    "hash": "8fe8707eda25cea9bce89d31149b07e209de638e69a677be4d132722214cf29b",
-    "slug": "linux",
-    "title": "Linux",
-    "updated_at": "2026-11-25T18:00:17Z"
+  "27070013297427": {
+    "hash": "736e1d14ca39843591d16badf9738fb46a03cca961b7909d65096519ebfdfbd2",
+    "slug": "display-device-info-onscreen",
+    "title": "Display Device Info Onscreen",
+    "updated_at": "2026-11-25T18:01:24Z"
+  },
+  "44669013147923": {
+    "hash": "c2bb646e6627c3215212a21279d8e00c26a17bf171ec58af00f2134a06d9bb54",
+    "slug": "kiosk32",
+    "title": "Kiosk32",
+    "updated_at": "2026-11-25T18:01:12Z"
+  },
+  "44652521310099": {
+    "hash": "138b97a74e9b3006f16ea932ac318e7e7b7bfc7406dfca9c115b60badbfc32f5",
+    "slug": "kiosk10",
+    "title": "Kiosk10",
+    "updated_at": "2026-11-25T18:00:28Z"
+  },
+  "360017964153": {
+    "hash": "7df4f89b79a024816a4c43a5863a31cf1337e7f9e7e354ffe36ec1ea31650fba",
+    "slug": "how-to-use-weather-apps-in-optisigns",
+    "title": "How to Use Weather Apps in OptiSigns",
+    "updated_at": "2026-11-25T18:01:07Z"
   },
   "1500002047642": {
     "hash": "34035e546f34019ab06434404a4fb926695a29d74fb1909e2ea166b2ca189939",
@@ -1421,11 +1409,35 @@
     "title": "Advanced: How to assign security for users to only edit certain zones of the screens",
     "updated_at": "2026-11-25T18:00:11Z"
   },
-  "44652521310099": {
-    "hash": "138b97a74e9b3006f16ea932ac318e7e7b7bfc7406dfca9c115b60badbfc32f5",
-    "slug": "kiosk10",
-    "title": "Kiosk10",
-    "updated_at": "2026-11-25T18:00:28Z"
+  "29979283289235": {
+    "hash": "5ce1695cba548776edce1c773947b0784e2a647e29d910988bf4057e64c351df",
+    "slug": "how-to-display-birthday-lists-with-optisync-data-mapping-and-google-sheets",
+    "title": "How to Display Birthday Lists with OptiSync Data Mapping and Google Sheets",
+    "updated_at": "2026-11-25T18:01:21Z"
+  },
+  "360034379573": {
+    "hash": "8fe8707eda25cea9bce89d31149b07e209de638e69a677be4d132722214cf29b",
+    "slug": "linux",
+    "title": "Linux",
+    "updated_at": "2026-11-25T18:00:17Z"
+  },
+  "27676133574547": {
+    "hash": "a447682082ec2be190f45aea7dc1bd7b8c610dd7344408d64999aae0dce82f63",
+    "slug": "i-received-the-optisigns-device-but-its-onhold-and-cannot-assign-content",
+    "title": "I received the OptiSigns device but it's OnHold and cannot assign content",
+    "updated_at": "2026-11-25T17:59:55Z"
+  },
+  "42157810188179": {
+    "hash": "ce246086c4e5384f40ed3978e0306b697680332b0048f9d6e390f9cd2f846a77",
+    "slug": "customize-text",
+    "title": "Customize Text",
+    "updated_at": "2026-11-25T18:01:54Z"
+  },
+  "42526907045651": {
+    "hash": "dea7c0047371a24d8606b6e605b8cf10a6975cec2e56e80194b4679ed8c42b5b",
+    "slug": "photos-gifs-and-qr-codes-in-designer",
+    "title": "Photos, GIFs, and QR Codes in Designer",
+    "updated_at": "2026-11-25T18:01:16Z"
   },
   "4414563863827": {
     "hash": "14af71513a401585aea557b15612c6020b228c0efb3bb67677c5561398e8802e",
@@ -1439,53 +1451,11 @@
     "title": "How to install OptiSigns Player on Apple TV",
     "updated_at": "2026-11-25T18:00:03Z"
   },
-  "27676133574547": {
-    "hash": "a447682082ec2be190f45aea7dc1bd7b8c610dd7344408d64999aae0dce82f63",
-    "slug": "i-received-the-optisigns-device-but-its-onhold-and-cannot-assign-content",
-    "title": "I received the OptiSigns device but it's OnHold and cannot assign content",
-    "updated_at": "2026-11-25T17:59:55Z"
-  },
   "360016380053": {
     "hash": "13a9a5704cfada693a7623262223a04dc9fad0785025f57557d2a362a677052f",
     "slug": "how-to-check-wifi-signal-strength-on-the-amazon-fire-tv-stick",
     "title": "How to Check WiFi Signal Strength on the Amazon Fire TV Stick",
     "updated_at": "2026-11-25T17:59:39Z"
-  },
-  "42526907045651": {
-    "hash": "dea7c0047371a24d8606b6e605b8cf10a6975cec2e56e80194b4679ed8c42b5b",
-    "slug": "photos-gifs-and-qr-codes-in-designer",
-    "title": "Photos, GIFs, and QR Codes in Designer",
-    "updated_at": "2026-11-25T18:01:16Z"
-  },
-  "360041501494": {
-    "hash": "33eea9ae19a288f6cc639e4b99aaab33a1db080f1c33b86c7990ac5821f2b11e",
-    "slug": "macos",
-    "title": "MacOS",
-    "updated_at": "2026-11-25T17:58:38Z"
-  },
-  "18986181635859": {
-    "hash": "5b227cfc835d02705746b4f8ed18971ee65dd47caf180af1cf938bee448cff9e",
-    "slug": "how-to-share-contents-with-other-usersteams",
-    "title": "How to Share Contents with Other Users/Teams",
-    "updated_at": "2026-11-25T17:58:22Z"
-  },
-  "360035739414": {
-    "hash": "a01ca16dbc68a747e60a1927ce0ff4d58bcb77e21d04e6ed6e2b7fb6e91e4c72",
-    "slug": "how-to-preview-a-screen",
-    "title": "How to Preview a Screen",
-    "updated_at": "2026-11-25T17:59:34Z"
-  },
-  "4414563797139": {
-    "hash": "b2d68e60d1f3de3f8c328f370d5cfc99feb7fda9fd8100e1f590bb2d8fd5d7ee",
-    "slug": "generate-manage-an-optisigns-api-key",
-    "title": "Generate & Manage an OptiSigns API Key",
-    "updated_at": "2026-11-25T17:58:26Z"
-  },
-  "360026559613": {
-    "hash": "5eda9b4b843ef110e2abcf90250c6c034577986a69e9ccf822292ac205bb309c",
-    "slug": "how-to-create-a-scrolling-strip-or-bar",
-    "title": "How to Create a Scrolling Strip or Bar",
-    "updated_at": "2026-11-25T17:57:35Z"
   },
   "38680194603155": {
     "hash": "f3ae6d393195e6a2a2b076603307912dc9643a112ea3bce5c8e4ff04ffd0f360",
@@ -1493,29 +1463,29 @@
     "title": "ProMax",
     "updated_at": "2026-11-25T17:59:46Z"
   },
+  "360035739414": {
+    "hash": "a01ca16dbc68a747e60a1927ce0ff4d58bcb77e21d04e6ed6e2b7fb6e91e4c72",
+    "slug": "how-to-preview-a-screen",
+    "title": "How to Preview a Screen",
+    "updated_at": "2026-11-25T17:59:34Z"
+  },
+  "360041501494": {
+    "hash": "33eea9ae19a288f6cc639e4b99aaab33a1db080f1c33b86c7990ac5821f2b11e",
+    "slug": "macos",
+    "title": "MacOS",
+    "updated_at": "2026-11-25T17:58:38Z"
+  },
+  "4414563797139": {
+    "hash": "b2d68e60d1f3de3f8c328f370d5cfc99feb7fda9fd8100e1f590bb2d8fd5d7ee",
+    "slug": "generate-manage-an-optisigns-api-key",
+    "title": "Generate & Manage an OptiSigns API Key",
+    "updated_at": "2026-11-25T17:58:26Z"
+  },
   "360050642833": {
     "hash": "063bf1b5ec8a86184b85d52679a02ce36f797c29bf68c1c3b466ee74813e0721",
     "slug": "how-to-use-google-slides-with-optisigns",
     "title": "How to Use Google Slides with OptiSigns",
     "updated_at": "2026-11-25T17:58:34Z"
-  },
-  "360020931734": {
-    "hash": "4e1bfdf1c50d18b3ccee7211460c4332d6c2bd4067981e76894b4539f0b29e89",
-    "slug": "can-i-disable-the-download-button-for-assets",
-    "title": "Can I Disable the Download Button for Assets?",
-    "updated_at": "2026-11-25T17:57:45Z"
-  },
-  "42305104960147": {
-    "hash": "da14493b1c92ed38cb54b7ee2e6a903f0e7c86347604d966533d492f488c8050",
-    "slug": "animation",
-    "title": "Animation",
-    "updated_at": "2026-11-25T17:57:56Z"
-  },
-  "32272215514131": {
-    "hash": "76e3df007d99adf18ed1ea96de37e7da63f975a53194bec97b6329883b151903",
-    "slug": "proplayer",
-    "title": "ProPlayer",
-    "updated_at": "2026-11-25T17:58:00Z"
   },
   "360016247974": {
     "hash": "d98a045fea17f86b7d88c9540ced5e390447ca89265b096cf304ef6eb96a6e7e",
@@ -1523,89 +1493,11 @@
     "title": "How to Upload & Manage Your Files/ Assets",
     "updated_at": "2026-11-25T17:57:49Z"
   },
-  "360034379293": {
-    "hash": "1febb80eb1fbc598539b0e49384d11a472e1497fa3436ce4f7a51409fe7718a7",
-    "slug": "windows",
-    "title": "Windows",
-    "updated_at": "2026-11-25T17:57:29Z"
-  },
-  "360050602413": {
-    "hash": "7f4cd86f0aff0b913841be3fe4b81890e61a44aff5981d0b00c7d910e5492e78",
-    "slug": "how-to-use-overlay-layers-with-optisigns",
-    "title": "How to Use Overlay layers with OptiSigns",
-    "updated_at": "2026-11-25T17:56:29Z"
-  },
-  "360044600474": {
-    "hash": "e259c7d7db2bc91f083ccf782944a7493b77f88f01b014472b857a050cdca0d1",
-    "slug": "folder-level-permissions",
-    "title": "Folder Level Permissions",
-    "updated_at": "2026-11-25T17:56:47Z"
-  },
-  "360043670633": {
-    "hash": "f8194e4b3d20b5c7c54e31cb18c6c8773d7863f41bfa192ffe9cd1aed1193c1c",
-    "slug": "organizing-your-files-assets-playlists-and-schedules-by-using-folders",
-    "title": "Organizing your files, assets, playlists and schedules by using Folders",
-    "updated_at": "2026-11-25T17:56:50Z"
-  },
-  "360043621953": {
-    "hash": "905bfe5cb77a7c276f89fc7ddc20d88ce96bd7cbcb087627785ae44cf1cc13a8",
-    "slug": "how-to-create-and-use-nested-playlists",
-    "title": "How to Create and Use Nested Playlists",
-    "updated_at": "2026-11-25T17:56:53Z"
-  },
-  "360037416494": {
-    "hash": "76b1db0abdeafc6cb6b30c07354892f54fa9600eddc898f30a418b13939caff0",
-    "slug": "how-to-use-the-jira-app",
-    "title": "How to Use the Jira App",
-    "updated_at": "2026-11-25T17:57:16Z"
-  },
-  "360041570153": {
-    "hash": "34b4a025f2ef935e3cb10b50b781de4e827b89814d988d664afd75cd6791f244",
-    "slug": "screen-calibration-fix-content-bleeding-off-the-screen",
-    "title": "Screen Calibration: Fix Content Bleeding off the Screen",
-    "updated_at": "2026-11-25T17:57:05Z"
-  },
-  "360051745633": {
-    "hash": "2555a774a8631ae84a89c94aa0d48d361843ed658186a5192108ffc20cc85a7f",
-    "slug": "how-to-set-up-an-instagram-businesscreator-account",
-    "title": "How to Set up an Instagram Business/Creator account",
-    "updated_at": "2026-11-25T17:56:25Z"
-  },
-  "360047232054": {
-    "hash": "421c0b3fe1ddf42a2713a052e39c2f758e5c53f7b104fd8eb6fbcc207477fdef",
-    "slug": "amazon-fire-stick-and-security-considerations",
-    "title": "Amazon Fire Stick and security considerations",
-    "updated_at": "2026-11-25T17:56:39Z"
-  },
-  "360038992973": {
-    "hash": "385f74cb0bc5d431d773b4706b20effbfa086f2d5c2dade2b99abf208244a1a0",
-    "slug": "video-codec-or-video-playback-issues-and-how-to-re-encode-videos",
-    "title": "Video Codec or Video Playback Issues and How to Re-encode Videos",
-    "updated_at": "2026-11-25T17:57:13Z"
-  },
-  "360057146573": {
-    "hash": "bc58e8af98d6b7bc4c8182e05a3cb050aa28bcc3f9a86e25c01108145cad09d9",
-    "slug": "advanced-how-to-manually-install-activate-optisigns-remote-agent-on-linux-or-ras",
-    "title": "Advanced: How to Manually Install & Activate OptiSigns Remote Agent on Linux or Raspberry Pi",
-    "updated_at": "2026-11-25T17:56:16Z"
-  },
-  "360039566974": {
-    "hash": "e959383d3fb45b0606dff7d6d70f34cb29a5dcef587df56fd93f9ec0dbea9141",
-    "slug": "install-optisigns-as-channel-or-app-on-roku",
-    "title": "Install OptiSigns as Channel or App on Roku",
-    "updated_at": "2026-11-25T17:57:09Z"
-  },
-  "360057327693": {
-    "hash": "00c827374a78928693e829b65904dede94335204a65c6bf577e490923071c628",
-    "slug": "advanced-how-to-install-activate-optisigns-remote-agent-on-windows",
-    "title": "Advanced: How to Install & Activate OptiSigns Remote Agent on Windows",
-    "updated_at": "2026-11-25T17:56:09Z"
-  },
-  "360056627833": {
-    "hash": "286775546115e27de115ae45da3be872e6ea6283e9210b8ce7bf710f9cd4d75e",
-    "slug": "how-to-connect-to-wifi-for-raspberry-pi",
-    "title": "How To Connect To WiFi For Raspberry Pi",
-    "updated_at": "2026-11-25T17:56:21Z"
+  "32272215514131": {
+    "hash": "76e3df007d99adf18ed1ea96de37e7da63f975a53194bec97b6329883b151903",
+    "slug": "proplayer",
+    "title": "ProPlayer",
+    "updated_at": "2026-11-25T17:58:00Z"
   },
   "30003143806099": {
     "hash": "d08b976972f76f94fd7b5c59357c58891e4072edea42285aa212c7d802c02c3a",
@@ -1613,17 +1505,143 @@
     "title": "How to Use the OptiSigns Mobile Admin App",
     "updated_at": "2026-11-25T17:58:04Z"
   },
+  "18986181635859": {
+    "hash": "5b227cfc835d02705746b4f8ed18971ee65dd47caf180af1cf938bee448cff9e",
+    "slug": "how-to-share-contents-with-other-usersteams",
+    "title": "How to Share Contents with Other Users/Teams",
+    "updated_at": "2026-11-25T17:58:22Z"
+  },
+  "360026559613": {
+    "hash": "5eda9b4b843ef110e2abcf90250c6c034577986a69e9ccf822292ac205bb309c",
+    "slug": "how-to-create-a-scrolling-strip-or-bar",
+    "title": "How to Create a Scrolling Strip or Bar",
+    "updated_at": "2026-11-25T17:57:35Z"
+  },
+  "42305104960147": {
+    "hash": "da14493b1c92ed38cb54b7ee2e6a903f0e7c86347604d966533d492f488c8050",
+    "slug": "animation",
+    "title": "Animation",
+    "updated_at": "2026-11-25T17:57:56Z"
+  },
+  "360034379293": {
+    "hash": "1febb80eb1fbc598539b0e49384d11a472e1497fa3436ce4f7a51409fe7718a7",
+    "slug": "windows",
+    "title": "Windows",
+    "updated_at": "2026-11-25T17:57:29Z"
+  },
+  "360020931734": {
+    "hash": "4e1bfdf1c50d18b3ccee7211460c4332d6c2bd4067981e76894b4539f0b29e89",
+    "slug": "can-i-disable-the-download-button-for-assets",
+    "title": "Can I Disable the Download Button for Assets?",
+    "updated_at": "2026-11-25T17:57:45Z"
+  },
+  "360043670633": {
+    "hash": "f8194e4b3d20b5c7c54e31cb18c6c8773d7863f41bfa192ffe9cd1aed1193c1c",
+    "slug": "organizing-your-files-assets-playlists-and-schedules-by-using-folders",
+    "title": "Organizing your files, assets, playlists and schedules by using Folders",
+    "updated_at": "2026-11-25T17:56:50Z"
+  },
+  "360037416494": {
+    "hash": "76b1db0abdeafc6cb6b30c07354892f54fa9600eddc898f30a418b13939caff0",
+    "slug": "how-to-use-the-jira-app",
+    "title": "How to Use the Jira App",
+    "updated_at": "2026-11-25T17:57:16Z"
+  },
+  "360047232054": {
+    "hash": "421c0b3fe1ddf42a2713a052e39c2f758e5c53f7b104fd8eb6fbcc207477fdef",
+    "slug": "amazon-fire-stick-and-security-considerations",
+    "title": "Amazon Fire Stick and security considerations",
+    "updated_at": "2026-11-25T17:56:39Z"
+  },
+  "360043621953": {
+    "hash": "905bfe5cb77a7c276f89fc7ddc20d88ce96bd7cbcb087627785ae44cf1cc13a8",
+    "slug": "how-to-create-and-use-nested-playlists",
+    "title": "How to Create and Use Nested Playlists",
+    "updated_at": "2026-11-25T17:56:53Z"
+  },
+  "360041570153": {
+    "hash": "34b4a025f2ef935e3cb10b50b781de4e827b89814d988d664afd75cd6791f244",
+    "slug": "screen-calibration-fix-content-bleeding-off-the-screen",
+    "title": "Screen Calibration: Fix Content Bleeding off the Screen",
+    "updated_at": "2026-11-25T17:57:05Z"
+  },
+  "360039566974": {
+    "hash": "e959383d3fb45b0606dff7d6d70f34cb29a5dcef587df56fd93f9ec0dbea9141",
+    "slug": "install-optisigns-as-channel-or-app-on-roku",
+    "title": "Install OptiSigns as Channel or App on Roku",
+    "updated_at": "2026-11-25T17:57:09Z"
+  },
+  "360038992973": {
+    "hash": "385f74cb0bc5d431d773b4706b20effbfa086f2d5c2dade2b99abf208244a1a0",
+    "slug": "video-codec-or-video-playback-issues-and-how-to-re-encode-videos",
+    "title": "Video Codec or Video Playback Issues and How to Re-encode Videos",
+    "updated_at": "2026-11-25T17:57:13Z"
+  },
+  "360051745633": {
+    "hash": "2555a774a8631ae84a89c94aa0d48d361843ed658186a5192108ffc20cc85a7f",
+    "slug": "how-to-set-up-an-instagram-businesscreator-account",
+    "title": "How to Set up an Instagram Business/Creator account",
+    "updated_at": "2026-11-25T17:56:25Z"
+  },
+  "360056627833": {
+    "hash": "286775546115e27de115ae45da3be872e6ea6283e9210b8ce7bf710f9cd4d75e",
+    "slug": "how-to-connect-to-wifi-for-raspberry-pi",
+    "title": "How To Connect To WiFi For Raspberry Pi",
+    "updated_at": "2026-11-25T17:56:21Z"
+  },
+  "360057327693": {
+    "hash": "00c827374a78928693e829b65904dede94335204a65c6bf577e490923071c628",
+    "slug": "advanced-how-to-install-activate-optisigns-remote-agent-on-windows",
+    "title": "Advanced: How to Install & Activate OptiSigns Remote Agent on Windows",
+    "updated_at": "2026-11-25T17:56:09Z"
+  },
   "360055546594": {
     "hash": "73c04e385f69ab9e85e48f275c367fc3d24e50e7eaf675fe1d4d0312bfce809f",
     "slug": "how-does-pre-configured-devices-labeled-in-shipping-package",
     "title": "How does pre-configured devices labeled in shipping package?",
     "updated_at": "2026-11-25T17:56:06Z"
   },
+  "360050602413": {
+    "hash": "7f4cd86f0aff0b913841be3fe4b81890e61a44aff5981d0b00c7d910e5492e78",
+    "slug": "how-to-use-overlay-layers-with-optisigns",
+    "title": "How to Use Overlay layers with OptiSigns",
+    "updated_at": "2026-11-25T17:56:29Z"
+  },
+  "360057146573": {
+    "hash": "bc58e8af98d6b7bc4c8182e05a3cb050aa28bcc3f9a86e25c01108145cad09d9",
+    "slug": "advanced-how-to-manually-install-activate-optisigns-remote-agent-on-linux-or-ras",
+    "title": "Advanced: How to Manually Install & Activate OptiSigns Remote Agent on Linux or Raspberry Pi",
+    "updated_at": "2026-11-25T17:56:16Z"
+  },
+  "360055549854": {
+    "hash": "4c15370a2148ec5b4e57efa131b54c449c1895059c35fcf8b968314111d9d31b",
+    "slug": "pre-configure-wi-fi-with-optisigns-devices",
+    "title": "Pre-configure Wi-Fi with OptiSigns devices",
+    "updated_at": "2026-11-25T17:56:02Z"
+  },
+  "360044600474": {
+    "hash": "e259c7d7db2bc91f083ccf782944a7493b77f88f01b014472b857a050cdca0d1",
+    "slug": "folder-level-permissions",
+    "title": "Folder Level Permissions",
+    "updated_at": "2026-11-25T17:56:47Z"
+  },
   "360060676993": {
     "hash": "13b86f9c921b96bbd145db67f50b6b4fe322a70d989635b04129036e017045ae",
     "slug": "how-to-manually-install-activate-optisigns-ai-add-on-on-linux-or-raspberry-pi",
     "title": "How to manually install & activate OptiSigns AI Add-on on Linux or Raspberry Pi",
     "updated_at": "2026-11-25T17:55:49Z"
+  },
+  "1500006056101": {
+    "hash": "b6521d2c556291f498cd11fcd053d3917cd211da76d6ce615be2c90bbd8f8ec4",
+    "slug": "multi-select-assets-in-filesassets-view",
+    "title": "Multi-select assets in Files/Assets view",
+    "updated_at": "2026-11-25T17:55:13Z"
+  },
+  "4403306341523": {
+    "hash": "7d1ae6e82e88b3f8763fd64a640811cf787156a64339c25c2093e05cc2e7a5f3",
+    "slug": "how-to-set-up-monitoring-alert-feature",
+    "title": "How to set up Monitoring Alert feature ",
+    "updated_at": "2026-11-25T17:54:49Z"
   },
   "1500000480302": {
     "hash": "002e8ee2df33b5c40076fdde3800a7aebd187e433bb2c20b9141d3f164b26a7c",
@@ -1637,35 +1655,11 @@
     "title": "Custom Branding Settings and Branded Portals",
     "updated_at": "2026-11-25T17:55:42Z"
   },
-  "360055549854": {
-    "hash": "4c15370a2148ec5b4e57efa131b54c449c1895059c35fcf8b968314111d9d31b",
-    "slug": "pre-configure-wi-fi-with-optisigns-devices",
-    "title": "Pre-configure Wi-Fi with OptiSigns devices",
-    "updated_at": "2026-11-25T17:56:02Z"
-  },
   "1500001561861": {
     "hash": "c6e99191b5445b59e6f1f74a36a1cb3a0b899bd4ba7958682ebaada04abb4262",
     "slug": "how-to-mix-playlists-and-maintain-screen-time-share-with-optisigns-content-rotat",
     "title": "How to mix playlists and maintain screen time share with OptiSigns Content Rotation App",
     "updated_at": "2026-11-25T17:55:28Z"
-  },
-  "1500006056101": {
-    "hash": "b6521d2c556291f498cd11fcd053d3917cd211da76d6ce615be2c90bbd8f8ec4",
-    "slug": "multi-select-assets-in-filesassets-view",
-    "title": "Multi-select assets in Files/Assets view",
-    "updated_at": "2026-11-25T17:55:13Z"
-  },
-  "1500003161182": {
-    "hash": "6db62f5ea28c017e97303cdfed6a3f6be2a307473c27dd2f552cbf0509b03503",
-    "slug": "how-to-move-screen-to-other-team",
-    "title": "How to move screen to other team",
-    "updated_at": "2026-11-25T17:55:20Z"
-  },
-  "4403306341523": {
-    "hash": "7d1ae6e82e88b3f8763fd64a640811cf787156a64339c25c2093e05cc2e7a5f3",
-    "slug": "how-to-set-up-monitoring-alert-feature",
-    "title": "How to set up Monitoring Alert feature ",
-    "updated_at": "2026-11-25T17:54:49Z"
   },
   "4403616315539": {
     "hash": "630d3d3306d2d9294f18b1e7e05c02f63d13b8a4c745477fe53a0f69196c9c24",
@@ -1673,11 +1667,11 @@
     "title": "How to approve OptiSigns as Enterprise App on Microsoft Azure (for Power BI, Calendar, etc. access)",
     "updated_at": "2026-11-25T17:54:42Z"
   },
-  "4411956075027": {
-    "hash": "017b8d3ff7dbbb8d44a1fa4be4d17af3fdbafcb74718eb015327e00bfa0d9930",
-    "slug": "clean-install-optisigns-on-raspberry-pilinux",
-    "title": "Clean install OptiSigns on Raspberry Pi/Linux",
-    "updated_at": "2026-11-25T17:53:58Z"
+  "1500003161182": {
+    "hash": "6db62f5ea28c017e97303cdfed6a3f6be2a307473c27dd2f552cbf0509b03503",
+    "slug": "how-to-move-screen-to-other-team",
+    "title": "How to move screen to other team",
+    "updated_at": "2026-11-25T17:55:20Z"
   },
   "4414552808467": {
     "hash": "8bbae0c7063c2b38f1e361782bcd7e6fba094859b94ebfbcc23c5debb3b6c45b",
@@ -1685,11 +1679,29 @@
     "title": "Introduction",
     "updated_at": "2026-11-25T17:53:54Z"
   },
+  "4407386819731": {
+    "hash": "a45d2f6fb9286eaede0d3898ddd708bc5ffa6865cb8b2b104d9f60b383edc79e",
+    "slug": "how-to-set-up-saml-20-with-optisigns-and-onelogin",
+    "title": "How to Set Up SAML 2.0 with OptiSigns and OneLogin",
+    "updated_at": "2026-11-25T17:54:18Z"
+  },
   "6605515731603": {
     "hash": "832965ca879cf4a868ab72bd5fc3f908a65fc8eb4666b12386febcc543129068",
     "slug": "apple-tv-player-release-notes-limitations",
     "title": "Apple TV player release notes & limitations",
     "updated_at": "2026-11-25T17:53:45Z"
+  },
+  "4411956075027": {
+    "hash": "017b8d3ff7dbbb8d44a1fa4be4d17af3fdbafcb74718eb015327e00bfa0d9930",
+    "slug": "clean-install-optisigns-on-raspberry-pilinux",
+    "title": "Clean install OptiSigns on Raspberry Pi/Linux",
+    "updated_at": "2026-11-25T17:53:58Z"
+  },
+  "7865572050195": {
+    "hash": "d829b33989079dba62607a28c5d66cf6e53c7a75f66eef43e652217cb14adec4",
+    "slug": "how-to-hide-certain-templates-categories-in-designers",
+    "title": "How to hide certain templates categories in Designers",
+    "updated_at": "2026-11-25T17:53:38Z"
   },
   "4404151402899": {
     "hash": "e8b91d88188437fe677bd8e62e6dce72e86ddd3683891f58a8a5a28e81ef5f2f",
@@ -1703,29 +1715,11 @@
     "title": "How to set up SAML 2.0 with OptiSigns and OneLogin(Shibboleth)",
     "updated_at": "2026-11-25T17:54:14Z"
   },
-  "9169378546195": {
-    "hash": "2aa0bcd91ef11ea54b28b4ae5d6916795663dd79b0d35aebd7eb711b50d9e4b8",
-    "slug": "data-residency-and-optisigns",
-    "title": "Data Residency and OptiSigns",
-    "updated_at": "2026-11-25T17:53:30Z"
-  },
-  "7865572050195": {
-    "hash": "d829b33989079dba62607a28c5d66cf6e53c7a75f66eef43e652217cb14adec4",
-    "slug": "how-to-hide-certain-templates-categories-in-designers",
-    "title": "How to hide certain templates categories in Designers",
-    "updated_at": "2026-11-25T17:53:38Z"
-  },
   "4408946045715": {
     "hash": "a51e0327799eef5e49cf5d8b6e27607c798cbfa2be24d09d2e25a221b44756b9",
     "slug": "how-to-integrate-bonusly-digital-signage-with-optisigns",
     "title": "How to Integrate Bonusly Digital Signage with Optisigns",
     "updated_at": "2026-11-25T17:54:02Z"
-  },
-  "13320135306515": {
-    "hash": "8e72a06b798e06130794c40a1adb17912e368600306dfe6404fa63b9cd961150",
-    "slug": "build-integrations-using-the-optisigns-enterprise-app",
-    "title": "Build Integrations Using the OptiSigns Enterprise App",
-    "updated_at": "2026-11-25T17:53:17Z"
   },
   "9061950942995": {
     "hash": "ef8b385571245edfe869d2e63d3bc7bb8f5083a489f738f799f0dc6304897921",
@@ -1733,23 +1727,11 @@
     "title": "Using RS232 to Schedule TV Power On/Off or other commands",
     "updated_at": "2026-11-25T17:53:33Z"
   },
-  "4407386819731": {
-    "hash": "a45d2f6fb9286eaede0d3898ddd708bc5ffa6865cb8b2b104d9f60b383edc79e",
-    "slug": "how-to-set-up-saml-20-with-optisigns-and-onelogin",
-    "title": "How to Set Up SAML 2.0 with OptiSigns and OneLogin",
-    "updated_at": "2026-11-25T17:54:18Z"
-  },
-  "17112492659475": {
-    "hash": "ba1ca7d6773e01023cf283a2b9b07ccd112984e863518fef1729d7237284d873",
-    "slug": "display-powerpointgoogle-slides-in-whole-screen-when-casting-from-macbook-pro",
-    "title": "Display PowerPoint/Google Slides in whole screen when casting from MacBook Pro",
-    "updated_at": "2026-11-25T17:34:49Z"
-  },
-  "39488874989587": {
-    "hash": "6d3fc7a4a27f3ecc6e2d506bc27ccc922153a01bb7a7d9539a7a8c5b9ea78d51",
-    "slug": "fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-s",
-    "title": "Fixing Unexpected Screen Rotation & Incorrect Orientation with OptiSigns Android Stick",
-    "updated_at": "2026-11-25T17:47:10Z"
+  "9169378546195": {
+    "hash": "2aa0bcd91ef11ea54b28b4ae5d6916795663dd79b0d35aebd7eb711b50d9e4b8",
+    "slug": "data-residency-and-optisigns",
+    "title": "Data Residency and OptiSigns",
+    "updated_at": "2026-11-25T17:53:30Z"
   },
   "15313086319763": {
     "hash": "95626d01888b0654b9684fab40cfa5483d2c4a6a5df3923283aea51473d81ccc",
@@ -1757,23 +1739,23 @@
     "title": "How to Design Kiosk Apps Using Kiosk Designer Pro",
     "updated_at": "2026-11-25T17:53:11Z"
   },
+  "13320135306515": {
+    "hash": "8e72a06b798e06130794c40a1adb17912e368600306dfe6404fa63b9cd961150",
+    "slug": "build-integrations-using-the-optisigns-enterprise-app",
+    "title": "Build Integrations Using the OptiSigns Enterprise App",
+    "updated_at": "2026-11-25T17:53:17Z"
+  },
+  "53497007807251": {
+    "hash": "6bdc76e662c3c2f73ae5f82d030574c8b3cae7cc427f35ef5649bf49bd147954",
+    "slug": "device-management-and-mass-provisioning",
+    "title": "Device Management and Mass Provisioning",
+    "updated_at": "2026-11-25T17:47:47Z"
+  },
   "45619214182803": {
     "hash": "6687d470d9e6f03529a7cff5bf1db9c8480702c6559905c19d8258d2a3f6d48b",
     "slug": "how-to-set-up-an-outlook-calendar-app-with-shared-permissions",
     "title": "How to Set Up an Outlook Calendar App with Shared Permissions",
     "updated_at": "2026-11-25T17:47:35Z"
-  },
-  "15808407287315": {
-    "hash": "82283befca94a3cf2959e3ed401b34a7630972bd89efd3bb4a5902f947077d79",
-    "slug": "preventing-the-optisigns-app-from-turning-on-your-screen",
-    "title": "Preventing the OptiSigns App from Turning On your Screen",
-    "updated_at": "2026-11-25T17:34:57Z"
-  },
-  "17342932920211": {
-    "hash": "24fd5c0702b2f4e5361432ae794b38afdb46d35ecbe2eb7c63baf427ef6a2a3c",
-    "slug": "event-logging-and-analytics-for-external-communicationrs-232",
-    "title": "Event logging and analytics for External Communication(RS-232)",
-    "updated_at": "2026-11-25T17:34:44Z"
   },
   "49039295567891": {
     "hash": "06992cdaf2dc6b93b550c106674c1c95d51474346336cf84940748d0634c050f",
@@ -1781,29 +1763,11 @@
     "title": "ChromeOS PWA Instructions",
     "updated_at": "2026-11-25T17:47:44Z"
   },
-  "18988049363859": {
-    "hash": "3d271f2008bb233c57ffc45e2a7e4d285070844a66d9dd6fe1b58862370ce03e",
-    "slug": "push-contents-to-your-screens",
-    "title": "Push Contents to your Screens",
-    "updated_at": "2026-11-25T17:34:23Z"
-  },
-  "20425113117459": {
-    "hash": "0072f98685e6f007b4920bec041a3d7bf76f1adf80647cec5169534595edb79e",
-    "slug": "navigating-through-optisigns-template-library",
-    "title": "Navigating Through OptiSigns' Template Library",
-    "updated_at": "2026-11-25T17:34:05Z"
-  },
-  "17604055961747": {
-    "hash": "4ee26d4073928ae7639d42a5fc1ee91eaf39e8cd54676a4b062c7d7ee4fcd184",
-    "slug": "how-to-create-a-content-library-kiosk",
-    "title": "How to Create a Content Library Kiosk",
-    "updated_at": "2026-11-25T17:34:40Z"
-  },
-  "23565267463315": {
-    "hash": "184583f1fddfa1bc7df10a7960641786e8c8702df7bbb8f86cd1f2a303161f3e",
-    "slug": "engage-plan-faqs",
-    "title": "Engage Plan - FAQs",
-    "updated_at": "2026-11-25T17:33:33Z"
+  "39488874989587": {
+    "hash": "6d3fc7a4a27f3ecc6e2d506bc27ccc922153a01bb7a7d9539a7a8c5b9ea78d51",
+    "slug": "fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-s",
+    "title": "Fixing Unexpected Screen Rotation & Incorrect Orientation with OptiSigns Android Stick",
+    "updated_at": "2026-11-25T17:47:10Z"
   },
   "48241081473043": {
     "hash": "c9ea0f916363d9a04e67a185fd17c3f9c4ea7f73d4e1418c55e557625bd8173b",
@@ -1811,23 +1775,53 @@
     "title": "Operational Schedule Troubleshooting",
     "updated_at": "2026-11-25T17:47:41Z"
   },
-  "28427819992979": {
-    "hash": "c4cd6faf028b5c0fbb3801cadc3505a072c229994b0ce6917a017348caff2abe",
-    "slug": "performancestability-issues-on-android-devices-and-best-practices",
-    "title": "Performance/Stability issues on Android devices and Best Practices",
-    "updated_at": "2026-11-25T17:32:37Z"
+  "17112492659475": {
+    "hash": "ba1ca7d6773e01023cf283a2b9b07ccd112984e863518fef1729d7237284d873",
+    "slug": "display-powerpointgoogle-slides-in-whole-screen-when-casting-from-macbook-pro",
+    "title": "Display PowerPoint/Google Slides in whole screen when casting from MacBook Pro",
+    "updated_at": "2026-11-25T17:34:49Z"
   },
-  "27267311796243": {
-    "hash": "5e6ea974357342a9b1aa9a130d6bdaa673d9bf5168fbb49abdbcb2bf4286c9f6",
-    "slug": "optistick",
-    "title": "OptiStick",
-    "updated_at": "2026-11-25T17:33:12Z"
+  "15808407287315": {
+    "hash": "82283befca94a3cf2959e3ed401b34a7630972bd89efd3bb4a5902f947077d79",
+    "slug": "preventing-the-optisigns-app-from-turning-on-your-screen",
+    "title": "Preventing the OptiSigns App from Turning On your Screen",
+    "updated_at": "2026-11-25T17:34:57Z"
   },
-  "53497007807251": {
-    "hash": "6bdc76e662c3c2f73ae5f82d030574c8b3cae7cc427f35ef5649bf49bd147954",
-    "slug": "device-management-and-mass-provisioning",
-    "title": "Device Management and Mass Provisioning",
-    "updated_at": "2026-11-25T17:47:47Z"
+  "20425113117459": {
+    "hash": "0072f98685e6f007b4920bec041a3d7bf76f1adf80647cec5169534595edb79e",
+    "slug": "navigating-through-optisigns-template-library",
+    "title": "Navigating Through OptiSigns' Template Library",
+    "updated_at": "2026-11-25T17:34:05Z"
+  },
+  "18988049363859": {
+    "hash": "3d271f2008bb233c57ffc45e2a7e4d285070844a66d9dd6fe1b58862370ce03e",
+    "slug": "push-contents-to-your-screens",
+    "title": "Push Contents to your Screens",
+    "updated_at": "2026-11-25T17:34:23Z"
+  },
+  "17342932920211": {
+    "hash": "24fd5c0702b2f4e5361432ae794b38afdb46d35ecbe2eb7c63baf427ef6a2a3c",
+    "slug": "event-logging-and-analytics-for-external-communicationrs-232",
+    "title": "Event logging and analytics for External Communication(RS-232)",
+    "updated_at": "2026-11-25T17:34:44Z"
+  },
+  "17604055961747": {
+    "hash": "4ee26d4073928ae7639d42a5fc1ee91eaf39e8cd54676a4b062c7d7ee4fcd184",
+    "slug": "how-to-create-a-content-library-kiosk",
+    "title": "How to Create a Content Library Kiosk",
+    "updated_at": "2026-11-25T17:34:40Z"
+  },
+  "23274673797139": {
+    "hash": "253064acca13b4370124eebe00638c1b44a3c81c3d049897ab63e8e8746124c1",
+    "slug": "how-to-enable-auto-start-on-fireos-8-devices-like-amazon-fire-tv-stick-4k-gen-2-",
+    "title": "How to enable auto-start on FireOS 8 devices like Amazon Fire TV Stick 4K Gen 2 (2023 model)",
+    "updated_at": "2026-11-25T17:33:37Z"
+  },
+  "23565267463315": {
+    "hash": "184583f1fddfa1bc7df10a7960641786e8c8702df7bbb8f86cd1f2a303161f3e",
+    "slug": "engage-plan-faqs",
+    "title": "Engage Plan - FAQs",
+    "updated_at": "2026-11-25T17:33:33Z"
   },
   "23566927217939": {
     "hash": "1279eb6d80b080c6f9db72207c055476f56973861ff3b8f6343eaff580573aaf",
@@ -1841,17 +1835,17 @@
     "title": "Advanced Playlist Item Playback Control & Campaign Management",
     "updated_at": "2026-11-25T17:33:50Z"
   },
-  "23274673797139": {
-    "hash": "253064acca13b4370124eebe00638c1b44a3c81c3d049897ab63e8e8746124c1",
-    "slug": "how-to-enable-auto-start-on-fireos-8-devices-like-amazon-fire-tv-stick-4k-gen-2-",
-    "title": "How to enable auto-start on FireOS 8 devices like Amazon Fire TV Stick 4K Gen 2 (2023 model)",
-    "updated_at": "2026-11-25T17:33:37Z"
+  "28140190892307": {
+    "hash": "fa1ddf6db3a131567d73daff790f5b8e10f720c0b8444d32a461949cfd7e309c",
+    "slug": "how-to-use-qr-overlay-app-in-engage",
+    "title": "How to Use QR Overlay App in Engage",
+    "updated_at": "2026-11-25T17:32:52Z"
   },
-  "27356288211859": {
-    "hash": "fead07eeaff6603a97c0e92cd1a0a4a3bd287e4c24e55b8cf95f8f08213f635c",
-    "slug": "how-to-use-icloud-calendar-with-optisigns",
-    "title": "How to Use iCloud Calendar with OptiSigns",
-    "updated_at": "2026-11-25T17:33:07Z"
+  "27267311796243": {
+    "hash": "5e6ea974357342a9b1aa9a130d6bdaa673d9bf5168fbb49abdbcb2bf4286c9f6",
+    "slug": "optistick",
+    "title": "OptiStick",
+    "updated_at": "2026-11-25T17:33:12Z"
   },
   "29238381023123": {
     "hash": "4ed1416e086b8c102fa3cd7efaba14485f69c0cfc58907e2a8e3519feff01afc",
@@ -1859,17 +1853,29 @@
     "title": "How to Clear Cache on a BrightSign Player",
     "updated_at": "2026-11-25T17:32:20Z"
   },
-  "28140190892307": {
-    "hash": "fa1ddf6db3a131567d73daff790f5b8e10f720c0b8444d32a461949cfd7e309c",
-    "slug": "how-to-use-qr-overlay-app-in-engage",
-    "title": "How to Use QR Overlay App in Engage",
-    "updated_at": "2026-11-25T17:32:52Z"
+  "28427819992979": {
+    "hash": "c4cd6faf028b5c0fbb3801cadc3505a072c229994b0ce6917a017348caff2abe",
+    "slug": "performancestability-issues-on-android-devices-and-best-practices",
+    "title": "Performance/Stability issues on Android devices and Best Practices",
+    "updated_at": "2026-11-25T17:32:37Z"
   },
   "28424138317971": {
     "hash": "e17eaf3c662c403ed6367a1ca6b4a75f89e71413ba4cd79cb4f91908223fb81a",
     "slug": "samsung-tizen-tvs-troubleshooting-guide",
     "title": "Samsung Tizen TVs Troubleshooting Guide",
     "updated_at": "2026-11-25T17:32:40Z"
+  },
+  "27356288211859": {
+    "hash": "fead07eeaff6603a97c0e92cd1a0a4a3bd287e4c24e55b8cf95f8f08213f635c",
+    "slug": "how-to-use-icloud-calendar-with-optisigns",
+    "title": "How to Use iCloud Calendar with OptiSigns",
+    "updated_at": "2026-11-25T17:33:07Z"
+  },
+  "29792081890323": {
+    "hash": "eb16fe4735984fc1ea38afb66f55fef277107d8071b2327422d6e3f1f18d60a1",
+    "slug": "guide-for-creating-content-with-optisigns",
+    "title": "Guide for Creating Content with OptiSigns",
+    "updated_at": "2026-11-25T17:32:14Z"
   },
   "30304278652563": {
     "hash": "4a716b699618f2e172d3e5d675b31114e5e8167b8ec6cd35916fcb4545067fcc",
@@ -1883,59 +1889,23 @@
     "title": "How to Use Toast API Data with OptiSigns",
     "updated_at": "2026-11-25T17:32:02Z"
   },
-  "28598173096723": {
-    "hash": "e8dfb59f54677112439b9cfc1cefc8b85396dfd538464d6d519dd9aa38d0d61a",
-    "slug": "how-to-create-and-use-operational-schedules-hdmi-cec-rs-232",
-    "title": "How To Create and Use Operational Schedules (HDMI-CEC, RS-232)",
-    "updated_at": "2026-11-25T17:32:33Z"
-  },
   "29217646663187": {
     "hash": "4cbfdc051c0483def83694fd417efd26b89702dc809d25662e3aea215efe5e4d",
     "slug": "how-to-set-up-dynamic-data-mapping-with-optisync",
     "title": "How to Set Up Dynamic Data Mapping with OptiSync",
     "updated_at": "2026-11-25T17:32:28Z"
   },
-  "29792081890323": {
-    "hash": "eb16fe4735984fc1ea38afb66f55fef277107d8071b2327422d6e3f1f18d60a1",
-    "slug": "guide-for-creating-content-with-optisigns",
-    "title": "Guide for Creating Content with OptiSigns",
-    "updated_at": "2026-11-25T17:32:14Z"
-  },
-  "31449657955347": {
-    "hash": "25d6fa83c1539c5f69c9012dd33ae5af393e8797e5dc20f7abd9e8815ccf7df2",
-    "slug": "getting-started-with-touch-screen-kiosks",
-    "title": "Getting Started with Touch Screen Kiosks",
-    "updated_at": "2026-11-25T17:31:57Z"
+  "28598173096723": {
+    "hash": "e8dfb59f54677112439b9cfc1cefc8b85396dfd538464d6d519dd9aa38d0d61a",
+    "slug": "how-to-create-and-use-operational-schedules-hdmi-cec-rs-232",
+    "title": "How To Create and Use Operational Schedules (HDMI-CEC, RS-232)",
+    "updated_at": "2026-11-25T17:32:33Z"
   },
   "30310366838803": {
     "hash": "7684046829c63d5ff7da79b3523dda53e3ac800354db1b28c58bba0375ec2808",
     "slug": "enabling-lock-down-mode-on-touch-screen-devices",
     "title": "Enabling Lock Down Mode on Touch Screen Devices",
     "updated_at": "2026-11-25T17:32:06Z"
-  },
-  "31860170199955": {
-    "hash": "735a28453557e347c3091211ea248cb74505f5cfbe47b6a8ad5f8dbc735abc75",
-    "slug": "integrating-point-of-sale-pos-systems-to-build-digital-menu-boards-with-optisync",
-    "title": "Integrating Point-of-Sale (POS) Systems to Build Digital Menu Boards with OptiSync",
-    "updated_at": "2026-11-25T17:31:47Z"
-  },
-  "31695220475283": {
-    "hash": "3fb85f235c656e10531a3ad00af310e4aee982cd96ef87e4f353c46b67284598",
-    "slug": "configuring-mass-deployment-with-jamf-pro-mdm-on-apple-devices",
-    "title": "Configuring Mass Deployment with Jamf Pro MDM on Apple Devices",
-    "updated_at": "2026-11-25T17:31:52Z"
-  },
-  "34379983350163": {
-    "hash": "f1f53d4c474c624f2ebf127d1030a5850f029d1d6039d88a8593f7467585d974",
-    "slug": "accepted-payment-methods-and-currencies",
-    "title": "Accepted Payment Methods and Currencies",
-    "updated_at": "2026-11-25T17:31:25Z"
-  },
-  "33382537925267": {
-    "hash": "987e535515e0774cdb81dc088a7624752dd744379b66d0ce4efc50fb11e81f31",
-    "slug": "making-a-video-wall-with-optisigns-video-wall-app",
-    "title": "Making a Video Wall with OptiSigns (Video Wall App)",
-    "updated_at": "2026-11-25T17:31:33Z"
   },
   "33940834613139": {
     "hash": "4dca519470f7fdc76f7659085331441fd7720265b4a8e645bbade48ac7d7974d",
@@ -1949,11 +1919,29 @@
     "title": "How to Set Up a Power BI Service Principal for Use in OptiSigns",
     "updated_at": "2026-11-25T17:31:38Z"
   },
-  "360025626853": {
-    "hash": "038d5fd88e5da63f2031fd5504d9e4dc68dc995329b567902fb70cc92a1b1f2d",
-    "slug": "how-to-start-optisigns-automatically-when-devices-boot-up",
-    "title": "How to start OptiSigns automatically when devices boot up",
-    "updated_at": "2026-11-25T17:23:58Z"
+  "31860170199955": {
+    "hash": "735a28453557e347c3091211ea248cb74505f5cfbe47b6a8ad5f8dbc735abc75",
+    "slug": "integrating-point-of-sale-pos-systems-to-build-digital-menu-boards-with-optisync",
+    "title": "Integrating Point-of-Sale (POS) Systems to Build Digital Menu Boards with OptiSync",
+    "updated_at": "2026-11-25T17:31:47Z"
+  },
+  "34379983350163": {
+    "hash": "f1f53d4c474c624f2ebf127d1030a5850f029d1d6039d88a8593f7467585d974",
+    "slug": "accepted-payment-methods-and-currencies",
+    "title": "Accepted Payment Methods and Currencies",
+    "updated_at": "2026-11-25T17:31:25Z"
+  },
+  "31449657955347": {
+    "hash": "25d6fa83c1539c5f69c9012dd33ae5af393e8797e5dc20f7abd9e8815ccf7df2",
+    "slug": "getting-started-with-touch-screen-kiosks",
+    "title": "Getting Started with Touch Screen Kiosks",
+    "updated_at": "2026-11-25T17:31:57Z"
+  },
+  "31695220475283": {
+    "hash": "3fb85f235c656e10531a3ad00af310e4aee982cd96ef87e4f353c46b67284598",
+    "slug": "configuring-mass-deployment-with-jamf-pro-mdm-on-apple-devices",
+    "title": "Configuring Mass Deployment with Jamf Pro MDM on Apple Devices",
+    "updated_at": "2026-11-25T17:31:52Z"
   },
   "360033693534": {
     "hash": "59b774f5941c545feb847fe42bc6d2f5878f156e7552b4c82772703e69e1ace4",
@@ -1961,17 +1949,17 @@
     "title": "PowerPoint Resolution, Size for use with Digital Signage",
     "updated_at": "2026-11-25T17:24:03Z"
   },
-  "4411743936147": {
-    "hash": "b224f747a7a3eb57ae8ab956dfed78e1ac50f7459bc503ee0e62e33aaf5efb0c",
-    "slug": "how-to-connect-to-8021x-enterprise-wifi-on-raspberry-pi",
-    "title": "How to Connect to 802.1x Enterprise WiFi on Raspberry Pi",
-    "updated_at": "2026-11-25T17:25:15Z"
+  "27458261258387": {
+    "hash": "7d8d6aa42a0ca05eb67e6fde8f1d7501b9e6403d6dace36e3ff133f2c4933d19",
+    "slug": "move-screens-or-devices-from-one-account-to-another",
+    "title": "Move Screens or Devices from One Account to Another",
+    "updated_at": "2026-11-25T17:26:29Z"
   },
-  "360056090593": {
-    "hash": "f5235a87a670196b9ff9228f202e5fa076204939d40d98c56a3376070ad6d581",
-    "slug": "optisigns-side-menu-options",
-    "title": "OptiSigns Side Menu Options",
-    "updated_at": "2026-11-25T17:24:23Z"
+  "360025626853": {
+    "hash": "038d5fd88e5da63f2031fd5504d9e4dc68dc995329b567902fb70cc92a1b1f2d",
+    "slug": "how-to-start-optisigns-automatically-when-devices-boot-up",
+    "title": "How to start OptiSigns automatically when devices boot up",
+    "updated_at": "2026-11-25T17:23:58Z"
   },
   "360019588654": {
     "hash": "8de472e926a72f42dda3ea3a531e5fe4ab86e644b36b53c56caa613b24af623b",
@@ -1979,11 +1967,17 @@
     "title": "How to tell which Dropbox account that I linked to OptiSigns?",
     "updated_at": "2026-11-25T17:23:44Z"
   },
-  "27458261258387": {
-    "hash": "7d8d6aa42a0ca05eb67e6fde8f1d7501b9e6403d6dace36e3ff133f2c4933d19",
-    "slug": "move-screens-or-devices-from-one-account-to-another",
-    "title": "Move Screens or Devices from One Account to Another",
-    "updated_at": "2026-11-25T17:26:29Z"
+  "43657735780627": {
+    "hash": "55e0784473b2363a87674ba468e355e79cc3747786c5d2d63cc454737036fc46",
+    "slug": "user-management-example-chain-restaurant-or-retail-store-with-multiple-locations",
+    "title": "User Management Example - Chain Restaurant or Retail Store with Multiple Locations",
+    "updated_at": "2026-11-25T17:23:05Z"
+  },
+  "360024310813": {
+    "hash": "d795a280ac50075171672d7b27d80d8e74a25159092df438371848e66073fde3",
+    "slug": "how-to-use-a-pdf-with-optisigns",
+    "title": "How to use a PDF with OptiSigns",
+    "updated_at": "2026-11-25T17:18:54Z"
   },
   "360058345334": {
     "hash": "15c25e914d3106b81896c2195435abcfa5bf018c24438fcdd3b9f930cec9d108",
@@ -1991,11 +1985,35 @@
     "title": "How to run OptiSigns AI Add-on on start up in Windows",
     "updated_at": "2026-11-25T17:21:26Z"
   },
+  "360056090593": {
+    "hash": "f5235a87a670196b9ff9228f202e5fa076204939d40d98c56a3376070ad6d581",
+    "slug": "optisigns-side-menu-options",
+    "title": "OptiSigns Side Menu Options",
+    "updated_at": "2026-11-25T17:24:23Z"
+  },
+  "4411743936147": {
+    "hash": "b224f747a7a3eb57ae8ab956dfed78e1ac50f7459bc503ee0e62e33aaf5efb0c",
+    "slug": "how-to-connect-to-8021x-enterprise-wifi-on-raspberry-pi",
+    "title": "How to Connect to 802.1x Enterprise WiFi on Raspberry Pi",
+    "updated_at": "2026-11-25T17:25:15Z"
+  },
   "35184720136595": {
     "hash": "d68e39b5f4b3542c85ee8f668be358b986acad62b198f9a1bdf737e03b3d9795",
     "slug": "how-to-install-a-root-certificate-and-display-an-internal-website-on-screens",
     "title": "How to Install a Root Certificate and Display an Internal Website on Screens",
     "updated_at": "2026-11-25T17:31:20Z"
+  },
+  "33382537925267": {
+    "hash": "987e535515e0774cdb81dc088a7624752dd744379b66d0ce4efc50fb11e81f31",
+    "slug": "making-a-video-wall-with-optisigns-video-wall-app",
+    "title": "Making a Video Wall with OptiSigns (Video Wall App)",
+    "updated_at": "2026-11-25T17:31:33Z"
+  },
+  "40212027797523": {
+    "hash": "495e0966cad658a16c254519d80af61b98a73eaa2616bd2b03b8ed398c42faa1",
+    "slug": "disk-encryption",
+    "title": "Disk Encryption",
+    "updated_at": "2026-11-25T17:17:46Z"
   },
   "360040943374": {
     "hash": "60d172727a94d103b5d03f0a90a9f54c24b11782efb7d3a054f9bfd1d7e09546",
@@ -2003,17 +2021,41 @@
     "title": "Assign Default Content for Schedules",
     "updated_at": "2026-11-25T17:19:24Z"
   },
+  "53293393593491": {
+    "hash": "a7f6916106f00cc4b919facf97404edd559771377a71564a46c25fc24ca83235",
+    "slug": "refer-earn-optisigns-referral-program",
+    "title": "Refer & Earn: OptiSigns Referral Program",
+    "updated_at": "2026-11-25T17:16:45Z"
+  },
+  "53216900345875": {
+    "hash": "60d5fa88f82ec054a854f909eee3f679025974d27a902c8c14a4e700cafe9fae",
+    "slug": "what-access-does-optisigns-have-to-my-account-and-devices",
+    "title": "What Access Does OptiSigns Have to My Account and Devices?",
+    "updated_at": "2026-11-25T17:17:42Z"
+  },
   "360034883113": {
     "hash": "2979656f5000211eddc64504c04dea454e3bf9d90f94a4b099b3386baf01bdf7",
     "slug": "working-with-teams-and-security-levels",
     "title": "Working with Teams and Security Levels",
     "updated_at": "2026-11-25T17:18:22Z"
   },
-  "360024310813": {
-    "hash": "d795a280ac50075171672d7b27d80d8e74a25159092df438371848e66073fde3",
-    "slug": "how-to-use-a-pdf-with-optisigns",
-    "title": "How to use a PDF with OptiSigns",
-    "updated_at": "2026-11-25T17:18:54Z"
+  "57645638683411": {
+    "hash": "845d51b04559301bda3e42db50fb98eea7c0a6b4b3129ff25c667b578ffd97c5",
+    "slug": "the-new-designer-complete-feature-guide",
+    "title": "The New Designer: Complete Feature Guide",
+    "updated_at": "2026-11-25T17:20:22Z"
+  },
+  "42087942047379": {
+    "hash": "3412cee440fa611147a13647c9ff772bdc827ccb2435e11c7d1d7baae1435651",
+    "slug": "getting-started-with-designer",
+    "title": "Getting Started with Designer",
+    "updated_at": "2026-11-25T17:20:27Z"
+  },
+  "55906396437523": {
+    "hash": "0ea626780cffeb363b4275719328993a4297a982659aad7f69962652ee10f8f5",
+    "slug": "how-to-use-the-weather-radar-app",
+    "title": "How to Use the Weather Radar App",
+    "updated_at": "2026-11-25T17:15:38Z"
   },
   "41432385864595": {
     "hash": "b9c7abe798e577aa9e23bacf2c42222a6d184926fbc7a6dc1ca55d16bb06d424",
@@ -2027,29 +2069,11 @@
     "title": "Billing: Purchase Orders, Invoices and Tax Exemption",
     "updated_at": "2026-11-25T17:16:41Z"
   },
-  "43657735780627": {
-    "hash": "55e0784473b2363a87674ba468e355e79cc3747786c5d2d63cc454737036fc46",
-    "slug": "user-management-example-chain-restaurant-or-retail-store-with-multiple-locations",
-    "title": "User Management Example - Chain Restaurant or Retail Store with Multiple Locations",
-    "updated_at": "2026-11-25T17:23:05Z"
-  },
-  "53216900345875": {
-    "hash": "60d5fa88f82ec054a854f909eee3f679025974d27a902c8c14a4e700cafe9fae",
-    "slug": "what-access-does-optisigns-have-to-my-account-and-devices",
-    "title": "What Access Does OptiSigns Have to My Account and Devices?",
-    "updated_at": "2026-11-25T17:17:42Z"
-  },
-  "40212027797523": {
-    "hash": "495e0966cad658a16c254519d80af61b98a73eaa2616bd2b03b8ed398c42faa1",
-    "slug": "disk-encryption",
-    "title": "Disk Encryption",
-    "updated_at": "2026-11-25T17:17:46Z"
-  },
-  "53293393593491": {
-    "hash": "a7f6916106f00cc4b919facf97404edd559771377a71564a46c25fc24ca83235",
-    "slug": "refer-earn-optisigns-referral-program",
-    "title": "Refer & Earn: OptiSigns Referral Program",
-    "updated_at": "2026-11-25T17:16:45Z"
+  "56498363329683": {
+    "hash": "58e5ff0fcdf175e0e77c6473cbaa02ab94eef9dfd7c5dd1f0862067faa5738e7",
+    "slug": "how-to-use-the-air-quality-index-app",
+    "title": "How to Use the Air Quality Index App",
+    "updated_at": "2026-11-25T17:15:29Z"
   },
   "55709616003219": {
     "hash": "330b4265d1eb4016b9cf2ba4320991e2c27a43e4510eca84c5757c847385acaa",
@@ -2057,17 +2081,17 @@
     "title": "Using the X Social App / Add-On",
     "updated_at": "2026-11-25T17:14:54Z"
   },
-  "36911639377683": {
-    "hash": "e84de26a25ec036054643da7fc46e49ca69c3eb48aa6c88caaf859e9b8d49c1f",
-    "slug": "how-to-use-optisigns-with-microsoft-teams-rooms",
-    "title": "How to Use OptiSigns with Microsoft Teams Rooms",
-    "updated_at": "2026-11-25T17:11:15Z"
+  "53952018650515": {
+    "hash": "976573e2de28cc38d20d761d822b92122ea562778f82418633aa8d8aada891e3",
+    "slug": "how-to-display-databricks-dashboards-on-optisigns",
+    "title": "How to Display Databricks Dashboards on OptiSigns",
+    "updated_at": "2026-11-25T17:12:45Z"
   },
-  "55906396437523": {
-    "hash": "0ea626780cffeb363b4275719328993a4297a982659aad7f69962652ee10f8f5",
-    "slug": "how-to-use-the-weather-radar-app",
-    "title": "How to Use the Weather Radar App",
-    "updated_at": "2026-11-25T17:15:38Z"
+  "55447693635731": {
+    "hash": "d85cdf5edf5c51abdb1e995335a39349894b427bf189386636bd200e12c9fff1",
+    "slug": "how-to-display-grafana-dashboards-on-optisigns",
+    "title": "How to Display Grafana Dashboards on OptiSigns",
+    "updated_at": "2026-11-25T17:12:48Z"
   },
   "55640830295187": {
     "hash": "fa1aa647e6337e10b090f06ca6e3142159be0d217d0a6c9c4f539237af79d23a",
@@ -2075,29 +2099,23 @@
     "title": "Using the Japan Transit App",
     "updated_at": "2026-11-25T17:12:36Z"
   },
-  "42087942047379": {
-    "hash": "3412cee440fa611147a13647c9ff772bdc827ccb2435e11c7d1d7baae1435651",
-    "slug": "getting-started-with-designer",
-    "title": "Getting Started with Designer",
-    "updated_at": "2026-11-25T17:20:27Z"
-  },
-  "53952018650515": {
-    "hash": "976573e2de28cc38d20d761d822b92122ea562778f82418633aa8d8aada891e3",
-    "slug": "how-to-display-databricks-dashboards-on-optisigns",
-    "title": "How to Display Databricks Dashboards on OptiSigns",
-    "updated_at": "2026-11-25T17:12:45Z"
-  },
   "53095698149011": {
     "hash": "88cbcd22c3d988d5925edceeb818adde9e54cc24392824d263d09f66555c2b7b",
     "slug": "using-the-japan-earthquake-app",
     "title": "Using the Japan Earthquake App",
     "updated_at": "2026-11-25T17:12:31Z"
   },
-  "56498363329683": {
-    "hash": "58e5ff0fcdf175e0e77c6473cbaa02ab94eef9dfd7c5dd1f0862067faa5738e7",
-    "slug": "how-to-use-the-air-quality-index-app",
-    "title": "How to Use the Air Quality Index App",
-    "updated_at": "2026-11-25T17:15:29Z"
+  "55669121864979": {
+    "hash": "2671b5539035c806f85ae7a7d4da6ab40e231d23b308bb06ac49f055dc65652d",
+    "slug": "using-the-flight-schedule-app",
+    "title": "Using the Flight Schedule App",
+    "updated_at": "2026-11-25T17:12:27Z"
+  },
+  "36911639377683": {
+    "hash": "e84de26a25ec036054643da7fc46e49ca69c3eb48aa6c88caaf859e9b8d49c1f",
+    "slug": "how-to-use-optisigns-with-microsoft-teams-rooms",
+    "title": "How to Use OptiSigns with Microsoft Teams Rooms",
+    "updated_at": "2026-11-25T17:11:15Z"
   },
   "55416186918163": {
     "hash": "933af06d6f09c0fd9cfa881224d653610600166e9942ca0149561bf54aadc9a6",
@@ -2105,29 +2123,11 @@
     "title": "How to Get a Microsoft Teams Webhook URL for OptiSigns Broadcast",
     "updated_at": "2026-11-25T17:10:49Z"
   },
-  "48626115821459": {
-    "hash": "4efbccf0e502c7a9a405e539a2d210b9940a6e5c34fd3d7488f465aca09c2597",
-    "slug": "how-to-use-the-youtube-dashboard-app",
-    "title": "How to Use the YouTube Dashboard App",
-    "updated_at": "2026-11-25T17:03:44Z"
-  },
   "37966066335891": {
     "hash": "b54c43d565b7ebbf58515ecade296f066d48431d69606c908419baf5558372b7",
     "slug": "getting-started-with-an-optisigns-free-trial",
     "title": "Getting Started with an OptiSigns Free Trial",
     "updated_at": "2026-11-25T17:04:30Z"
-  },
-  "48751096814995": {
-    "hash": "4b5faf7d37332dd4f075928f4692f7a4c31a752239eb834a8ee9f6457cbd3f16",
-    "slug": "how-to-use-the-google-ads-dashboard-app",
-    "title": "How to Use the Google Ads Dashboard App",
-    "updated_at": "2026-11-25T17:03:41Z"
-  },
-  "57645638683411": {
-    "hash": "845d51b04559301bda3e42db50fb98eea7c0a6b4b3129ff25c667b578ffd97c5",
-    "slug": "the-new-designer-complete-feature-guide",
-    "title": "The New Designer: Complete Feature Guide",
-    "updated_at": "2026-11-25T17:20:22Z"
   },
   "44890229616403": {
     "hash": "acaf227078b0417c73cd8d35003cf926fe913623486e501029ee51231066c4c5",
@@ -2135,17 +2135,17 @@
     "title": "Using an Enterprise Network (802.1x) with OptiSigns",
     "updated_at": "2026-11-25T17:03:53Z"
   },
-  "51343184586643": {
-    "hash": "1da126338752db877191abaf95a276acc7fe8b79077ccbce9e650e27a4cb9402",
-    "slug": "connect-cisco-webex-rooms-to-optisigns-digital-signage",
-    "title": "Connect Cisco Webex Rooms to OptiSigns Digital Signage",
-    "updated_at": "2026-11-25T17:03:37Z"
+  "55450681344915": {
+    "hash": "739aabcf10a08367209bdac3b04a079c1d1dc659523fa346ef68fe11a9429398",
+    "slug": "connect-sharepoint-news-to-optisigns-digital-signage",
+    "title": "Connect SharePoint News to OptiSigns Digital Signage",
+    "updated_at": "2026-11-25T17:10:32Z"
   },
-  "55669121864979": {
-    "hash": "2671b5539035c806f85ae7a7d4da6ab40e231d23b308bb06ac49f055dc65652d",
-    "slug": "using-the-flight-schedule-app",
-    "title": "Using the Flight Schedule App",
-    "updated_at": "2026-11-25T17:12:27Z"
+  "48751096814995": {
+    "hash": "4b5faf7d37332dd4f075928f4692f7a4c31a752239eb834a8ee9f6457cbd3f16",
+    "slug": "how-to-use-the-google-ads-dashboard-app",
+    "title": "How to Use the Google Ads Dashboard App",
+    "updated_at": "2026-11-25T17:03:41Z"
   },
   "48656950622227": {
     "hash": "3aaf6fc48c7bce1e794ebeda49b27e6c3988b66263ad2901ee7dd7087faa2c54",
@@ -2159,47 +2159,29 @@
     "title": "Connect Zoom Rooms to OptiSigns Digital Signage",
     "updated_at": "2026-11-25T17:03:35Z"
   },
-  "39250660729747": {
-    "hash": "a3edaeb0ecec89ea9f79cdd0f3f920483e945eb58a947f2335f73e5e200747ba",
-    "slug": "how-to-use-the-tableau-app",
-    "title": "How to Use the Tableau App",
-    "updated_at": "2026-11-25T17:04:22Z"
-  },
-  "55447693635731": {
-    "hash": "d85cdf5edf5c51abdb1e995335a39349894b427bf189386636bd200e12c9fff1",
-    "slug": "how-to-display-grafana-dashboards-on-optisigns",
-    "title": "How to Display Grafana Dashboards on OptiSigns",
-    "updated_at": "2026-11-25T17:12:48Z"
-  },
-  "53028011485715": {
-    "hash": "a7bbaeb93d6aa842a8526e50f88296452845005f6339655e722fcb643119ef17",
-    "slug": "how-to-display-a-snowflake-dashboard-with-optisigns",
-    "title": "How to Display a Snowflake Dashboard with OptiSigns",
-    "updated_at": "2026-11-25T17:03:23Z"
-  },
-  "52412502456083": {
-    "hash": "154a8c8f4664d41c09351654aea7c50415927001d19170f395469fc6f303d284",
-    "slug": "connect-google-meet-hardware-to-optisigns-digital-signage",
-    "title": "Connect Google Meet Hardware to OptiSigns Digital Signage",
-    "updated_at": "2026-11-25T17:03:29Z"
-  },
-  "52523606879251": {
-    "hash": "5f3669750142dd9db6c32484e16bc0b2411c24393a92208b727d0c4a39de1ad0",
-    "slug": "optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app",
-    "title": "OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App",
-    "updated_at": "2026-11-25T17:03:27Z"
-  },
   "52113036672403": {
     "hash": "f0feb0a5f824bbe2bae90acbcd53be3fcd379ee2d7a1e2b390f29282999d332c",
     "slug": "room-integrations-turn-your-meeting-rooms-into-digital-signage",
     "title": "Room Integrations: Turn Your Meeting Rooms into Digital Signage",
     "updated_at": "2026-11-25T17:03:33Z"
   },
-  "55450681344915": {
-    "hash": "739aabcf10a08367209bdac3b04a079c1d1dc659523fa346ef68fe11a9429398",
-    "slug": "connect-sharepoint-news-to-optisigns-digital-signage",
-    "title": "Connect SharePoint News to OptiSigns Digital Signage",
-    "updated_at": "2026-11-25T17:10:32Z"
+  "39250660729747": {
+    "hash": "a3edaeb0ecec89ea9f79cdd0f3f920483e945eb58a947f2335f73e5e200747ba",
+    "slug": "how-to-use-the-tableau-app",
+    "title": "How to Use the Tableau App",
+    "updated_at": "2026-11-25T17:04:22Z"
+  },
+  "48626115821459": {
+    "hash": "4efbccf0e502c7a9a405e539a2d210b9940a6e5c34fd3d7488f465aca09c2597",
+    "slug": "how-to-use-the-youtube-dashboard-app",
+    "title": "How to Use the YouTube Dashboard App",
+    "updated_at": "2026-11-25T17:03:44Z"
+  },
+  "51343184586643": {
+    "hash": "1da126338752db877191abaf95a276acc7fe8b79077ccbce9e650e27a4cb9402",
+    "slug": "connect-cisco-webex-rooms-to-optisigns-digital-signage",
+    "title": "Connect Cisco Webex Rooms to OptiSigns Digital Signage",
+    "updated_at": "2026-11-25T17:03:37Z"
   },
   "52350277262483": {
     "hash": "7e0acc8ac1f1f510ac420b9db6dddb02fad3f86fd310a9a0f5b5f099e7d47e89",
@@ -2207,35 +2189,11 @@
     "title": "Connect Microsoft Teams Rooms to OptiSigns Digital Signage",
     "updated_at": "2026-11-25T17:03:31Z"
   },
-  "360049030453": {
-    "hash": "b1b11ed69c66b871098f68fcb74e98cd3c9459fb0131dda5555a1f79fc25663e",
-    "slug": "how-to-use-the-motivational-quote-app",
-    "title": "How to use the Motivational Quote App",
-    "updated_at": "2026-11-25T16:59:09Z"
-  },
-  "360016494933": {
-    "hash": "ec9c9d4439315cb91c9ca5e15ab8356d726b4a436b7803f8835dffa8abbfe75f",
-    "slug": "how-to-use-imovie-content-with-optisigns",
-    "title": "How to use iMovie content with OptiSigns?",
-    "updated_at": "2026-11-25T16:57:35Z"
-  },
-  "56498391179667": {
-    "hash": "580d4089a43c2a4ed8ea8e457a8697ae2e9a641fd79423cfbae48c4147068164",
-    "slug": "how-to-use-the-eventbrite-events-app",
-    "title": "How to Use the Eventbrite Events App",
-    "updated_at": "2026-11-25T17:02:45Z"
-  },
-  "360016253694": {
-    "hash": "3f83e163b73a23178ec3a758bb03f5b8d0ef8e3b292b80f56049208e4e00aee9",
-    "slug": "is-there-storage-limit-for-my-account",
-    "title": "Is there storage limit for my account?",
-    "updated_at": "2026-11-25T16:57:21Z"
-  },
-  "55416185869331": {
-    "hash": "cc7b0b8e8b074b989d4b3fbcd5d33b7cc5fb44fc2fb1928d7d6ee16d3c38a031",
-    "slug": "broadcast-send-scheduled-snapshots-of-your-dashboards",
-    "title": "Broadcast: Send Scheduled Snapshots of Your Dashboards",
-    "updated_at": "2026-11-25T17:03:09Z"
+  "52523606879251": {
+    "hash": "5f3669750142dd9db6c32484e16bc0b2411c24393a92208b727d0c4a39de1ad0",
+    "slug": "optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app",
+    "title": "OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App",
+    "updated_at": "2026-11-25T17:03:27Z"
   },
   "360042424294": {
     "hash": "7b68658f3f1b7e2edbee58ff2ab32c410d4f6bdf7a4b412837e01fb26cc4ccb5",
@@ -2243,17 +2201,41 @@
     "title": "How far back or how many posts will be fetched for my Social Walls?",
     "updated_at": "2026-11-25T16:57:25Z"
   },
-  "55719322614803": {
-    "hash": "ab9251dae4365fc37e7fd154af59b0a2424224e9e68fe90fd1abad0a733ee8b1",
-    "slug": "inbound-webhook-datasources-in-designer",
-    "title": "Inbound Webhook DataSources in Designer",
-    "updated_at": "2026-11-25T17:02:55Z"
+  "360016494933": {
+    "hash": "ec9c9d4439315cb91c9ca5e15ab8356d726b4a436b7803f8835dffa8abbfe75f",
+    "slug": "how-to-use-imovie-content-with-optisigns",
+    "title": "How to use iMovie content with OptiSigns?",
+    "updated_at": "2026-11-25T16:57:35Z"
   },
-  "1500009498782": {
-    "hash": "ebcbb5cee190c0afec9068f01bf6de4e0e323b46f4a82de5325a9bb1fec15d60",
-    "slug": "how-to-replaceupdate-an-existing-asset-image-video-documents",
-    "title": "How to replace/update an existing asset (image, video, documents)",
-    "updated_at": "2026-11-25T16:57:01Z"
+  "53028011485715": {
+    "hash": "a7bbaeb93d6aa842a8526e50f88296452845005f6339655e722fcb643119ef17",
+    "slug": "how-to-display-a-snowflake-dashboard-with-optisigns",
+    "title": "How to Display a Snowflake Dashboard with OptiSigns",
+    "updated_at": "2026-11-25T17:03:23Z"
+  },
+  "56498391179667": {
+    "hash": "580d4089a43c2a4ed8ea8e457a8697ae2e9a641fd79423cfbae48c4147068164",
+    "slug": "how-to-use-the-eventbrite-events-app",
+    "title": "How to Use the Eventbrite Events App",
+    "updated_at": "2026-11-25T17:02:45Z"
+  },
+  "52412502456083": {
+    "hash": "154a8c8f4664d41c09351654aea7c50415927001d19170f395469fc6f303d284",
+    "slug": "connect-google-meet-hardware-to-optisigns-digital-signage",
+    "title": "Connect Google Meet Hardware to OptiSigns Digital Signage",
+    "updated_at": "2026-11-25T17:03:29Z"
+  },
+  "360049030453": {
+    "hash": "b1b11ed69c66b871098f68fcb74e98cd3c9459fb0131dda5555a1f79fc25663e",
+    "slug": "how-to-use-the-motivational-quote-app",
+    "title": "How to use the Motivational Quote App",
+    "updated_at": "2026-11-25T16:59:09Z"
+  },
+  "360016253694": {
+    "hash": "3f83e163b73a23178ec3a758bb03f5b8d0ef8e3b292b80f56049208e4e00aee9",
+    "slug": "is-there-storage-limit-for-my-account",
+    "title": "Is there storage limit for my account?",
+    "updated_at": "2026-11-25T16:57:21Z"
   },
   "55895814798739": {
     "hash": "ab3a7c5d165a4bc6ce8840a984aacb87bb624607188463b619cd95b221f534c9",
@@ -2261,11 +2243,17 @@
     "title": "How to Display Salesforce Dashboards and Reports on OptiSigns",
     "updated_at": "2026-11-25T17:02:53Z"
   },
-  "18399492388371": {
-    "hash": "ef60bbe1802f2ecba64bb85862221aecf059f59ce750b1bc44d62247b6553fe9",
-    "slug": "how-to-customize-the-thumbnail-of-files-assets-and-folders",
-    "title": "How to Customize the Thumbnail of Files, Assets, and Folders",
-    "updated_at": "2026-11-25T16:56:14Z"
+  "55719322614803": {
+    "hash": "ab9251dae4365fc37e7fd154af59b0a2424224e9e68fe90fd1abad0a733ee8b1",
+    "slug": "inbound-webhook-datasources-in-designer",
+    "title": "Inbound Webhook DataSources in Designer",
+    "updated_at": "2026-11-25T17:02:55Z"
+  },
+  "55416185869331": {
+    "hash": "cc7b0b8e8b074b989d4b3fbcd5d33b7cc5fb44fc2fb1928d7d6ee16d3c38a031",
+    "slug": "broadcast-send-scheduled-snapshots-of-your-dashboards",
+    "title": "Broadcast: Send Scheduled Snapshots of Your Dashboards",
+    "updated_at": "2026-11-25T17:03:09Z"
   },
   "360034219593": {
     "hash": "6e12f111aaabcc0cd3b84c55c66320767c3f4bfec3a35690a00218769d9c349b",
@@ -2273,29 +2261,23 @@
     "title": "PowerPoint Transition and Animation effect",
     "updated_at": "2026-11-25T16:56:25Z"
   },
+  "18399492388371": {
+    "hash": "ef60bbe1802f2ecba64bb85862221aecf059f59ce750b1bc44d62247b6553fe9",
+    "slug": "how-to-customize-the-thumbnail-of-files-assets-and-folders",
+    "title": "How to Customize the Thumbnail of Files, Assets, and Folders",
+    "updated_at": "2026-11-25T16:56:14Z"
+  },
+  "1500009498782": {
+    "hash": "ebcbb5cee190c0afec9068f01bf6de4e0e323b46f4a82de5325a9bb1fec15d60",
+    "slug": "how-to-replaceupdate-an-existing-asset-image-video-documents",
+    "title": "How to replace/update an existing asset (image, video, documents)",
+    "updated_at": "2026-11-25T16:57:01Z"
+  },
   "4428997257491": {
     "hash": "cbcc934537a5581674b733b3cfa72da9b78eb537f4444ce61042df442f6d61bc",
     "slug": "how-to-organize-templates-and-share-across-teams",
     "title": "How to organize templates and share across teams ",
     "updated_at": "2026-11-25T16:55:52Z"
-  },
-  "360053211594": {
-    "hash": "d6dec224c6f7a69d3a9c8eefda205ccd2857944920c37959de24630ff69a779d",
-    "slug": "set-optisigns-as-screensaver-on-windows",
-    "title": "Set OptiSigns as ScreenSaver on Windows",
-    "updated_at": "2026-11-25T16:57:04Z"
-  },
-  "4404616139411": {
-    "hash": "f11ea91a0c5ab0a2001da66b35116d6c9449253cba2e1137e6cc74866dafadeb",
-    "slug": "add-1-or-multiple-assets-to-many-playlists-at-the-same-time",
-    "title": "Add 1 or multiple assets to many playlists at the same time",
-    "updated_at": "2026-11-25T16:55:08Z"
-  },
-  "4407068788883": {
-    "hash": "fbf31f7db134f842a0fb7c764688e6c77268569353848bf1a8ff31c0bf0d9c6c",
-    "slug": "map-view-screen-location-settings",
-    "title": "Map View & Screen Location settings",
-    "updated_at": "2026-11-25T16:55:35Z"
   },
   "360016253574": {
     "hash": "5b16f4c398926086b849448dcd607b4a59d653701acb307bfa26217b65e901e6",
@@ -2303,17 +2285,29 @@
     "title": "How do I suggest new features, improvement?",
     "updated_at": "2026-11-25T16:55:16Z"
   },
-  "4416704273811": {
-    "hash": "477016532ba382439a5db0f0d9ae420d996956b867a93ed5122beff85f8642f4",
-    "slug": "manually-control-playlist-playback-with-optisigns",
-    "title": "Manually control playlist playback with OptiSigns",
-    "updated_at": "2026-11-25T16:54:39Z"
+  "360053211594": {
+    "hash": "d6dec224c6f7a69d3a9c8eefda205ccd2857944920c37959de24630ff69a779d",
+    "slug": "set-optisigns-as-screensaver-on-windows",
+    "title": "Set OptiSigns as ScreenSaver on Windows",
+    "updated_at": "2026-11-25T16:57:04Z"
   },
-  "25273043501587": {
-    "hash": "21a694d923bb074d188fb5f2b19594b9872bfedea78337b488ecb189e89df729",
-    "slug": "how-to-lockdown-ipadsingle-app-with-guided-accessibility",
-    "title": "How to Lockdown iPad/Single App with Guided Accessibility",
-    "updated_at": "2026-11-25T16:54:31Z"
+  "4407068788883": {
+    "hash": "fbf31f7db134f842a0fb7c764688e6c77268569353848bf1a8ff31c0bf0d9c6c",
+    "slug": "map-view-screen-location-settings",
+    "title": "Map View & Screen Location settings",
+    "updated_at": "2026-11-25T16:55:35Z"
+  },
+  "4404616139411": {
+    "hash": "f11ea91a0c5ab0a2001da66b35116d6c9449253cba2e1137e6cc74866dafadeb",
+    "slug": "add-1-or-multiple-assets-to-many-playlists-at-the-same-time",
+    "title": "Add 1 or multiple assets to many playlists at the same time",
+    "updated_at": "2026-11-25T16:55:08Z"
+  },
+  "1500010436341": {
+    "hash": "edba166779b6a104b3720c753e2f1d71352125b9e5b918e36258f6c28da06b39",
+    "slug": "adjust-the-gpu-memory-on-the-raspberry-pi",
+    "title": "Adjust the GPU memory on the Raspberry Pi",
+    "updated_at": "2026-09-28T17:02:14Z"
   },
   "360063098753": {
     "hash": "7814bc8b2344f5d24b59b28e4f2b0eeded72af610cd129b43675f05cfec25b6a",
@@ -2327,23 +2321,11 @@
     "title": "Synchronized playback (Sync Play) feature",
     "updated_at": "2026-11-25T16:54:43Z"
   },
-  "39080869746067": {
-    "hash": "aee44158246886bf3c706b5b8f8eac24dac474fa39230441ddfb72df80cfdf23",
-    "slug": "handle-oauth-authentication-using-api-gateway-pre-request-configuration",
-    "title": "Handle OAuth Authentication using API Gateway Pre-request Configuration",
-    "updated_at": "2026-11-25T16:53:06Z"
-  },
-  "15861880059283": {
-    "hash": "af960f0c082519654037a7f6415778af9f7117a6530aef76f5da22b02bb3e53d",
-    "slug": "silent-installation-process-for-optisigns-player-on-windows",
-    "title": "Silent Installation process for OptiSigns Player on Windows",
-    "updated_at": "2026-11-25T16:53:32Z"
-  },
-  "1500003244381": {
-    "hash": "40b026b0bfd7317e8ce7bea0d9ef03c63555c5311c026deaefc844f4eed92ec6",
-    "slug": "about-the-onhold-devices-folder",
-    "title": "About the OnHold Devices Folder",
-    "updated_at": "2026-11-16T19:20:06Z"
+  "25273043501587": {
+    "hash": "21a694d923bb074d188fb5f2b19594b9872bfedea78337b488ecb189e89df729",
+    "slug": "how-to-lockdown-ipadsingle-app-with-guided-accessibility",
+    "title": "How to Lockdown iPad/Single App with Guided Accessibility",
+    "updated_at": "2026-11-25T16:54:31Z"
   },
   "360051014773": {
     "hash": "b99cd84dca09b423d239f90c5e6c813f6e84a211b5d4792297143ca7c5608bc3",
@@ -2351,11 +2333,41 @@
     "title": "Show YouTube video's subtitle/closed caption",
     "updated_at": "2026-09-14T11:06:00Z"
   },
-  "1500010436341": {
-    "hash": "edba166779b6a104b3720c753e2f1d71352125b9e5b918e36258f6c28da06b39",
-    "slug": "adjust-the-gpu-memory-on-the-raspberry-pi",
-    "title": "Adjust the GPU memory on the Raspberry Pi",
-    "updated_at": "2026-09-28T17:02:14Z"
+  "5149077938835": {
+    "hash": "190a5569973acfb1f19452f8e735db786447dfba07704aa3d67950ebda26ad39",
+    "slug": "how-to-use-the-advanced-website-app",
+    "title": "How to Use the Advanced Website App",
+    "updated_at": "2026-11-25T16:51:45Z"
+  },
+  "15861880059283": {
+    "hash": "af960f0c082519654037a7f6415778af9f7117a6530aef76f5da22b02bb3e53d",
+    "slug": "silent-installation-process-for-optisigns-player-on-windows",
+    "title": "Silent Installation process for OptiSigns Player on Windows",
+    "updated_at": "2026-11-25T16:53:32Z"
+  },
+  "4416704273811": {
+    "hash": "477016532ba382439a5db0f0d9ae420d996956b867a93ed5122beff85f8642f4",
+    "slug": "manually-control-playlist-playback-with-optisigns",
+    "title": "Manually control playlist playback with OptiSigns",
+    "updated_at": "2026-11-25T16:54:39Z"
+  },
+  "39080869746067": {
+    "hash": "aee44158246886bf3c706b5b8f8eac24dac474fa39230441ddfb72df80cfdf23",
+    "slug": "handle-oauth-authentication-using-api-gateway-pre-request-configuration",
+    "title": "Handle OAuth Authentication using API Gateway Pre-request Configuration",
+    "updated_at": "2026-11-25T16:53:06Z"
+  },
+  "1500003244381": {
+    "hash": "40b026b0bfd7317e8ce7bea0d9ef03c63555c5311c026deaefc844f4eed92ec6",
+    "slug": "about-the-onhold-devices-folder",
+    "title": "About the OnHold Devices Folder",
+    "updated_at": "2026-11-16T19:20:06Z"
+  },
+  "360035538093": {
+    "hash": "5b32768db277a77b2a56c9d717211e559bb5e08545f72579455ededb00a92a63",
+    "slug": "my-image-content-are-bleeding-off-the-screens-with-fire-tv-need-screen-calibrati",
+    "title": "My image, content are bleeding off the screens with Fire TV (need screen calibration)",
+    "updated_at": "2026-09-10T09:41:12Z"
   },
   "4404879296403": {
     "hash": "6224cb686fe4dc4fad3db65d49c13ddefcd2503221f163613b9a2ff4286259fb",
@@ -2369,28 +2381,16 @@
     "title": "What if the OptiSigns app does not auto-start on an Android TV?",
     "updated_at": "2026-09-10T09:48:59Z"
   },
-  "360035538093": {
-    "hash": "5b32768db277a77b2a56c9d717211e559bb5e08545f72579455ededb00a92a63",
-    "slug": "my-image-content-are-bleeding-off-the-screens-with-fire-tv-need-screen-calibrati",
-    "title": "My image, content are bleeding off the screens with Fire TV (need screen calibration)",
-    "updated_at": "2026-09-10T09:41:12Z"
-  },
-  "5149077938835": {
-    "hash": "190a5569973acfb1f19452f8e735db786447dfba07704aa3d67950ebda26ad39",
-    "slug": "how-to-use-the-advanced-website-app",
-    "title": "How to Use the Advanced Website App",
-    "updated_at": "2026-11-25T16:51:45Z"
+  "36501302096915": {
+    "hash": "5c595d4fc310bb3c2de4dcafad7abc1f7ef6cf6b755a2a419aa340cc4aed25ec",
+    "slug": "how-to-access-the-troubleshooting-page-of-the-optisigns-player",
+    "title": "How to access the Troubleshooting page of the OptiSigns Player",
+    "updated_at": "2026-09-10T16:15:36Z"
   },
   "23629657318547": {
     "hash": "c7087ba88163d969562a2f1c44bc8574104b0f79166730bc981a5ba244fe5227",
     "slug": "how-to-get-google-review-link",
     "title": "How to get Google Review link",
     "updated_at": "2025-09-04T16:54:55Z"
-  },
-  "36501302096915": {
-    "hash": "5c595d4fc310bb3c2de4dcafad7abc1f7ef6cf6b755a2a419aa340cc4aed25ec",
-    "slug": "how-to-access-the-troubleshooting-page-of-the-optisigns-player",
-    "title": "How to access the Troubleshooting page of the OptiSigns Player",
-    "updated_at": "2026-09-10T16:15:36Z"
   }
 }

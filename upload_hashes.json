@@ -1,59 +1,19 @@
 {
-  "adjust-the-gpu-memory-on-the-raspberry-pi.md": {
-    "hash": "edba166779b6a104b3720c753e2f1d71352125b9e5b918e36258f6c28da06b39",
-    "doc_name": "uploaded:adjust-the-gpu-memory-on-the-raspberry-pi.md"
-  },
-  "how-to-access-the-troubleshooting-page-of-the-optisigns-player.md": {
-    "hash": "5c595d4fc310bb3c2de4dcafad7abc1f7ef6cf6b755a2a419aa340cc4aed25ec",
-    "doc_name": "uploaded:how-to-access-the-troubleshooting-page-of-the-optisigns-player.md"
-  },
-  "how-to-clean-data-on-the-optisigns-android-stick.md": {
-    "hash": "6224cb686fe4dc4fad3db65d49c13ddefcd2503221f163613b9a2ff4286259fb",
-    "doc_name": "uploaded:how-to-clean-data-on-the-optisigns-android-stick.md"
-  },
-  "how-to-get-google-review-link.md": {
-    "hash": "c7087ba88163d969562a2f1c44bc8574104b0f79166730bc981a5ba244fe5227",
-    "doc_name": "uploaded:how-to-get-google-review-link.md"
-  },
-  "my-image-content-are-bleeding-off-the-screens-with-fire-tv-need-screen-calibrati.md": {
-    "hash": "5b32768db277a77b2a56c9d717211e559bb5e08545f72579455ededb00a92a63",
-    "doc_name": "uploaded:my-image-content-are-bleeding-off-the-screens-with-fire-tv-need-screen-calibrati.md"
-  },
-  "show-youtube-videos-subtitleclosed-caption.md": {
-    "hash": "b99cd84dca09b423d239f90c5e6c813f6e84a211b5d4792297143ca7c5608bc3",
-    "doc_name": "uploaded:show-youtube-videos-subtitleclosed-caption.md"
-  },
-  "what-if-the-optisigns-app-does-not-auto-start-on-an-android-tv.md": {
-    "hash": "2c80c756e6555fa68e2e80c5732e650b5110b6bec57bd8c7bb57b70ddf1ec81e",
-    "doc_name": "uploaded:what-if-the-optisigns-app-does-not-auto-start-on-an-android-tv.md"
-  },
-  "advanced-how-to-manually-install-activate-optisigns-remote-agent-on-linux-or-ras.md": {
-    "hash": "bc58e8af98d6b7bc4c8182e05a3cb050aa28bcc3f9a86e25c01108145cad09d9",
-    "doc_name": "uploaded:advanced-how-to-manually-install-activate-optisigns-remote-agent-on-linux-or-ras.md"
+  "about-the-onhold-devices-folder.md": {
+    "hash": "40b026b0bfd7317e8ce7bea0d9ef03c63555c5311c026deaefc844f4eed92ec6",
+    "doc_name": "uploaded:about-the-onhold-devices-folder.md"
   },
   "accepted-payment-methods-and-currencies.md": {
     "hash": "f1f53d4c474c624f2ebf127d1030a5850f029d1d6039d88a8593f7467585d974",
     "doc_name": "uploaded:accepted-payment-methods-and-currencies.md"
   },
-  "about-the-onhold-devices-folder.md": {
-    "hash": "40b026b0bfd7317e8ce7bea0d9ef03c63555c5311c026deaefc844f4eed92ec6",
-    "doc_name": "uploaded:about-the-onhold-devices-folder.md"
-  },
   "add-1-or-multiple-assets-to-many-playlists-at-the-same-time.md": {
     "hash": "f11ea91a0c5ab0a2001da66b35116d6c9449253cba2e1137e6cc74866dafadeb",
     "doc_name": "uploaded:add-1-or-multiple-assets-to-many-playlists-at-the-same-time.md"
   },
-  "advanced-how-to-assign-security-for-users-to-only-edit-certain-zones-of-the-scre.md": {
-    "hash": "34035e546f34019ab06434404a4fb926695a29d74fb1909e2ea166b2ca189939",
-    "doc_name": "uploaded:advanced-how-to-assign-security-for-users-to-only-edit-certain-zones-of-the-scre.md"
-  },
-  "advanced-proof-of-play-or-playback-report.md": {
-    "hash": "245c2628b24bdd35dd0bae2fca836fa39fe20bced84d4416e430911033a5c24b",
-    "doc_name": "uploaded:advanced-proof-of-play-or-playback-report.md"
-  },
-  "advanced-how-to-install-activate-optisigns-remote-agent-on-windows.md": {
-    "hash": "00c827374a78928693e829b65904dede94335204a65c6bf577e490923071c628",
-    "doc_name": "uploaded:advanced-how-to-install-activate-optisigns-remote-agent-on-windows.md"
+  "adjust-the-gpu-memory-on-the-raspberry-pi.md": {
+    "hash": "edba166779b6a104b3720c753e2f1d71352125b9e5b918e36258f6c28da06b39",
+    "doc_name": "uploaded:adjust-the-gpu-memory-on-the-raspberry-pi.md"
   },
   "advanced-custom-domain-mapping.md": {
     "hash": "002e8ee2df33b5c40076fdde3800a7aebd187e433bb2c20b9141d3f164b26a7c",
@@ -63,89 +23,105 @@
     "hash": "557096ff12e22929f89f5375281e11f0eb95fa425c100715f16a991d1757388a",
     "doc_name": "uploaded:advanced-enforce-sso-login-for-your-account.md"
   },
+  "advanced-how-to-assign-security-for-users-to-only-edit-certain-zones-of-the-scre.md": {
+    "hash": "34035e546f34019ab06434404a4fb926695a29d74fb1909e2ea166b2ca189939",
+    "doc_name": "uploaded:advanced-how-to-assign-security-for-users-to-only-edit-certain-zones-of-the-scre.md"
+  },
+  "advanced-how-to-install-activate-optisigns-remote-agent-on-windows.md": {
+    "hash": "00c827374a78928693e829b65904dede94335204a65c6bf577e490923071c628",
+    "doc_name": "uploaded:advanced-how-to-install-activate-optisigns-remote-agent-on-windows.md"
+  },
+  "advanced-how-to-manually-install-activate-optisigns-remote-agent-on-linux-or-ras.md": {
+    "hash": "bc58e8af98d6b7bc4c8182e05a3cb050aa28bcc3f9a86e25c01108145cad09d9",
+    "doc_name": "uploaded:advanced-how-to-manually-install-activate-optisigns-remote-agent-on-linux-or-ras.md"
+  },
   "advanced-playlist-item-playback-control-campaign-management.md": {
     "hash": "497d4b6fd2b9f40dc05632e7a36950f8bc87f8be90dc4e8d43cb4fb061e865a0",
     "doc_name": "uploaded:advanced-playlist-item-playback-control-campaign-management.md"
   },
-  "ai-camera-app-quick-start.md": {
-    "hash": "04558c416edd768affdc87558ef5a9a97ee2eb02a292b6038e91337f78a1a991",
-    "doc_name": "uploaded:ai-camera-app-quick-start.md"
+  "advanced-proof-of-play-or-playback-report.md": {
+    "hash": "245c2628b24bdd35dd0bae2fca836fa39fe20bced84d4416e430911033a5c24b",
+    "doc_name": "uploaded:advanced-proof-of-play-or-playback-report.md"
   },
   "advanced-security-managing-user-roles.md": {
     "hash": "e42e593e4e117392861b7c36702d5b7e06fa0b5efc0896650aaa69566df7502e",
     "doc_name": "uploaded:advanced-security-managing-user-roles.md"
   },
+  "ai-camera-app-quick-start.md": {
+    "hash": "04558c416edd768affdc87558ef5a9a97ee2eb02a292b6038e91337f78a1a991",
+    "doc_name": "uploaded:ai-camera-app-quick-start.md"
+  },
   "ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md": {
     "hash": "4df7bab9ee185695fbde3697b0efd8f1e3d252e614e8efb5d5bdaf1f91403f05",
     "doc_name": "uploaded:ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md"
-  },
-  "amazon-tv-firestick-troubleshooting-guide.md": {
-    "hash": "08b12009eb9387b1b27929b21ce69654a118110cbef39ab5f5604a951faf0fea",
-    "doc_name": "uploaded:amazon-tv-firestick-troubleshooting-guide.md"
-  },
-  "api-reference.md": {
-    "hash": "07d32955eeb21ce4ad257539fd9b31cb56aebe07a4168dba03806b094e55a497",
-    "doc_name": "uploaded:api-reference.md"
-  },
-  "amazon-signage-devices-signage-sticks-and-signage-displays.md": {
-    "hash": "3a075c1cb0c0410cc7b6aebbdefbab6ca307e4133751d1dd8d9b0a05ad718f71",
-    "doc_name": "uploaded:amazon-signage-devices-signage-sticks-and-signage-displays.md"
-  },
-  "android-tv-chromecast.md": {
-    "hash": "5efaf7ea9f3e0621cdad564554eb62906490899425336c52551ec8e515c1d43b",
-    "doc_name": "uploaded:android-tv-chromecast.md"
   },
   "amazon-fire-stick-and-security-considerations.md": {
     "hash": "421c0b3fe1ddf42a2713a052e39c2f758e5c53f7b104fd8eb6fbcc207477fdef",
     "doc_name": "uploaded:amazon-fire-stick-and-security-considerations.md"
   },
+  "amazon-signage-devices-signage-sticks-and-signage-displays.md": {
+    "hash": "3a075c1cb0c0410cc7b6aebbdefbab6ca307e4133751d1dd8d9b0a05ad718f71",
+    "doc_name": "uploaded:amazon-signage-devices-signage-sticks-and-signage-displays.md"
+  },
+  "amazon-tv-firestick-troubleshooting-guide.md": {
+    "hash": "08b12009eb9387b1b27929b21ce69654a118110cbef39ab5f5604a951faf0fea",
+    "doc_name": "uploaded:amazon-tv-firestick-troubleshooting-guide.md"
+  },
+  "android-tv-chromecast.md": {
+    "hash": "5efaf7ea9f3e0621cdad564554eb62906490899425336c52551ec8e515c1d43b",
+    "doc_name": "uploaded:android-tv-chromecast.md"
+  },
   "animation.md": {
     "hash": "da14493b1c92ed38cb54b7ee2e6a903f0e7c86347604d966533d492f488c8050",
     "doc_name": "uploaded:animation.md"
+  },
+  "api-reference.md": {
+    "hash": "07d32955eeb21ce4ad257539fd9b31cb56aebe07a4168dba03806b094e55a497",
+    "doc_name": "uploaded:api-reference.md"
   },
   "apple-tv-player-release-notes-limitations.md": {
     "hash": "832965ca879cf4a868ab72bd5fc3f908a65fc8eb4666b12386febcc543129068",
     "doc_name": "uploaded:apple-tv-player-release-notes-limitations.md"
   },
-  "audience-intelligence-ai-camera-faqs.md": {
-    "hash": "4e1a15bd2029d460c5e0c3d6573ce1f0feff75e8efbd3fa2f74d719bc147b52d",
-    "doc_name": "uploaded:audience-intelligence-ai-camera-faqs.md"
-  },
-  "billing-purchase-orders-invoices-and-tax-exemption.md": {
-    "hash": "9c5930d9eb9d500b2ac22fca8a9dae4cdaf9d75de6577d0e064dc1c03694eb44",
-    "doc_name": "uploaded:billing-purchase-orders-invoices-and-tax-exemption.md"
-  },
-  "brightsign-players.md": {
-    "hash": "b3970fec860f66847ff7da10e8b0620cba365c5f4df082f36a7d307e94e6a74d",
-    "doc_name": "uploaded:brightsign-players.md"
+  "assign-content-to-your-screens.md": {
+    "hash": "91aa330d8942b86ca6c2e15a9f0aad7aae458ce2674094acbb690eb0bca2a73a",
+    "doc_name": "uploaded:assign-content-to-your-screens.md"
   },
   "assign-default-content-for-schedules.md": {
     "hash": "60d172727a94d103b5d03f0a90a9f54c24b11782efb7d3a054f9bfd1d7e09546",
     "doc_name": "uploaded:assign-default-content-for-schedules.md"
   },
-  "broadcast-send-scheduled-snapshots-of-your-dashboards.md": {
-    "hash": "cc7b0b8e8b074b989d4b3fbcd5d33b7cc5fb44fc2fb1928d7d6ee16d3c38a031",
-    "doc_name": "uploaded:broadcast-send-scheduled-snapshots-of-your-dashboards.md"
+  "audience-intelligence-ai-camera-faqs.md": {
+    "hash": "4e1a15bd2029d460c5e0c3d6573ce1f0feff75e8efbd3fa2f74d719bc147b52d",
+    "doc_name": "uploaded:audience-intelligence-ai-camera-faqs.md"
+  },
+  "billing-changing-plans-or-screen-counts.md": {
+    "hash": "8107d03876e9c4b990eeb8a301f32eb73e9595b6b2c6c83711b0a3f2e4af5ff6",
+    "doc_name": "uploaded:billing-changing-plans-or-screen-counts.md"
   },
   "billing-details-failed-payments-receipts.md": {
     "hash": "6bed0568b81c758a1740cb1d00caee8cec388dc9ec6aa8b7e6f53efa6e166ba4",
     "doc_name": "uploaded:billing-details-failed-payments-receipts.md"
   },
-  "brand-kit-and-enforcing-brand-guidelines.md": {
-    "hash": "a5161958c8983db3dac0139a426273e4604e025ee5fa171ecb8dd9a229749d3d",
-    "doc_name": "uploaded:brand-kit-and-enforcing-brand-guidelines.md"
-  },
   "billing-for-multiple-locations-sub-accounts-and-team-billing.md": {
     "hash": "a609407103d4bc36d00586523395dd1e67e335cf514efb077c6b106d000a888a",
     "doc_name": "uploaded:billing-for-multiple-locations-sub-accounts-and-team-billing.md"
   },
-  "assign-content-to-your-screens.md": {
-    "hash": "91aa330d8942b86ca6c2e15a9f0aad7aae458ce2674094acbb690eb0bca2a73a",
-    "doc_name": "uploaded:assign-content-to-your-screens.md"
+  "billing-purchase-orders-invoices-and-tax-exemption.md": {
+    "hash": "9c5930d9eb9d500b2ac22fca8a9dae4cdaf9d75de6577d0e064dc1c03694eb44",
+    "doc_name": "uploaded:billing-purchase-orders-invoices-and-tax-exemption.md"
   },
-  "billing-changing-plans-or-screen-counts.md": {
-    "hash": "8107d03876e9c4b990eeb8a301f32eb73e9595b6b2c6c83711b0a3f2e4af5ff6",
-    "doc_name": "uploaded:billing-changing-plans-or-screen-counts.md"
+  "brand-kit-and-enforcing-brand-guidelines.md": {
+    "hash": "a5161958c8983db3dac0139a426273e4604e025ee5fa171ecb8dd9a229749d3d",
+    "doc_name": "uploaded:brand-kit-and-enforcing-brand-guidelines.md"
+  },
+  "brightsign-players.md": {
+    "hash": "b3970fec860f66847ff7da10e8b0620cba365c5f4df082f36a7d307e94e6a74d",
+    "doc_name": "uploaded:brightsign-players.md"
+  },
+  "broadcast-send-scheduled-snapshots-of-your-dashboards.md": {
+    "hash": "cc7b0b8e8b074b989d4b3fbcd5d33b7cc5fb44fc2fb1928d7d6ee16d3c38a031",
+    "doc_name": "uploaded:broadcast-send-scheduled-snapshots-of-your-dashboards.md"
   },
   "build-integrations-using-the-optisigns-enterprise-app.md": {
     "hash": "8e72a06b798e06130794c40a1adb17912e368600306dfe6404fa63b9cd961150",
@@ -167,65 +143,73 @@
     "hash": "06992cdaf2dc6b93b550c106674c1c95d51474346336cf84940748d0634c050f",
     "doc_name": "uploaded:chromeos-pwa-instructions.md"
   },
-  "connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md": {
-    "hash": "912d9aa47fe15326e0441cb9cc42f1b841c6ee281467aef4a30c136d6079255d",
-    "doc_name": "uploaded:connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md"
-  },
   "clean-install-of-optisigns-player-on-windows.md": {
     "hash": "6624804b4d907157e749557cd92441f5a1335ffb6181bdd6a30e91060533bf4b",
     "doc_name": "uploaded:clean-install-of-optisigns-player-on-windows.md"
-  },
-  "configuring-mass-deployment-with-jamf-pro-mdm-on-apple-devices.md": {
-    "hash": "3fb85f235c656e10531a3ad00af310e4aee982cd96ef87e4f353c46b67284598",
-    "doc_name": "uploaded:configuring-mass-deployment-with-jamf-pro-mdm-on-apple-devices.md"
-  },
-  "connect-cisco-webex-rooms-to-optisigns-digital-signage.md": {
-    "hash": "1da126338752db877191abaf95a276acc7fe8b79077ccbce9e650e27a4cb9402",
-    "doc_name": "uploaded:connect-cisco-webex-rooms-to-optisigns-digital-signage.md"
   },
   "clean-install-optisigns-on-raspberry-pilinux.md": {
     "hash": "017b8d3ff7dbbb8d44a1fa4be4d17af3fdbafcb74718eb015327e00bfa0d9930",
     "doc_name": "uploaded:clean-install-optisigns-on-raspberry-pilinux.md"
   },
-  "designer-20-new-features.md": {
-    "hash": "b9c7abe798e577aa9e23bacf2c42222a6d184926fbc7a6dc1ca55d16bb06d424",
-    "doc_name": "uploaded:designer-20-new-features.md"
+  "configuring-mass-deployment-with-jamf-pro-mdm-on-apple-devices.md": {
+    "hash": "3fb85f235c656e10531a3ad00af310e4aee982cd96ef87e4f353c46b67284598",
+    "doc_name": "uploaded:configuring-mass-deployment-with-jamf-pro-mdm-on-apple-devices.md"
+  },
+  "connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md": {
+    "hash": "912d9aa47fe15326e0441cb9cc42f1b841c6ee281467aef4a30c136d6079255d",
+    "doc_name": "uploaded:connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md"
+  },
+  "connect-cisco-webex-rooms-to-optisigns-digital-signage.md": {
+    "hash": "1da126338752db877191abaf95a276acc7fe8b79077ccbce9e650e27a4cb9402",
+    "doc_name": "uploaded:connect-cisco-webex-rooms-to-optisigns-digital-signage.md"
   },
   "connect-google-meet-hardware-to-optisigns-digital-signage.md": {
     "hash": "154a8c8f4664d41c09351654aea7c50415927001d19170f395469fc6f303d284",
     "doc_name": "uploaded:connect-google-meet-hardware-to-optisigns-digital-signage.md"
   },
-  "device-management-and-mass-provisioning.md": {
-    "hash": "6bdc76e662c3c2f73ae5f82d030574c8b3cae7cc427f35ef5649bf49bd147954",
-    "doc_name": "uploaded:device-management-and-mass-provisioning.md"
-  },
-  "custom-branding-settings-and-branded-portals.md": {
-    "hash": "98fc135adb888d6e10730fbf66b188ae0970ed791312c2598ced23b3da16e18b",
-    "doc_name": "uploaded:custom-branding-settings-and-branded-portals.md"
-  },
-  "creating-and-using-schedules-with-optisigns.md": {
-    "hash": "966be5e6a82fbd3a5285d2985f7f98577f274272e7fddfe11716ab8a79a402e2",
-    "doc_name": "uploaded:creating-and-using-schedules-with-optisigns.md"
-  },
-  "data-residency-and-optisigns.md": {
-    "hash": "2aa0bcd91ef11ea54b28b4ae5d6916795663dd79b0d35aebd7eb711b50d9e4b8",
-    "doc_name": "uploaded:data-residency-and-optisigns.md"
+  "connect-microsoft-teams-rooms-to-optisigns-digital-signage.md": {
+    "hash": "7e0acc8ac1f1f510ac420b9db6dddb02fad3f86fd310a9a0f5b5f099e7d47e89",
+    "doc_name": "uploaded:connect-microsoft-teams-rooms-to-optisigns-digital-signage.md"
   },
   "connect-sharepoint-news-to-optisigns-digital-signage.md": {
     "hash": "739aabcf10a08367209bdac3b04a079c1d1dc659523fa346ef68fe11a9429398",
     "doc_name": "uploaded:connect-sharepoint-news-to-optisigns-digital-signage.md"
   },
+  "connect-zoom-rooms-to-optisigns-digital-signage.md": {
+    "hash": "dbde7e25e6e52054e4c9d02e4879f62911c4dd2cce8fd1deec9f91060068cb3b",
+    "doc_name": "uploaded:connect-zoom-rooms-to-optisigns-digital-signage.md"
+  },
+  "creating-and-using-schedules-with-optisigns.md": {
+    "hash": "966be5e6a82fbd3a5285d2985f7f98577f274272e7fddfe11716ab8a79a402e2",
+    "doc_name": "uploaded:creating-and-using-schedules-with-optisigns.md"
+  },
+  "custom-branding-settings-and-branded-portals.md": {
+    "hash": "98fc135adb888d6e10730fbf66b188ae0970ed791312c2598ced23b3da16e18b",
+    "doc_name": "uploaded:custom-branding-settings-and-branded-portals.md"
+  },
   "customize-text.md": {
     "hash": "ce246086c4e5384f40ed3978e0306b697680332b0048f9d6e390f9cd2f846a77",
     "doc_name": "uploaded:customize-text.md"
   },
-  "connect-microsoft-teams-rooms-to-optisigns-digital-signage.md": {
-    "hash": "7e0acc8ac1f1f510ac420b9db6dddb02fad3f86fd310a9a0f5b5f099e7d47e89",
-    "doc_name": "uploaded:connect-microsoft-teams-rooms-to-optisigns-digital-signage.md"
+  "data-residency-and-optisigns.md": {
+    "hash": "2aa0bcd91ef11ea54b28b4ae5d6916795663dd79b0d35aebd7eb711b50d9e4b8",
+    "doc_name": "uploaded:data-residency-and-optisigns.md"
   },
-  "connect-zoom-rooms-to-optisigns-digital-signage.md": {
-    "hash": "dbde7e25e6e52054e4c9d02e4879f62911c4dd2cce8fd1deec9f91060068cb3b",
-    "doc_name": "uploaded:connect-zoom-rooms-to-optisigns-digital-signage.md"
+  "designer-20-new-features.md": {
+    "hash": "b9c7abe798e577aa9e23bacf2c42222a6d184926fbc7a6dc1ca55d16bb06d424",
+    "doc_name": "uploaded:designer-20-new-features.md"
+  },
+  "device-management-and-mass-provisioning.md": {
+    "hash": "6bdc76e662c3c2f73ae5f82d030574c8b3cae7cc427f35ef5649bf49bd147954",
+    "doc_name": "uploaded:device-management-and-mass-provisioning.md"
+  },
+  "disk-encryption.md": {
+    "hash": "495e0966cad658a16c254519d80af61b98a73eaa2616bd2b03b8ed398c42faa1",
+    "doc_name": "uploaded:disk-encryption.md"
+  },
+  "display-device-info-onscreen.md": {
+    "hash": "736e1d14ca39843591d16badf9738fb46a03cca961b7909d65096519ebfdfbd2",
+    "doc_name": "uploaded:display-device-info-onscreen.md"
   },
   "display-powerpointgoogle-slides-in-whole-screen-when-casting-from-macbook-pro.md": {
     "hash": "ba1ca7d6773e01023cf283a2b9b07ccd112984e863518fef1729d7237284d873",
@@ -235,33 +219,25 @@
     "hash": "640f66d23ff9f394fcee4f2fddd52a5a09543a165186c92882da7eb32bb0e050",
     "doc_name": "uploaded:displaying-sharepoint-sites-on-optisigns.md"
   },
+  "does-optisigns-offer-non-profiteducation-discount.md": {
+    "hash": "358d8cc8b3e409b75dde3576b2c69643923d6097c42b03184ced5fe6b2b8c096",
+    "doc_name": "uploaded:does-optisigns-offer-non-profiteducation-discount.md"
+  },
   "edit-screen-what-does-each-option-do.md": {
     "hash": "b7d41e3ddf23fa8afea4cc17e6b7c486fab46d64475576fd3ef17978fc88a618",
     "doc_name": "uploaded:edit-screen-what-does-each-option-do.md"
-  },
-  "display-device-info-onscreen.md": {
-    "hash": "736e1d14ca39843591d16badf9738fb46a03cca961b7909d65096519ebfdfbd2",
-    "doc_name": "uploaded:display-device-info-onscreen.md"
-  },
-  "disk-encryption.md": {
-    "hash": "495e0966cad658a16c254519d80af61b98a73eaa2616bd2b03b8ed398c42faa1",
-    "doc_name": "uploaded:disk-encryption.md"
   },
   "enabling-lock-down-mode-on-touch-screen-devices.md": {
     "hash": "7684046829c63d5ff7da79b3523dda53e3ac800354db1b28c58bba0375ec2808",
     "doc_name": "uploaded:enabling-lock-down-mode-on-touch-screen-devices.md"
   },
-  "error-handling.md": {
-    "hash": "70c2c7af9465a3fdb0bcf73948e8626142479322c4fae5e0e27805f686b0b845",
-    "doc_name": "uploaded:error-handling.md"
-  },
   "engage-plan-faqs.md": {
     "hash": "184583f1fddfa1bc7df10a7960641786e8c8702df7bbb8f86cd1f2a303161f3e",
     "doc_name": "uploaded:engage-plan-faqs.md"
   },
-  "does-optisigns-offer-non-profiteducation-discount.md": {
-    "hash": "358d8cc8b3e409b75dde3576b2c69643923d6097c42b03184ced5fe6b2b8c096",
-    "doc_name": "uploaded:does-optisigns-offer-non-profiteducation-discount.md"
+  "error-handling.md": {
+    "hash": "70c2c7af9465a3fdb0bcf73948e8626142479322c4fae5e0e27805f686b0b845",
+    "doc_name": "uploaded:error-handling.md"
   },
   "event-logging-and-analytics-for-external-communicationrs-232.md": {
     "hash": "24fd5c0702b2f4e5361432ae794b38afdb46d35ecbe2eb7c63baf427ef6a2a3c",
@@ -271,25 +247,21 @@
     "hash": "e703197e8e65837beae276d0bf42c9d15ef7b786496d223665dc780b8985644c",
     "doc_name": "uploaded:external-storage-on-optisigns-devices.md"
   },
-  "getting-started-with-an-optisigns-free-trial.md": {
-    "hash": "b54c43d565b7ebbf58515ecade296f066d48431d69606c908419baf5558372b7",
-    "doc_name": "uploaded:getting-started-with-an-optisigns-free-trial.md"
+  "feeds-and-how-to-use-them.md": {
+    "hash": "52cf8a9f9b5643987a2da807bcd6b9d00b2d456821d1c3e94b2549131c1ef6d5",
+    "doc_name": "uploaded:feeds-and-how-to-use-them.md"
   },
   "fireos-tvs-amazon-insigna-toshiba-tcl.md": {
     "hash": "8e266e3d11cd262c671927a4de2605d8372dd66e25497c95c0c1e78b001059c1",
     "doc_name": "uploaded:fireos-tvs-amazon-insigna-toshiba-tcl.md"
   },
-  "getting-started-with-designer.md": {
-    "hash": "3412cee440fa611147a13647c9ff772bdc827ccb2435e11c7d1d7baae1435651",
-    "doc_name": "uploaded:getting-started-with-designer.md"
+  "fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-s.md": {
+    "hash": "6d3fc7a4a27f3ecc6e2d506bc27ccc922153a01bb7a7d9539a7a8c5b9ea78d51",
+    "doc_name": "uploaded:fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-s.md"
   },
   "folder-level-permissions.md": {
     "hash": "e259c7d7db2bc91f083ccf782944a7493b77f88f01b014472b857a050cdca0d1",
     "doc_name": "uploaded:folder-level-permissions.md"
-  },
-  "fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-s.md": {
-    "hash": "6d3fc7a4a27f3ecc6e2d506bc27ccc922153a01bb7a7d9539a7a8c5b9ea78d51",
-    "doc_name": "uploaded:fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-s.md"
   },
   "generate-manage-an-optisigns-api-key.md": {
     "hash": "b2d68e60d1f3de3f8c328f370d5cfc99feb7fda9fd8100e1f590bb2d8fd5d7ee",
@@ -299,81 +271,65 @@
     "hash": "14af71513a401585aea557b15612c6020b228c0efb3bb67677c5561398e8802e",
     "doc_name": "uploaded:get-started-with-optisigns-api.md"
   },
-  "feeds-and-how-to-use-them.md": {
-    "hash": "52cf8a9f9b5643987a2da807bcd6b9d00b2d456821d1c3e94b2549131c1ef6d5",
-    "doc_name": "uploaded:feeds-and-how-to-use-them.md"
+  "getting-started-with-an-optisigns-free-trial.md": {
+    "hash": "b54c43d565b7ebbf58515ecade296f066d48431d69606c908419baf5558372b7",
+    "doc_name": "uploaded:getting-started-with-an-optisigns-free-trial.md"
+  },
+  "getting-started-with-designer.md": {
+    "hash": "3412cee440fa611147a13647c9ff772bdc827ccb2435e11c7d1d7baae1435651",
+    "doc_name": "uploaded:getting-started-with-designer.md"
   },
   "getting-started-with-touch-screen-kiosks.md": {
     "hash": "25d6fa83c1539c5f69c9012dd33ae5af393e8797e5dc20f7abd9e8815ccf7df2",
     "doc_name": "uploaded:getting-started-with-touch-screen-kiosks.md"
   },
-  "how-can-i-removedelete-uploaded-files-or-assets.md": {
-    "hash": "59297691624ad6edb1c394bf8055708159ec283c6fc644e9e639574522c67340",
-    "doc_name": "uploaded:how-can-i-removedelete-uploaded-files-or-assets.md"
-  },
   "graphql-api-tutorial-pair-and-assign-content-to-screen.md": {
     "hash": "a5fddd1f780adbcfd76958c1cf164bd4ce08b444232117ce9e07a34333bdb03e",
     "doc_name": "uploaded:graphql-api-tutorial-pair-and-assign-content-to-screen.md"
-  },
-  "how-can-i-improve-stability-of-fire-tv-as-digital-signage-player.md": {
-    "hash": "ed4b3efb929428743a23572349b3908dea5e1506031be4303214d99f1c85ca60",
-    "doc_name": "uploaded:how-can-i-improve-stability-of-fire-tv-as-digital-signage-player.md"
-  },
-  "how-does-pre-configured-devices-labeled-in-shipping-package.md": {
-    "hash": "73c04e385f69ab9e85e48f275c367fc3d24e50e7eaf675fe1d4d0312bfce809f",
-    "doc_name": "uploaded:how-does-pre-configured-devices-labeled-in-shipping-package.md"
-  },
-  "host-your-htmljs-or-create-your-own-web-app-with-hosted-website.md": {
-    "hash": "f19405008665e4a5f5bb6fed698772ff4f0aff10ce339ecad8b9a73c2124cf0d",
-    "doc_name": "uploaded:host-your-htmljs-or-create-your-own-web-app-with-hosted-website.md"
-  },
-  "handle-oauth-authentication-using-api-gateway-pre-request-configuration.md": {
-    "hash": "aee44158246886bf3c706b5b8f8eac24dac474fa39230441ddfb72df80cfdf23",
-    "doc_name": "uploaded:handle-oauth-authentication-using-api-gateway-pre-request-configuration.md"
-  },
-  "how-do-i-suggest-new-features-improvement.md": {
-    "hash": "5b16f4c398926086b849448dcd607b4a59d653701acb307bfa26217b65e901e6",
-    "doc_name": "uploaded:how-do-i-suggest-new-features-improvement.md"
   },
   "guide-for-creating-content-with-optisigns.md": {
     "hash": "eb16fe4735984fc1ea38afb66f55fef277107d8071b2327422d6e3f1f18d60a1",
     "doc_name": "uploaded:guide-for-creating-content-with-optisigns.md"
   },
-  "how-to-add-a-microsoft-365-excel-spreadsheet-as-a-datasource-for-optisync.md": {
-    "hash": "34cc3d71d6381952dd84f95b32c105e273b6579c405248b3e01a5f0dc947543f",
-    "doc_name": "uploaded:how-to-add-a-microsoft-365-excel-spreadsheet-as-a-datasource-for-optisync.md"
+  "handle-oauth-authentication-using-api-gateway-pre-request-configuration.md": {
+    "hash": "aee44158246886bf3c706b5b8f8eac24dac474fa39230441ddfb72df80cfdf23",
+    "doc_name": "uploaded:handle-oauth-authentication-using-api-gateway-pre-request-configuration.md"
+  },
+  "host-your-htmljs-or-create-your-own-web-app-with-hosted-website.md": {
+    "hash": "f19405008665e4a5f5bb6fed698772ff4f0aff10ce339ecad8b9a73c2124cf0d",
+    "doc_name": "uploaded:host-your-htmljs-or-create-your-own-web-app-with-hosted-website.md"
+  },
+  "how-can-i-improve-stability-of-fire-tv-as-digital-signage-player.md": {
+    "hash": "ed4b3efb929428743a23572349b3908dea5e1506031be4303214d99f1c85ca60",
+    "doc_name": "uploaded:how-can-i-improve-stability-of-fire-tv-as-digital-signage-player.md"
+  },
+  "how-can-i-removedelete-uploaded-files-or-assets.md": {
+    "hash": "59297691624ad6edb1c394bf8055708159ec283c6fc644e9e639574522c67340",
+    "doc_name": "uploaded:how-can-i-removedelete-uploaded-files-or-assets.md"
+  },
+  "how-do-i-suggest-new-features-improvement.md": {
+    "hash": "5b16f4c398926086b849448dcd607b4a59d653701acb307bfa26217b65e901e6",
+    "doc_name": "uploaded:how-do-i-suggest-new-features-improvement.md"
+  },
+  "how-does-pre-configured-devices-labeled-in-shipping-package.md": {
+    "hash": "73c04e385f69ab9e85e48f275c367fc3d24e50e7eaf675fe1d4d0312bfce809f",
+    "doc_name": "uploaded:how-does-pre-configured-devices-labeled-in-shipping-package.md"
   },
   "how-far-back-or-how-many-posts-will-be-fetched-for-my-social-walls.md": {
     "hash": "7b68658f3f1b7e2edbee58ff2ab32c410d4f6bdf7a4b412837e01fb26cc4ccb5",
     "doc_name": "uploaded:how-far-back-or-how-many-posts-will-be-fetched-for-my-social-walls.md"
   },
-  "how-to-change-engagekiosk-style-preferences.md": {
-    "hash": "6b4c2c57f1e35ee9ce077fd70521993e3bb200e2ec1e61238466c8a19ffd9c65",
-    "doc_name": "uploaded:how-to-change-engagekiosk-style-preferences.md"
+  "how-to-access-the-troubleshooting-page-of-the-optisigns-player.md": {
+    "hash": "5c595d4fc310bb3c2de4dcafad7abc1f7ef6cf6b755a2a419aa340cc4aed25ec",
+    "doc_name": "uploaded:how-to-access-the-troubleshooting-page-of-the-optisigns-player.md"
   },
-  "how-to-configure-multi-factor-authentication-with-your-optisigns-account.md": {
-    "hash": "43f94e75c5981abde8529554568da789e41d36cd7a38afc973bc01f1e218ebb0",
-    "doc_name": "uploaded:how-to-configure-multi-factor-authentication-with-your-optisigns-account.md"
-  },
-  "how-to-change-account-owners.md": {
-    "hash": "a117f0ee36767db1812a921cca57523fe2ae8f9c95270f854cbfdcbf6fe6cd21",
-    "doc_name": "uploaded:how-to-change-account-owners.md"
-  },
-  "how-to-best-use-canva-with-optisigns.md": {
-    "hash": "b37c8a85741701b5c0ab4422e87a78db726e41332f982a14d9080cd77abd0746",
-    "doc_name": "uploaded:how-to-best-use-canva-with-optisigns.md"
+  "how-to-add-a-microsoft-365-excel-spreadsheet-as-a-datasource-for-optisync.md": {
+    "hash": "34cc3d71d6381952dd84f95b32c105e273b6579c405248b3e01a5f0dc947543f",
+    "doc_name": "uploaded:how-to-add-a-microsoft-365-excel-spreadsheet-as-a-datasource-for-optisync.md"
   },
   "how-to-add-a-qr-code-in-designs-using-optisigns-designer.md": {
     "hash": "ec788c5ab12f83d6dd79a469d010650199e54f762cd7f267733a0da232db0223",
     "doc_name": "uploaded:how-to-add-a-qr-code-in-designs-using-optisigns-designer.md"
-  },
-  "how-to-clear-cache-on-a-brightsign-player.md": {
-    "hash": "4ed1416e086b8c102fa3cd7efaba14485f69c0cfc58907e2a8e3519feff01afc",
-    "doc_name": "uploaded:how-to-clear-cache-on-a-brightsign-player.md"
-  },
-  "how-to-change-time-zone-on-your-raspberry-pi-device.md": {
-    "hash": "f4143bfa60c7e5c8cad50e6627036d20cc336adef0b1ad5f59341b34f1ac5349",
-    "doc_name": "uploaded:how-to-change-time-zone-on-your-raspberry-pi-device.md"
   },
   "how-to-add-google-sheets-as-a-datasource-for-optisync.md": {
     "hash": "54ce3ba29a6a90090cc123a80dcee3c223ab09cc6b9b375c91b262eef43141a8",
@@ -383,9 +339,41 @@
     "hash": "630d3d3306d2d9294f18b1e7e05c02f63d13b8a4c745477fe53a0f69196c9c24",
     "doc_name": "uploaded:how-to-approve-optisigns-as-enterprise-app-on-microsoft-azure-for-power-bi-calen.md"
   },
+  "how-to-best-use-canva-with-optisigns.md": {
+    "hash": "b37c8a85741701b5c0ab4422e87a78db726e41332f982a14d9080cd77abd0746",
+    "doc_name": "uploaded:how-to-best-use-canva-with-optisigns.md"
+  },
+  "how-to-change-account-owners.md": {
+    "hash": "a117f0ee36767db1812a921cca57523fe2ae8f9c95270f854cbfdcbf6fe6cd21",
+    "doc_name": "uploaded:how-to-change-account-owners.md"
+  },
+  "how-to-change-engagekiosk-style-preferences.md": {
+    "hash": "6b4c2c57f1e35ee9ce077fd70521993e3bb200e2ec1e61238466c8a19ffd9c65",
+    "doc_name": "uploaded:how-to-change-engagekiosk-style-preferences.md"
+  },
+  "how-to-change-time-zone-on-your-raspberry-pi-device.md": {
+    "hash": "f4143bfa60c7e5c8cad50e6627036d20cc336adef0b1ad5f59341b34f1ac5349",
+    "doc_name": "uploaded:how-to-change-time-zone-on-your-raspberry-pi-device.md"
+  },
   "how-to-check-wifi-signal-strength-on-the-amazon-fire-tv-stick.md": {
     "hash": "13a9a5704cfada693a7623262223a04dc9fad0785025f57557d2a362a677052f",
     "doc_name": "uploaded:how-to-check-wifi-signal-strength-on-the-amazon-fire-tv-stick.md"
+  },
+  "how-to-clean-data-on-the-optisigns-android-stick.md": {
+    "hash": "6224cb686fe4dc4fad3db65d49c13ddefcd2503221f163613b9a2ff4286259fb",
+    "doc_name": "uploaded:how-to-clean-data-on-the-optisigns-android-stick.md"
+  },
+  "how-to-clear-cache-on-a-brightsign-player.md": {
+    "hash": "4ed1416e086b8c102fa3cd7efaba14485f69c0cfc58907e2a8e3519feff01afc",
+    "doc_name": "uploaded:how-to-clear-cache-on-a-brightsign-player.md"
+  },
+  "how-to-configure-multi-factor-authentication-with-your-optisigns-account.md": {
+    "hash": "43f94e75c5981abde8529554568da789e41d36cd7a38afc973bc01f1e218ebb0",
+    "doc_name": "uploaded:how-to-configure-multi-factor-authentication-with-your-optisigns-account.md"
+  },
+  "how-to-connect-to-8021x-enterprise-wifi-on-raspberry-pi.md": {
+    "hash": "b224f747a7a3eb57ae8ab956dfed78e1ac50f7459bc503ee0e62e33aaf5efb0c",
+    "doc_name": "uploaded:how-to-connect-to-8021x-enterprise-wifi-on-raspberry-pi.md"
   },
   "how-to-connect-to-wifi-for-raspberry-pi.md": {
     "hash": "286775546115e27de115ae45da3be872e6ea6283e9210b8ce7bf710f9cd4d75e",
@@ -399,37 +387,29 @@
     "hash": "a9c691603aa78e086cad9e64290a43478cf6980a48b909608bdee3d119ed68c6",
     "doc_name": "uploaded:how-to-control-and-schedule-playlist-items.md"
   },
-  "how-to-create-and-use-nested-playlists.md": {
-    "hash": "905bfe5cb77a7c276f89fc7ddc20d88ce96bd7cbcb087627785ae44cf1cc13a8",
-    "doc_name": "uploaded:how-to-create-and-use-nested-playlists.md"
+  "how-to-create-a-content-library-kiosk.md": {
+    "hash": "4ee26d4073928ae7639d42a5fc1ee91eaf39e8cd54676a4b062c7d7ee4fcd184",
+    "doc_name": "uploaded:how-to-create-a-content-library-kiosk.md"
   },
   "how-to-create-a-scrolling-strip-or-bar.md": {
     "hash": "5eda9b4b843ef110e2abcf90250c6c034577986a69e9ccf822292ac205bb309c",
     "doc_name": "uploaded:how-to-create-a-scrolling-strip-or-bar.md"
   },
-  "how-to-connect-to-8021x-enterprise-wifi-on-raspberry-pi.md": {
-    "hash": "b224f747a7a3eb57ae8ab956dfed78e1ac50f7459bc503ee0e62e33aaf5efb0c",
-    "doc_name": "uploaded:how-to-connect-to-8021x-enterprise-wifi-on-raspberry-pi.md"
-  },
-  "how-to-create-a-content-library-kiosk.md": {
-    "hash": "4ee26d4073928ae7639d42a5fc1ee91eaf39e8cd54676a4b062c7d7ee4fcd184",
-    "doc_name": "uploaded:how-to-create-a-content-library-kiosk.md"
-  },
   "how-to-create-an-attract-screen-for-your-kiosk.md": {
     "hash": "c9ff06af806ffa4c53f7e3c27221c4c210843625767acefa5019e2af54e52fce",
     "doc_name": "uploaded:how-to-create-an-attract-screen-for-your-kiosk.md"
   },
-  "how-to-create-and-use-qr-code-call-to-action-app.md": {
-    "hash": "9f5058a0f414db0f992b8852dc038750dfc06dbc1f46680559b2064f35d4e924",
-    "doc_name": "uploaded:how-to-create-and-use-qr-code-call-to-action-app.md"
+  "how-to-create-and-use-nested-playlists.md": {
+    "hash": "905bfe5cb77a7c276f89fc7ddc20d88ce96bd7cbcb087627785ae44cf1cc13a8",
+    "doc_name": "uploaded:how-to-create-and-use-nested-playlists.md"
   },
   "how-to-create-and-use-operational-schedules-hdmi-cec-rs-232.md": {
     "hash": "e8dfb59f54677112439b9cfc1cefc8b85396dfd538464d6d519dd9aa38d0d61a",
     "doc_name": "uploaded:how-to-create-and-use-operational-schedules-hdmi-cec-rs-232.md"
   },
-  "how-to-customize-the-thumbnail-of-files-assets-and-folders.md": {
-    "hash": "ef60bbe1802f2ecba64bb85862221aecf059f59ce750b1bc44d62247b6553fe9",
-    "doc_name": "uploaded:how-to-customize-the-thumbnail-of-files-assets-and-folders.md"
+  "how-to-create-and-use-qr-code-call-to-action-app.md": {
+    "hash": "9f5058a0f414db0f992b8852dc038750dfc06dbc1f46680559b2064f35d4e924",
+    "doc_name": "uploaded:how-to-create-and-use-qr-code-call-to-action-app.md"
   },
   "how-to-create-and-use-the-split-screen-app.md": {
     "hash": "ccbc19101a4c78b8c04d20712eead2539e1b21a30dec9fa7a5888ba742d97834",
@@ -439,33 +419,37 @@
     "hash": "b832639d62832fda18da8617fa7cc4a6c39426e25cf2c9f0881ef3c0f80c8e70",
     "doc_name": "uploaded:how-to-create-and-use-the-yelp-app.md"
   },
-  "how-to-display-a-snowflake-dashboard-with-optisigns.md": {
-    "hash": "a7bbaeb93d6aa842a8526e50f88296452845005f6339655e722fcb643119ef17",
-    "doc_name": "uploaded:how-to-display-a-snowflake-dashboard-with-optisigns.md"
-  },
-  "how-to-design-kiosk-apps-using-kiosk-designer-pro.md": {
-    "hash": "95626d01888b0654b9684fab40cfa5483d2c4a6a5df3923283aea51473d81ccc",
-    "doc_name": "uploaded:how-to-design-kiosk-apps-using-kiosk-designer-pro.md"
-  },
-  "how-to-delete-your-account-from-optisigns.md": {
-    "hash": "e413fa6996f7f00a8ecb94173803444cf2c5631766031cfde154607998f1848a",
-    "doc_name": "uploaded:how-to-delete-your-account-from-optisigns.md"
-  },
-  "how-to-display-a-smartsheet-report-on-optisigns.md": {
-    "hash": "f338a331c451c92924ff2c347ab368dc831ef36d5b42b6078c51fb39cbe4dbf2",
-    "doc_name": "uploaded:how-to-display-a-smartsheet-report-on-optisigns.md"
+  "how-to-create-and-use-virtual-screen-app.md": {
+    "hash": "e4dccef3934b4dd0c60a0d279547d6f4f68b24f6ca600595be500ca4df43e3fd",
+    "doc_name": "uploaded:how-to-create-and-use-virtual-screen-app.md"
   },
   "how-to-create-custom-news-feeds-with-optisync.md": {
     "hash": "325c8cb83e5d5c33821765a6c7680b7ef580023e5d9d9cc8f7a35de8876a0ba0",
     "doc_name": "uploaded:how-to-create-custom-news-feeds-with-optisync.md"
   },
-  "how-to-create-and-use-virtual-screen-app.md": {
-    "hash": "e4dccef3934b4dd0c60a0d279547d6f4f68b24f6ca600595be500ca4df43e3fd",
-    "doc_name": "uploaded:how-to-create-and-use-virtual-screen-app.md"
-  },
   "how-to-create-use-playlists.md": {
     "hash": "70a4ff3066b62be151f2d4fd5aea9395b4e643dcd3ba4145cdfa777dc8bea3e4",
     "doc_name": "uploaded:how-to-create-use-playlists.md"
+  },
+  "how-to-customize-the-thumbnail-of-files-assets-and-folders.md": {
+    "hash": "ef60bbe1802f2ecba64bb85862221aecf059f59ce750b1bc44d62247b6553fe9",
+    "doc_name": "uploaded:how-to-customize-the-thumbnail-of-files-assets-and-folders.md"
+  },
+  "how-to-delete-your-account-from-optisigns.md": {
+    "hash": "e413fa6996f7f00a8ecb94173803444cf2c5631766031cfde154607998f1848a",
+    "doc_name": "uploaded:how-to-delete-your-account-from-optisigns.md"
+  },
+  "how-to-design-kiosk-apps-using-kiosk-designer-pro.md": {
+    "hash": "95626d01888b0654b9684fab40cfa5483d2c4a6a5df3923283aea51473d81ccc",
+    "doc_name": "uploaded:how-to-design-kiosk-apps-using-kiosk-designer-pro.md"
+  },
+  "how-to-display-a-smartsheet-report-on-optisigns.md": {
+    "hash": "f338a331c451c92924ff2c347ab368dc831ef36d5b42b6078c51fb39cbe4dbf2",
+    "doc_name": "uploaded:how-to-display-a-smartsheet-report-on-optisigns.md"
+  },
+  "how-to-display-a-snowflake-dashboard-with-optisigns.md": {
+    "hash": "a7bbaeb93d6aa842a8526e50f88296452845005f6339655e722fcb643119ef17",
+    "doc_name": "uploaded:how-to-display-a-snowflake-dashboard-with-optisigns.md"
   },
   "how-to-display-birthday-lists-with-optisync-data-mapping-and-google-sheets.md": {
     "hash": "5ce1695cba548776edce1c773947b0784e2a647e29d910988bf4057e64c351df",
@@ -475,145 +459,137 @@
     "hash": "4a5d04780b0407c3fc12c2cb1d6ff93d9c2d341c8c1fd4aed9c17b7a6bdddef5",
     "doc_name": "uploaded:how-to-display-content-from-websites-that-require-a-login.md"
   },
+  "how-to-display-databricks-dashboards-on-optisigns.md": {
+    "hash": "976573e2de28cc38d20d761d822b92122ea562778f82418633aa8d8aada891e3",
+    "doc_name": "uploaded:how-to-display-databricks-dashboards-on-optisigns.md"
+  },
   "how-to-display-datadog-dashboards-on-optisigns.md": {
     "hash": "f370b3c66598274eab9737361ecf6ec7e14797f665138fbfb031927594db5fdd",
     "doc_name": "uploaded:how-to-display-datadog-dashboards-on-optisigns.md"
-  },
-  "how-to-display-grafana-dashboards-on-optisigns.md": {
-    "hash": "d85cdf5edf5c51abdb1e995335a39349894b427bf189386636bd200e12c9fff1",
-    "doc_name": "uploaded:how-to-display-grafana-dashboards-on-optisigns.md"
   },
   "how-to-display-dynamic-event-schedules-using-optisync.md": {
     "hash": "e25cebb39d3523d45ba107e38a61aaa5b016d585179b49503f2c3db3932fd7ed",
     "doc_name": "uploaded:how-to-display-dynamic-event-schedules-using-optisync.md"
   },
-  "how-to-display-microsoft-teams-chat-on-optisigns.md": {
-    "hash": "bc6f2ad91ad952e90b7dceca673f8ee6e76475f91392f0035cf15b2752ff4347",
-    "doc_name": "uploaded:how-to-display-microsoft-teams-chat-on-optisigns.md"
+  "how-to-display-google-slide-in-portrait-mode.md": {
+    "hash": "7f3d0327c5b3015b167d952ee59e1dc70841b594526635b20a8653ab54620f64",
+    "doc_name": "uploaded:how-to-display-google-slide-in-portrait-mode.md"
+  },
+  "how-to-display-grafana-dashboards-on-optisigns.md": {
+    "hash": "d85cdf5edf5c51abdb1e995335a39349894b427bf189386636bd200e12c9fff1",
+    "doc_name": "uploaded:how-to-display-grafana-dashboards-on-optisigns.md"
   },
   "how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns.md": {
     "hash": "69facfa779f826b9a289a50c30efa9f092cce30ccf5e949ddf63e92f0b31c5e2",
     "doc_name": "uploaded:how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns.md"
   },
-  "how-to-display-google-slide-in-portrait-mode.md": {
-    "hash": "7f3d0327c5b3015b167d952ee59e1dc70841b594526635b20a8653ab54620f64",
-    "doc_name": "uploaded:how-to-display-google-slide-in-portrait-mode.md"
+  "how-to-display-microsoft-teams-chat-on-optisigns.md": {
+    "hash": "bc6f2ad91ad952e90b7dceca673f8ee6e76475f91392f0035cf15b2752ff4347",
+    "doc_name": "uploaded:how-to-display-microsoft-teams-chat-on-optisigns.md"
   },
   "how-to-display-salesforce-dashboards-and-reports-on-optisigns.md": {
     "hash": "ab3a7c5d165a4bc6ce8840a984aacb87bb624607188463b619cd95b221f534c9",
     "doc_name": "uploaded:how-to-display-salesforce-dashboards-and-reports-on-optisigns.md"
   },
-  "how-to-display-databricks-dashboards-on-optisigns.md": {
-    "hash": "976573e2de28cc38d20d761d822b92122ea562778f82418633aa8d8aada891e3",
-    "doc_name": "uploaded:how-to-display-databricks-dashboards-on-optisigns.md"
-  },
-  "how-to-fix-the-scaling-issue-on-optisigns-android-devices.md": {
-    "hash": "762f35f5f6b3219744eefdc3e3c1667dcc86d4b58ecd15222509a93d75a373a8",
-    "doc_name": "uploaded:how-to-fix-the-scaling-issue-on-optisigns-android-devices.md"
-  },
-  "how-to-get-the-most-out-of-your-digital-signs.md": {
-    "hash": "8fc247c4f5f5146fb43e1912e3158dd7b1c56805b2ab1a8534e1173ed5fe96a5",
-    "doc_name": "uploaded:how-to-get-the-most-out-of-your-digital-signs.md"
-  },
-  "how-to-enable-ssh-for-your-raspberry-pi.md": {
-    "hash": "1e65f6395e5190cd013babac172a1cfbe1ac25aa8da034cce1a3a6a42000d13e",
-    "doc_name": "uploaded:how-to-enable-ssh-for-your-raspberry-pi.md"
-  },
-  "how-to-hide-certain-templates-categories-in-designers.md": {
-    "hash": "d829b33989079dba62607a28c5d66cf6e53c7a75f66eef43e652217cb14adec4",
-    "doc_name": "uploaded:how-to-hide-certain-templates-categories-in-designers.md"
-  },
-  "how-to-get-the-mac-address-on-your-media-player.md": {
-    "hash": "8eb7ecae63d5bcb68e42f165bdca2d004f9fc3ac3d870ebf9cb731611cb6264f",
-    "doc_name": "uploaded:how-to-get-the-mac-address-on-your-media-player.md"
+  "how-to-display-vimeo-videos-with-optisigns.md": {
+    "hash": "92f6bf0093163f60e77f2d253bad642b6821030b861befdff02bf05c32f41b96",
+    "doc_name": "uploaded:how-to-display-vimeo-videos-with-optisigns.md"
   },
   "how-to-enable-auto-start-on-fireos-8-devices-like-amazon-fire-tv-stick-4k-gen-2-.md": {
     "hash": "253064acca13b4370124eebe00638c1b44a3c81c3d049897ab63e8e8746124c1",
     "doc_name": "uploaded:how-to-enable-auto-start-on-fireos-8-devices-like-amazon-fire-tv-stick-4k-gen-2-.md"
   },
-  "how-to-display-vimeo-videos-with-optisigns.md": {
-    "hash": "92f6bf0093163f60e77f2d253bad642b6821030b861befdff02bf05c32f41b96",
-    "doc_name": "uploaded:how-to-display-vimeo-videos-with-optisigns.md"
+  "how-to-enable-ssh-for-your-raspberry-pi.md": {
+    "hash": "1e65f6395e5190cd013babac172a1cfbe1ac25aa8da034cce1a3a6a42000d13e",
+    "doc_name": "uploaded:how-to-enable-ssh-for-your-raspberry-pi.md"
   },
   "how-to-export-high-resolution-canvas-template-designs.md": {
     "hash": "d2edb138278c28b7034a03b45c0c6b3341bf76880d155418f8b997c8f65c03cb",
     "doc_name": "uploaded:how-to-export-high-resolution-canvas-template-designs.md"
   },
-  "how-to-install-a-root-certificate-and-display-an-internal-website-on-screens.md": {
-    "hash": "d68e39b5f4b3542c85ee8f668be358b986acad62b198f9a1bdf737e03b3d9795",
-    "doc_name": "uploaded:how-to-install-a-root-certificate-and-display-an-internal-website-on-screens.md"
+  "how-to-fix-the-scaling-issue-on-optisigns-android-devices.md": {
+    "hash": "762f35f5f6b3219744eefdc3e3c1667dcc86d4b58ecd15222509a93d75a373a8",
+    "doc_name": "uploaded:how-to-fix-the-scaling-issue-on-optisigns-android-devices.md"
   },
   "how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md": {
     "hash": "933af06d6f09c0fd9cfa881224d653610600166e9942ca0149561bf54aadc9a6",
     "doc_name": "uploaded:how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md"
   },
-  "how-to-install-optisigns-as-an-apk-file-on-android-devices.md": {
-    "hash": "57096706e31a39545f018bf43a1fdce82fcd50b29fe7b22848a997706efd702e",
-    "doc_name": "uploaded:how-to-install-optisigns-as-an-apk-file-on-android-devices.md"
-  },
-  "how-to-install-optisigns-player-on-android-boxes.md": {
-    "hash": "c2409b68ec5af2ca11aeda498b60c77905ce232df4db23f335d44f29af57204a",
-    "doc_name": "uploaded:how-to-install-optisigns-player-on-android-boxes.md"
+  "how-to-get-google-review-link.md": {
+    "hash": "c7087ba88163d969562a2f1c44bc8574104b0f79166730bc981a5ba244fe5227",
+    "doc_name": "uploaded:how-to-get-google-review-link.md"
   },
   "how-to-get-the-list-of-playlists-where-the-asset-is-used.md": {
     "hash": "1960c32af0e3bc3cc19ac3081622a41ed6f6c6f6733831c98f7dc3abe62a0cd2",
     "doc_name": "uploaded:how-to-get-the-list-of-playlists-where-the-asset-is-used.md"
   },
+  "how-to-get-the-mac-address-on-your-media-player.md": {
+    "hash": "8eb7ecae63d5bcb68e42f165bdca2d004f9fc3ac3d870ebf9cb731611cb6264f",
+    "doc_name": "uploaded:how-to-get-the-mac-address-on-your-media-player.md"
+  },
+  "how-to-get-the-most-out-of-your-digital-signs.md": {
+    "hash": "8fc247c4f5f5146fb43e1912e3158dd7b1c56805b2ab1a8534e1173ed5fe96a5",
+    "doc_name": "uploaded:how-to-get-the-most-out-of-your-digital-signs.md"
+  },
+  "how-to-hide-certain-templates-categories-in-designers.md": {
+    "hash": "d829b33989079dba62607a28c5d66cf6e53c7a75f66eef43e652217cb14adec4",
+    "doc_name": "uploaded:how-to-hide-certain-templates-categories-in-designers.md"
+  },
+  "how-to-install-a-root-certificate-and-display-an-internal-website-on-screens.md": {
+    "hash": "d68e39b5f4b3542c85ee8f668be358b986acad62b198f9a1bdf737e03b3d9795",
+    "doc_name": "uploaded:how-to-install-a-root-certificate-and-display-an-internal-website-on-screens.md"
+  },
+  "how-to-install-optisigns-as-an-apk-file-on-android-devices.md": {
+    "hash": "57096706e31a39545f018bf43a1fdce82fcd50b29fe7b22848a997706efd702e",
+    "doc_name": "uploaded:how-to-install-optisigns-as-an-apk-file-on-android-devices.md"
+  },
   "how-to-install-optisigns-as-screensaver-on-roku.md": {
     "hash": "6429309cc7c14aa1be8a7fa83250edee4c2531f253ed4344ca7f949b7df54a92",
     "doc_name": "uploaded:how-to-install-optisigns-as-screensaver-on-roku.md"
   },
-  "how-to-integrate-api-and-publish-api-data-via-optisync.md": {
-    "hash": "1be54c3b22fe4c554e3234c7eb63d66f094c2f212784a463efcbe5e762d5fd1b",
-    "doc_name": "uploaded:how-to-integrate-api-and-publish-api-data-via-optisync.md"
-  },
-  "how-to-link-instagram-business-or-creator-account-to-facebook-account.md": {
-    "hash": "c2b8ce5c661ce0a219b0957bed339f31868fc83bfe14207a601fd170983af292",
-    "doc_name": "uploaded:how-to-link-instagram-business-or-creator-account-to-facebook-account.md"
-  },
-  "how-to-integrate-bonusly-digital-signage-with-optisigns.md": {
-    "hash": "a51e0327799eef5e49cf5d8b6e27607c798cbfa2be24d09d2e25a221b44756b9",
-    "doc_name": "uploaded:how-to-integrate-bonusly-digital-signage-with-optisigns.md"
+  "how-to-install-optisigns-player-on-android-boxes.md": {
+    "hash": "c2409b68ec5af2ca11aeda498b60c77905ce232df4db23f335d44f29af57204a",
+    "doc_name": "uploaded:how-to-install-optisigns-player-on-android-boxes.md"
   },
   "how-to-install-optisigns-player-on-apple-tv.md": {
     "hash": "5516cbbcb76acf570c3249238d7a643fee57c947876648618c79596556c9e9fe",
     "doc_name": "uploaded:how-to-install-optisigns-player-on-apple-tv.md"
   },
-  "how-to-manage-and-edit-your-playlist-settings.md": {
-    "hash": "1a684431d35b82bc5795b7a4ee665726fd387e355a63c4a264ef8bc5bf60fdb7",
-    "doc_name": "uploaded:how-to-manage-and-edit-your-playlist-settings.md"
+  "how-to-integrate-api-and-publish-api-data-via-optisync.md": {
+    "hash": "1be54c3b22fe4c554e3234c7eb63d66f094c2f212784a463efcbe5e762d5fd1b",
+    "doc_name": "uploaded:how-to-integrate-api-and-publish-api-data-via-optisync.md"
+  },
+  "how-to-integrate-bonusly-digital-signage-with-optisigns.md": {
+    "hash": "a51e0327799eef5e49cf5d8b6e27607c798cbfa2be24d09d2e25a221b44756b9",
+    "doc_name": "uploaded:how-to-integrate-bonusly-digital-signage-with-optisigns.md"
+  },
+  "how-to-link-instagram-business-or-creator-account-to-facebook-account.md": {
+    "hash": "c2b8ce5c661ce0a219b0957bed339f31868fc83bfe14207a601fd170983af292",
+    "doc_name": "uploaded:how-to-link-instagram-business-or-creator-account-to-facebook-account.md"
   },
   "how-to-lockdown-ipadsingle-app-with-guided-accessibility.md": {
     "hash": "21a694d923bb074d188fb5f2b19594b9872bfedea78337b488ecb189e89df729",
     "doc_name": "uploaded:how-to-lockdown-ipadsingle-app-with-guided-accessibility.md"
   },
-  "how-to-preview-a-screen.md": {
-    "hash": "a01ca16dbc68a747e60a1927ce0ff4d58bcb77e21d04e6ed6e2b7fb6e91e4c72",
-    "doc_name": "uploaded:how-to-preview-a-screen.md"
+  "how-to-manage-and-edit-your-playlist-settings.md": {
+    "hash": "1a684431d35b82bc5795b7a4ee665726fd387e355a63c4a264ef8bc5bf60fdb7",
+    "doc_name": "uploaded:how-to-manage-and-edit-your-playlist-settings.md"
   },
   "how-to-manually-install-activate-optisigns-ai-add-on-on-linux-or-raspberry-pi.md": {
     "hash": "13b86f9c921b96bbd145db67f50b6b4fe322a70d989635b04129036e017045ae",
     "doc_name": "uploaded:how-to-manually-install-activate-optisigns-ai-add-on-on-linux-or-raspberry-pi.md"
   },
-  "how-to-organize-templates-and-share-across-teams.md": {
-    "hash": "cbcc934537a5581674b733b3cfa72da9b78eb537f4444ce61042df442f6d61bc",
-    "doc_name": "uploaded:how-to-organize-templates-and-share-across-teams.md"
-  },
-  "how-to-perform-mass-provisioning-with-optisigns.md": {
-    "hash": "3e14b0f95211943b69c1e63e404332a9501ffdc876ccdea3079a7bf56c0ca6d0",
-    "doc_name": "uploaded:how-to-perform-mass-provisioning-with-optisigns.md"
+  "how-to-mass-deploy-optisigns-on-raspberry-pi-devices.md": {
+    "hash": "7814bc8b2344f5d24b59b28e4f2b0eeded72af610cd129b43675f05cfec25b6a",
+    "doc_name": "uploaded:how-to-mass-deploy-optisigns-on-raspberry-pi-devices.md"
   },
   "how-to-mix-playlists-and-maintain-screen-time-share-with-optisigns-content-rotat.md": {
     "hash": "c6e99191b5445b59e6f1f74a36a1cb3a0b899bd4ba7958682ebaada04abb4262",
     "doc_name": "uploaded:how-to-mix-playlists-and-maintain-screen-time-share-with-optisigns-content-rotat.md"
   },
-  "how-to-play-licensed-background-music-on-digital-signs-with-optisound.md": {
-    "hash": "ca338939e4ff390cb87ac2242e6b9299eba6d30a4515d2ddd02c340c6715332b",
-    "doc_name": "uploaded:how-to-play-licensed-background-music-on-digital-signs-with-optisound.md"
-  },
-  "how-to-mass-deploy-optisigns-on-raspberry-pi-devices.md": {
-    "hash": "7814bc8b2344f5d24b59b28e4f2b0eeded72af610cd129b43675f05cfec25b6a",
-    "doc_name": "uploaded:how-to-mass-deploy-optisigns-on-raspberry-pi-devices.md"
+  "how-to-moderate-your-social-media-feeds.md": {
+    "hash": "b8f7f51310917e0371b71cfa5b5affd260c66c3beece202cc1eafc40664cf837",
+    "doc_name": "uploaded:how-to-moderate-your-social-media-feeds.md"
   },
   "how-to-move-screen-to-other-team.md": {
     "hash": "6db62f5ea28c017e97303cdfed6a3f6be2a307473c27dd2f552cbf0509b03503",
@@ -623,169 +599,185 @@
     "hash": "175eb1465a3dd69b6f5ba47d1bfc84279771a628e00a16f93722213069b09b12",
     "doc_name": "uploaded:how-to-order-a-preconfigured-optisigns-android-stick.md"
   },
-  "how-to-moderate-your-social-media-feeds.md": {
-    "hash": "b8f7f51310917e0371b71cfa5b5affd260c66c3beece202cc1eafc40664cf837",
-    "doc_name": "uploaded:how-to-moderate-your-social-media-feeds.md"
+  "how-to-organize-templates-and-share-across-teams.md": {
+    "hash": "cbcc934537a5581674b733b3cfa72da9b78eb537f4444ce61042df442f6d61bc",
+    "doc_name": "uploaded:how-to-organize-templates-and-share-across-teams.md"
+  },
+  "how-to-perform-mass-provisioning-with-optisigns.md": {
+    "hash": "3e14b0f95211943b69c1e63e404332a9501ffdc876ccdea3079a7bf56c0ca6d0",
+    "doc_name": "uploaded:how-to-perform-mass-provisioning-with-optisigns.md"
+  },
+  "how-to-play-licensed-background-music-on-digital-signs-with-optisound.md": {
+    "hash": "ca338939e4ff390cb87ac2242e6b9299eba6d30a4515d2ddd02c340c6715332b",
+    "doc_name": "uploaded:how-to-play-licensed-background-music-on-digital-signs-with-optisound.md"
+  },
+  "how-to-preview-a-screen.md": {
+    "hash": "a01ca16dbc68a747e60a1927ce0ff4d58bcb77e21d04e6ed6e2b7fb6e91e4c72",
+    "doc_name": "uploaded:how-to-preview-a-screen.md"
   },
   "how-to-put-live-tv-on-your-screens-with-optisigns.md": {
     "hash": "3139ddac65b68c7a5128e879291be3752924d75b05e048f3c626564ca69865dc",
     "doc_name": "uploaded:how-to-put-live-tv-on-your-screens-with-optisigns.md"
   },
-  "how-to-set-up-a-power-bi-service-principal-for-use-in-optisigns.md": {
-    "hash": "3ed3ed50b734516a25677d3395cd3a40816b1e23bb4f6c0b2f320ec98ef5a88c",
-    "doc_name": "uploaded:how-to-set-up-a-power-bi-service-principal-for-use-in-optisigns.md"
-  },
-  "how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks.md": {
-    "hash": "7f2311470a7c1d60fd380bf2336c8e418ef510e36a2ff422efba40a59cce8b72",
-    "doc_name": "uploaded:how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks.md"
+  "how-to-replaceupdate-an-existing-asset-image-video-documents.md": {
+    "hash": "ebcbb5cee190c0afec9068f01bf6de4e0e323b46f4a82de5325a9bb1fec15d60",
+    "doc_name": "uploaded:how-to-replaceupdate-an-existing-asset-image-video-documents.md"
   },
   "how-to-run-optisigns-ai-add-on-on-start-up-in-windows.md": {
     "hash": "15c25e914d3106b81896c2195435abcfa5bf018c24438fcdd3b9f930cec9d108",
     "doc_name": "uploaded:how-to-run-optisigns-ai-add-on-on-start-up-in-windows.md"
   },
-  "how-to-replaceupdate-an-existing-asset-image-video-documents.md": {
-    "hash": "ebcbb5cee190c0afec9068f01bf6de4e0e323b46f4a82de5325a9bb1fec15d60",
-    "doc_name": "uploaded:how-to-replaceupdate-an-existing-asset-image-video-documents.md"
-  },
   "how-to-set-an-asset-to-go-live-or-expire-at-a-specific-time.md": {
     "hash": "07ddf27412460e229153e04bfe1c2c8656e34aa8f953b79144c8ce2e80f8ac60",
     "doc_name": "uploaded:how-to-set-an-asset-to-go-live-or-expire-at-a-specific-time.md"
   },
-  "how-to-set-up-an-outlook-calendar-app-with-shared-permissions.md": {
-    "hash": "6687d470d9e6f03529a7cff5bf1db9c8480702c6559905c19d8258d2a3f6d48b",
-    "doc_name": "uploaded:how-to-set-up-an-outlook-calendar-app-with-shared-permissions.md"
+  "how-to-set-up-a-power-bi-service-principal-for-use-in-optisigns.md": {
+    "hash": "3ed3ed50b734516a25677d3395cd3a40816b1e23bb4f6c0b2f320ec98ef5a88c",
+    "doc_name": "uploaded:how-to-set-up-a-power-bi-service-principal-for-use-in-optisigns.md"
   },
   "how-to-set-up-an-instagram-businesscreator-account.md": {
     "hash": "2555a774a8631ae84a89c94aa0d48d361843ed658186a5192108ffc20cc85a7f",
     "doc_name": "uploaded:how-to-set-up-an-instagram-businesscreator-account.md"
   },
-  "how-to-set-up-monitoring-alert-feature.md": {
-    "hash": "7d1ae6e82e88b3f8763fd64a640811cf787156a64339c25c2093e05cc2e7a5f3",
-    "doc_name": "uploaded:how-to-set-up-monitoring-alert-feature.md"
+  "how-to-set-up-an-outlook-calendar-app-with-shared-permissions.md": {
+    "hash": "6687d470d9e6f03529a7cff5bf1db9c8480702c6559905c19d8258d2a3f6d48b",
+    "doc_name": "uploaded:how-to-set-up-an-outlook-calendar-app-with-shared-permissions.md"
+  },
+  "how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks.md": {
+    "hash": "7f2311470a7c1d60fd380bf2336c8e418ef510e36a2ff422efba40a59cce8b72",
+    "doc_name": "uploaded:how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks.md"
   },
   "how-to-set-up-dynamic-data-mapping-with-optisync.md": {
     "hash": "4cbfdc051c0483def83694fd417efd26b89702dc809d25662e3aea215efe5e4d",
     "doc_name": "uploaded:how-to-set-up-dynamic-data-mapping-with-optisync.md"
   },
-  "how-to-start-optisigns-automatically-when-devices-boot-up.md": {
-    "hash": "038d5fd88e5da63f2031fd5504d9e4dc68dc995329b567902fb70cc92a1b1f2d",
-    "doc_name": "uploaded:how-to-start-optisigns-automatically-when-devices-boot-up.md"
-  },
-  "how-to-set-up-saml-20-with-optisigns-and-oneloginshibboleth.md": {
-    "hash": "8cb33d74a38627cfbfe13e453224617c69e1f094ba6983b57d7b39c3d03f7cb9",
-    "doc_name": "uploaded:how-to-set-up-saml-20-with-optisigns-and-oneloginshibboleth.md"
-  },
-  "how-to-set-up-saml-20-with-optisigns-and-okta.md": {
-    "hash": "43908c35cbb6327249795fcbf14737197c7f5c312ab3b9e6cce67d7a6883663e",
-    "doc_name": "uploaded:how-to-set-up-saml-20-with-optisigns-and-okta.md"
-  },
-  "how-to-setup-aericast-meet-wireless-video-conferencing.md": {
-    "hash": "d683037dadfbe17313ded37e7b6af80a0923da3e975089b5a242f76962bbbf5e",
-    "doc_name": "uploaded:how-to-setup-aericast-meet-wireless-video-conferencing.md"
-  },
-  "how-to-set-up-saml-20-with-optisigns-and-ms-entra-id-formerly-azure-ad.md": {
-    "hash": "b400da243b9aa465d8a6715393f68ea5072337db10274d656a24610609ddcf73",
-    "doc_name": "uploaded:how-to-set-up-saml-20-with-optisigns-and-ms-entra-id-formerly-azure-ad.md"
-  },
-  "how-to-tell-which-dropbox-account-that-i-linked-to-optisigns.md": {
-    "hash": "8de472e926a72f42dda3ea3a531e5fe4ab86e644b36b53c56caa613b24af623b",
-    "doc_name": "uploaded:how-to-tell-which-dropbox-account-that-i-linked-to-optisigns.md"
-  },
-  "how-to-setup-wifi-with-optisigns-admin-mobile-app-on-optisigns-pre-configured-an.md": {
-    "hash": "0646379964f4d64c860f4b87f555534966afe11fcf68d46d8cdd3f34d2b95d7e",
-    "doc_name": "uploaded:how-to-setup-wifi-with-optisigns-admin-mobile-app-on-optisigns-pre-configured-an.md"
-  },
-  "how-to-set-up-saml-20-with-optisigns-and-onelogin.md": {
-    "hash": "a45d2f6fb9286eaede0d3898ddd708bc5ffa6865cb8b2b104d9f60b383edc79e",
-    "doc_name": "uploaded:how-to-set-up-saml-20-with-optisigns-and-onelogin.md"
-  },
-  "how-to-share-contents-with-other-usersteams.md": {
-    "hash": "5b227cfc835d02705746b4f8ed18971ee65dd47caf180af1cf938bee448cff9e",
-    "doc_name": "uploaded:how-to-share-contents-with-other-usersteams.md"
+  "how-to-set-up-monitoring-alert-feature.md": {
+    "hash": "7d1ae6e82e88b3f8763fd64a640811cf787156a64339c25c2093e05cc2e7a5f3",
+    "doc_name": "uploaded:how-to-set-up-monitoring-alert-feature.md"
   },
   "how-to-set-up-saml-20-with-optisigns-and-google-workspace.md": {
     "hash": "17d56c54df8db280c0ef42b84f01318dc95af5b07a3cf37d8d3a1a308e875584",
     "doc_name": "uploaded:how-to-set-up-saml-20-with-optisigns-and-google-workspace.md"
   },
-  "how-to-upload-manage-your-files-assets.md": {
-    "hash": "d98a045fea17f86b7d88c9540ced5e390447ca89265b096cf304ef6eb96a6e7e",
-    "doc_name": "uploaded:how-to-upload-manage-your-files-assets.md"
+  "how-to-set-up-saml-20-with-optisigns-and-ms-entra-id-formerly-azure-ad.md": {
+    "hash": "b400da243b9aa465d8a6715393f68ea5072337db10274d656a24610609ddcf73",
+    "doc_name": "uploaded:how-to-set-up-saml-20-with-optisigns-and-ms-entra-id-formerly-azure-ad.md"
+  },
+  "how-to-set-up-saml-20-with-optisigns-and-okta.md": {
+    "hash": "43908c35cbb6327249795fcbf14737197c7f5c312ab3b9e6cce67d7a6883663e",
+    "doc_name": "uploaded:how-to-set-up-saml-20-with-optisigns-and-okta.md"
+  },
+  "how-to-set-up-saml-20-with-optisigns-and-onelogin.md": {
+    "hash": "a45d2f6fb9286eaede0d3898ddd708bc5ffa6865cb8b2b104d9f60b383edc79e",
+    "doc_name": "uploaded:how-to-set-up-saml-20-with-optisigns-and-onelogin.md"
+  },
+  "how-to-set-up-saml-20-with-optisigns-and-oneloginshibboleth.md": {
+    "hash": "8cb33d74a38627cfbfe13e453224617c69e1f094ba6983b57d7b39c3d03f7cb9",
+    "doc_name": "uploaded:how-to-set-up-saml-20-with-optisigns-and-oneloginshibboleth.md"
+  },
+  "how-to-setup-aericast-meet-wireless-video-conferencing.md": {
+    "hash": "d683037dadfbe17313ded37e7b6af80a0923da3e975089b5a242f76962bbbf5e",
+    "doc_name": "uploaded:how-to-setup-aericast-meet-wireless-video-conferencing.md"
+  },
+  "how-to-setup-wifi-with-optisigns-admin-mobile-app-on-optisigns-pre-configured-an.md": {
+    "hash": "0646379964f4d64c860f4b87f555534966afe11fcf68d46d8cdd3f34d2b95d7e",
+    "doc_name": "uploaded:how-to-setup-wifi-with-optisigns-admin-mobile-app-on-optisigns-pre-configured-an.md"
+  },
+  "how-to-share-contents-with-other-usersteams.md": {
+    "hash": "5b227cfc835d02705746b4f8ed18971ee65dd47caf180af1cf938bee448cff9e",
+    "doc_name": "uploaded:how-to-share-contents-with-other-usersteams.md"
+  },
+  "how-to-start-optisigns-automatically-when-devices-boot-up.md": {
+    "hash": "038d5fd88e5da63f2031fd5504d9e4dc68dc995329b567902fb70cc92a1b1f2d",
+    "doc_name": "uploaded:how-to-start-optisigns-automatically-when-devices-boot-up.md"
+  },
+  "how-to-tell-which-dropbox-account-that-i-linked-to-optisigns.md": {
+    "hash": "8de472e926a72f42dda3ea3a531e5fe4ab86e644b36b53c56caa613b24af623b",
+    "doc_name": "uploaded:how-to-tell-which-dropbox-account-that-i-linked-to-optisigns.md"
   },
   "how-to-unpin-optisigns-app-on-your-managed-android-stick-player.md": {
     "hash": "596b926d54533e6f41ed062e0db9f7ba0bdf428b9e635e080ee36893f5778aef",
     "doc_name": "uploaded:how-to-unpin-optisigns-app-on-your-managed-android-stick-player.md"
   },
-  "how-to-use-check-in-app-with-sms-follow-up.md": {
-    "hash": "1279eb6d80b080c6f9db72207c055476f56973861ff3b8f6343eaff580573aaf",
-    "doc_name": "uploaded:how-to-use-check-in-app-with-sms-follow-up.md"
-  },
-  "how-to-use-approval-workflow-feature.md": {
-    "hash": "d4615f33cb482fe19e669169f027e98ccd191ca2e27d15ff345c25567ab2b57d",
-    "doc_name": "uploaded:how-to-use-approval-workflow-feature.md"
-  },
-  "how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-desi.md": {
-    "hash": "18c76fb128eb1e4f1eaf7bf51847d4ac76eee23be3b7fb0996424ee8fd1ce5a1",
-    "doc_name": "uploaded:how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-desi.md"
-  },
-  "how-to-use-airtable-with-optisigns.md": {
-    "hash": "85dcf155de76c1a274add60d71d815722f2d77480399c527bc7aec4bd8ac9bec",
-    "doc_name": "uploaded:how-to-use-airtable-with-optisigns.md"
-  },
-  "how-to-use-embed-app.md": {
-    "hash": "13256fa82fb29957ec371539b70a18b958597c7d71a6d654678d35a0eec8bce6",
-    "doc_name": "uploaded:how-to-use-embed-app.md"
-  },
-  "how-to-use-aericast-add-on-for-wireless-presentation-and-video-conferencing.md": {
-    "hash": "205e13853f8f06ff70215f9f97e87f09d91b13ede127020e3615c104bae48248",
-    "doc_name": "uploaded:how-to-use-aericast-add-on-for-wireless-presentation-and-video-conferencing.md"
+  "how-to-upload-manage-your-files-assets.md": {
+    "hash": "d98a045fea17f86b7d88c9540ced5e390447ca89265b096cf304ef6eb96a6e7e",
+    "doc_name": "uploaded:how-to-upload-manage-your-files-assets.md"
   },
   "how-to-use-a-pdf-with-optisigns.md": {
     "hash": "d795a280ac50075171672d7b27d80d8e74a25159092df438371848e66073fde3",
     "doc_name": "uploaded:how-to-use-a-pdf-with-optisigns.md"
   },
+  "how-to-use-aericast-add-on-for-wireless-presentation-and-video-conferencing.md": {
+    "hash": "205e13853f8f06ff70215f9f97e87f09d91b13ede127020e3615c104bae48248",
+    "doc_name": "uploaded:how-to-use-aericast-add-on-for-wireless-presentation-and-video-conferencing.md"
+  },
+  "how-to-use-airtable-with-optisigns.md": {
+    "hash": "85dcf155de76c1a274add60d71d815722f2d77480399c527bc7aec4bd8ac9bec",
+    "doc_name": "uploaded:how-to-use-airtable-with-optisigns.md"
+  },
+  "how-to-use-approval-workflow-feature.md": {
+    "hash": "d4615f33cb482fe19e669169f027e98ccd191ca2e27d15ff345c25567ab2b57d",
+    "doc_name": "uploaded:how-to-use-approval-workflow-feature.md"
+  },
+  "how-to-use-check-in-app-with-sms-follow-up.md": {
+    "hash": "1279eb6d80b080c6f9db72207c055476f56973861ff3b8f6343eaff580573aaf",
+    "doc_name": "uploaded:how-to-use-check-in-app-with-sms-follow-up.md"
+  },
   "how-to-use-content-tags-in-the-playlist.md": {
     "hash": "2e296a921632c07bb429b3c87f244001eda3520eb0a60bfcd2dec440ec522a8b",
     "doc_name": "uploaded:how-to-use-content-tags-in-the-playlist.md"
   },
-  "how-to-use-google-sheets-with-optisigns.md": {
-    "hash": "0f57272a978a9b3a532236f7317714d075385d9c5ed052b63cc0e864ce9129da",
-    "doc_name": "uploaded:how-to-use-google-sheets-with-optisigns.md"
+  "how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-desi.md": {
+    "hash": "18c76fb128eb1e4f1eaf7bf51847d4ac76eee23be3b7fb0996424ee8fd1ce5a1",
+    "doc_name": "uploaded:how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-desi.md"
   },
-  "how-to-use-google-traffic-app.md": {
-    "hash": "e695c4269ac06ce25621f647a1fd5bfa54e7677d81d0f1b3eefcca8581aec467",
-    "doc_name": "uploaded:how-to-use-google-traffic-app.md"
-  },
-  "how-to-use-hdmi-other-video-input-sources-in-with-optisigns.md": {
-    "hash": "73b648711d75b47899f72a4b590e8bca7b947330a16071ff128ed171b24bcc59",
-    "doc_name": "uploaded:how-to-use-hdmi-other-video-input-sources-in-with-optisigns.md"
+  "how-to-use-embed-app.md": {
+    "hash": "13256fa82fb29957ec371539b70a18b958597c7d71a6d654678d35a0eec8bce6",
+    "doc_name": "uploaded:how-to-use-embed-app.md"
   },
   "how-to-use-facebook-live-stream-app.md": {
     "hash": "98a9e06958d633c563becbcdab80becfa710d63637d37e14a2ca91baf4f689a6",
     "doc_name": "uploaded:how-to-use-facebook-live-stream-app.md"
   },
-  "how-to-use-google-calendar-with-optisigns.md": {
-    "hash": "91b5d1f8cf4ce8ae1568e8d7b80d498142f6b0256d483b4a25548d69d31147c5",
-    "doc_name": "uploaded:how-to-use-google-calendar-with-optisigns.md"
+  "how-to-use-facebook-recommendations-app.md": {
+    "hash": "b6c2f8d73c196964e27283991e380fb559c1acff70032258036bec6b4c01a387",
+    "doc_name": "uploaded:how-to-use-facebook-recommendations-app.md"
   },
   "how-to-use-facebook-video-app.md": {
     "hash": "4c3c0f728a3af9aa472c4dc215078f3c4cfba9a5e1652d943e761c757bc81122",
     "doc_name": "uploaded:how-to-use-facebook-video-app.md"
   },
-  "how-to-use-google-trends-app.md": {
-    "hash": "297ca1c2c5fe3ac246936c4d0c55850130bace0f7cd422c9eda8665719c6c622",
-    "doc_name": "uploaded:how-to-use-google-trends-app.md"
-  },
-  "how-to-use-facebook-recommendations-app.md": {
-    "hash": "b6c2f8d73c196964e27283991e380fb559c1acff70032258036bec6b4c01a387",
-    "doc_name": "uploaded:how-to-use-facebook-recommendations-app.md"
+  "how-to-use-google-calendar-with-optisigns.md": {
+    "hash": "91b5d1f8cf4ce8ae1568e8d7b80d498142f6b0256d483b4a25548d69d31147c5",
+    "doc_name": "uploaded:how-to-use-google-calendar-with-optisigns.md"
   },
   "how-to-use-google-docs-with-optisigns.md": {
     "hash": "b4fca97f7951184be86c9233f04e371a06bd1c2463894a40710e97da68da4cb9",
     "doc_name": "uploaded:how-to-use-google-docs-with-optisigns.md"
   },
+  "how-to-use-google-sheets-with-optisigns.md": {
+    "hash": "0f57272a978a9b3a532236f7317714d075385d9c5ed052b63cc0e864ce9129da",
+    "doc_name": "uploaded:how-to-use-google-sheets-with-optisigns.md"
+  },
   "how-to-use-google-slides-with-optisigns.md": {
     "hash": "063bf1b5ec8a86184b85d52679a02ce36f797c29bf68c1c3b466ee74813e0721",
     "doc_name": "uploaded:how-to-use-google-slides-with-optisigns.md"
+  },
+  "how-to-use-google-traffic-app.md": {
+    "hash": "e695c4269ac06ce25621f647a1fd5bfa54e7677d81d0f1b3eefcca8581aec467",
+    "doc_name": "uploaded:how-to-use-google-traffic-app.md"
+  },
+  "how-to-use-google-trends-app.md": {
+    "hash": "297ca1c2c5fe3ac246936c4d0c55850130bace0f7cd422c9eda8665719c6c622",
+    "doc_name": "uploaded:how-to-use-google-trends-app.md"
+  },
+  "how-to-use-hdmi-other-video-input-sources-in-with-optisigns.md": {
+    "hash": "73b648711d75b47899f72a4b590e8bca7b947330a16071ff128ed171b24bcc59",
+    "doc_name": "uploaded:how-to-use-hdmi-other-video-input-sources-in-with-optisigns.md"
+  },
+  "how-to-use-icloud-calendar-with-optisigns.md": {
+    "hash": "fead07eeaff6603a97c0e92cd1a0a4a3bd287e4c24e55b8cf95f8f08213f635c",
+    "doc_name": "uploaded:how-to-use-icloud-calendar-with-optisigns.md"
   },
   "how-to-use-imovie-content-with-optisigns.md": {
     "hash": "ec9c9d4439315cb91c9ca5e15ab8356d726b4a436b7803f8835dffa8abbfe75f",
@@ -795,21 +787,9 @@
     "hash": "37ebfdb4920736f841432610681ce90d5a9de4b24d0312793c3d2f2292d48cb3",
     "doc_name": "uploaded:how-to-use-instagram-counter-app.md"
   },
-  "how-to-use-microsoft-outlook-calendar-with-optisigns.md": {
-    "hash": "44c264f8057f91de98702d1be5d0d21f0f10ac590da3be6459d11be9586bdf07",
-    "doc_name": "uploaded:how-to-use-microsoft-outlook-calendar-with-optisigns.md"
-  },
   "how-to-use-kiosk-lite-formerly-known-as-interactive-kiosk-app.md": {
     "hash": "9c9195d42bffcbabb0998ea5478a56b7d8e212e48bb184ebeac54303915dc533",
     "doc_name": "uploaded:how-to-use-kiosk-lite-formerly-known-as-interactive-kiosk-app.md"
-  },
-  "how-to-use-icloud-calendar-with-optisigns.md": {
-    "hash": "fead07eeaff6603a97c0e92cd1a0a4a3bd287e4c24e55b8cf95f8f08213f635c",
-    "doc_name": "uploaded:how-to-use-icloud-calendar-with-optisigns.md"
-  },
-  "how-to-use-microsoft-powerpoint-with-optisigns.md": {
-    "hash": "e769360f019ea6d9252f7fcf642ff0fe737721916e01f81f12d78c29dabdbb62",
-    "doc_name": "uploaded:how-to-use-microsoft-powerpoint-with-optisigns.md"
   },
   "how-to-use-livestreamcom-app.md": {
     "hash": "76e5cd0d351d3f3d417a8eea0032230637e6f7c005d170261ec260495b922e10",
@@ -823,6 +803,14 @@
     "hash": "7815342251b693fe1d89f099dcb69468efaaf2ba5cf533c15ee411675870183c",
     "doc_name": "uploaded:how-to-use-microsoft-excel-online-with-optisigns.md"
   },
+  "how-to-use-microsoft-outlook-calendar-with-optisigns.md": {
+    "hash": "44c264f8057f91de98702d1be5d0d21f0f10ac590da3be6459d11be9586bdf07",
+    "doc_name": "uploaded:how-to-use-microsoft-outlook-calendar-with-optisigns.md"
+  },
+  "how-to-use-microsoft-powerpoint-with-optisigns.md": {
+    "hash": "e769360f019ea6d9252f7fcf642ff0fe737721916e01f81f12d78c29dabdbb62",
+    "doc_name": "uploaded:how-to-use-microsoft-powerpoint-with-optisigns.md"
+  },
   "how-to-use-microsoft-teams-live-app-with-optisigns.md": {
     "hash": "93a84c179aca892383e1a09a47aad5477040e8bd127eb661401a6c7f5d53022a",
     "doc_name": "uploaded:how-to-use-microsoft-teams-live-app-with-optisigns.md"
@@ -831,17 +819,13 @@
     "hash": "bb4814e56b363ee05d6fad415d68aadba0f6d8aa2886b603b4b891883d203872",
     "doc_name": "uploaded:how-to-use-mrss-feeds-with-optisigns.md"
   },
-  "how-to-use-qr-overlay-app-in-engage.md": {
-    "hash": "fa1ddf6db3a131567d73daff790f5b8e10f720c0b8444d32a461949cfd7e309c",
-    "doc_name": "uploaded:how-to-use-qr-overlay-app-in-engage.md"
-  },
-  "how-to-use-rtsp-streams-on-optisigns-devices.md": {
-    "hash": "41238789c86b502f42a0b8dc69299ba24d2ba7839debcfd779ba5dece6e81068",
-    "doc_name": "uploaded:how-to-use-rtsp-streams-on-optisigns-devices.md"
-  },
   "how-to-use-optisigns-screen-capture-app.md": {
     "hash": "3b07127131db00cb14a0cbb9d49ec785301d0113496ae0028ca5b383081a0a11",
     "doc_name": "uploaded:how-to-use-optisigns-screen-capture-app.md"
+  },
+  "how-to-use-optisigns-template-designer-to-make-your-digital-signs-in-minutes.md": {
+    "hash": "e8b91d88188437fe677bd8e62e6dce72e86ddd3683891f58a8a5a28e81ef5f2f",
+    "doc_name": "uploaded:how-to-use-optisigns-template-designer-to-make-your-digital-signs-in-minutes.md"
   },
   "how-to-use-optisigns-with-microsoft-teams-rooms.md": {
     "hash": "e84de26a25ec036054643da7fc46e49ca69c3eb48aa6c88caaf859e9b8d49c1f",
@@ -851,21 +835,37 @@
     "hash": "7f4cd86f0aff0b913841be3fe4b81890e61a44aff5981d0b00c7d910e5492e78",
     "doc_name": "uploaded:how-to-use-overlay-layers-with-optisigns.md"
   },
-  "how-to-use-scrolling-website-app.md": {
-    "hash": "05766ba6bea191dc07fd0113371b9663fe34caa2d15f8ea9498ba89dc322d45b",
-    "doc_name": "uploaded:how-to-use-scrolling-website-app.md"
+  "how-to-use-published-google-slides-with-optisigns-old-way.md": {
+    "hash": "174ec86205a447586aa86fa02b8503d5d754377093c38bb4f276eebe6b7af6ff",
+    "doc_name": "uploaded:how-to-use-published-google-slides-with-optisigns-old-way.md"
+  },
+  "how-to-use-qr-overlay-app-in-engage.md": {
+    "hash": "fa1ddf6db3a131567d73daff790f5b8e10f720c0b8444d32a461949cfd7e309c",
+    "doc_name": "uploaded:how-to-use-qr-overlay-app-in-engage.md"
   },
   "how-to-use-rss-feeds-with-optisigns.md": {
     "hash": "f9afa78c0a76b4040225047f3c01ba61d1ee9ad02164b0af4aa8bba5cd739dac",
     "doc_name": "uploaded:how-to-use-rss-feeds-with-optisigns.md"
   },
-  "how-to-use-published-google-slides-with-optisigns-old-way.md": {
-    "hash": "174ec86205a447586aa86fa02b8503d5d754377093c38bb4f276eebe6b7af6ff",
-    "doc_name": "uploaded:how-to-use-published-google-slides-with-optisigns-old-way.md"
+  "how-to-use-rtsp-streams-on-optisigns-devices.md": {
+    "hash": "41238789c86b502f42a0b8dc69299ba24d2ba7839debcfd779ba5dece6e81068",
+    "doc_name": "uploaded:how-to-use-rtsp-streams-on-optisigns-devices.md"
   },
-  "how-to-use-optisigns-template-designer-to-make-your-digital-signs-in-minutes.md": {
-    "hash": "e8b91d88188437fe677bd8e62e6dce72e86ddd3683891f58a8a5a28e81ef5f2f",
-    "doc_name": "uploaded:how-to-use-optisigns-template-designer-to-make-your-digital-signs-in-minutes.md"
+  "how-to-use-scrolling-website-app.md": {
+    "hash": "05766ba6bea191dc07fd0113371b9663fe34caa2d15f8ea9498ba89dc322d45b",
+    "doc_name": "uploaded:how-to-use-scrolling-website-app.md"
+  },
+  "how-to-use-secured-dashboard-app.md": {
+    "hash": "44455eadd4b72ffdb55cf24422fb577995a7355a0e1a6bb7ed86131d3aeac8ae",
+    "doc_name": "uploaded:how-to-use-secured-dashboard-app.md"
+  },
+  "how-to-use-streaming-app-with-optisigns.md": {
+    "hash": "fc1c76a0d685bd7545ae97adf33c92be1bec977b28013b82bd185d4f5899800d",
+    "doc_name": "uploaded:how-to-use-streaming-app-with-optisigns.md"
+  },
+  "how-to-use-the-25live-app.md": {
+    "hash": "f0af005ba9fe5bbfa97a5ed1e5e500ee5508d61ce32a3b0367ec9feea0d17fa6",
+    "doc_name": "uploaded:how-to-use-the-25live-app.md"
   },
   "how-to-use-the-advanced-website-app.md": {
     "hash": "190a5569973acfb1f19452f8e735db786447dfba07704aa3d67950ebda26ad39",
@@ -875,25 +875,17 @@
     "hash": "58e5ff0fcdf175e0e77c6473cbaa02ab94eef9dfd7c5dd1f0862067faa5738e7",
     "doc_name": "uploaded:how-to-use-the-air-quality-index-app.md"
   },
-  "how-to-use-the-25live-app.md": {
-    "hash": "f0af005ba9fe5bbfa97a5ed1e5e500ee5508d61ce32a3b0367ec9feea0d17fa6",
-    "doc_name": "uploaded:how-to-use-the-25live-app.md"
-  },
-  "how-to-use-the-cap-alert-app.md": {
-    "hash": "f91556891aaf8110d82314ee315b2767b6fc682fed63f9fc181e9e86406e246c",
-    "doc_name": "uploaded:how-to-use-the-cap-alert-app.md"
-  },
-  "how-to-use-secured-dashboard-app.md": {
-    "hash": "44455eadd4b72ffdb55cf24422fb577995a7355a0e1a6bb7ed86131d3aeac8ae",
-    "doc_name": "uploaded:how-to-use-secured-dashboard-app.md"
-  },
   "how-to-use-the-asana-app.md": {
     "hash": "e7203a463043c9bc8124231366332877184e624d189ce09eaa41948ec381ea1c",
     "doc_name": "uploaded:how-to-use-the-asana-app.md"
   },
-  "how-to-use-streaming-app-with-optisigns.md": {
-    "hash": "fc1c76a0d685bd7545ae97adf33c92be1bec977b28013b82bd185d4f5899800d",
-    "doc_name": "uploaded:how-to-use-streaming-app-with-optisigns.md"
+  "how-to-use-the-calendar-mix-app.md": {
+    "hash": "83639eaa3e281e77381f4e18e37d1cec37ed9bcd566374b2653a650f74e3b4c2",
+    "doc_name": "uploaded:how-to-use-the-calendar-mix-app.md"
+  },
+  "how-to-use-the-cap-alert-app.md": {
+    "hash": "f91556891aaf8110d82314ee315b2767b6fc682fed63f9fc181e9e86406e246c",
+    "doc_name": "uploaded:how-to-use-the-cap-alert-app.md"
   },
   "how-to-use-the-cbc-news-app.md": {
     "hash": "7b2f0194450c4852ac8d8d78da457ee6191c1490e657ee338b35cae7e31c008a",
@@ -903,41 +895,25 @@
     "hash": "ec5b7014f3aabcb098d1e0e62219fa65b16bb252f95cdced25e4dcfa3a027f6d",
     "doc_name": "uploaded:how-to-use-the-cnn-wall-app.md"
   },
-  "how-to-use-the-calendar-mix-app.md": {
-    "hash": "83639eaa3e281e77381f4e18e37d1cec37ed9bcd566374b2653a650f74e3b4c2",
-    "doc_name": "uploaded:how-to-use-the-calendar-mix-app.md"
-  },
-  "how-to-use-the-espn-news-app.md": {
-    "hash": "b46f61a58e85c7275b5119cdbc391cc4934f7c112dd30a84b8e6e9669ed314f5",
-    "doc_name": "uploaded:how-to-use-the-espn-news-app.md"
-  },
-  "how-to-use-the-data-studio-app.md": {
-    "hash": "80e50477c211f0d34922680126505d9a3c4c0833b4ebce9a3335f0114c16e12a",
-    "doc_name": "uploaded:how-to-use-the-data-studio-app.md"
+  "how-to-use-the-countdown-app.md": {
+    "hash": "2a8729fab6c05191776118e14534e9ef0e1fba00df94c7b22344eb76ac17a1b8",
+    "doc_name": "uploaded:how-to-use-the-countdown-app.md"
   },
   "how-to-use-the-countup-app.md": {
     "hash": "8ee66f50e0d6c2fe7c2662d149f9e979578c9cb091519e8b858e27ac16ba6154",
     "doc_name": "uploaded:how-to-use-the-countup-app.md"
   },
-  "how-to-use-the-eventbrite-events-app.md": {
-    "hash": "580d4089a43c2a4ed8ea8e457a8697ae2e9a641fd79423cfbae48c4147068164",
-    "doc_name": "uploaded:how-to-use-the-eventbrite-events-app.md"
-  },
-  "how-to-use-the-countdown-app.md": {
-    "hash": "2a8729fab6c05191776118e14534e9ef0e1fba00df94c7b22344eb76ac17a1b8",
-    "doc_name": "uploaded:how-to-use-the-countdown-app.md"
+  "how-to-use-the-crypto-index-crypto-exchange-app.md": {
+    "hash": "8cab756410598685fbb379308309acf627ac643afeebe8283461e578997387be",
+    "doc_name": "uploaded:how-to-use-the-crypto-index-crypto-exchange-app.md"
   },
   "how-to-use-the-currency-exchange-app.md": {
     "hash": "c9bf0e0e07cc8d99e4a932a69b7a66e5b5464ee06ac8283db1bfead65a1b9c4f",
     "doc_name": "uploaded:how-to-use-the-currency-exchange-app.md"
   },
-  "how-to-use-the-crypto-index-crypto-exchange-app.md": {
-    "hash": "8cab756410598685fbb379308309acf627ac643afeebe8283461e578997387be",
-    "doc_name": "uploaded:how-to-use-the-crypto-index-crypto-exchange-app.md"
-  },
-  "how-to-use-the-emergency-messagealert-app.md": {
-    "hash": "655f427815f41ca9739f0dee57d6e7a57ad6ea64167d28e8ec768f8f2c6d7098",
-    "doc_name": "uploaded:how-to-use-the-emergency-messagealert-app.md"
+  "how-to-use-the-data-studio-app.md": {
+    "hash": "80e50477c211f0d34922680126505d9a3c4c0833b4ebce9a3335f0114c16e12a",
+    "doc_name": "uploaded:how-to-use-the-data-studio-app.md"
   },
   "how-to-use-the-dropbox-app.md": {
     "hash": "8bd592c541310d8c9b512cc6b43e349e6a188509cdba36a320ecf39536cf0c32",
@@ -947,9 +923,17 @@
     "hash": "8512a6fa0fc989b7cac6b53be342b9e08b55758c7697c34dd85caeca53f7ba72",
     "doc_name": "uploaded:how-to-use-the-emergency-feed-app.md"
   },
-  "how-to-use-the-flash-message-app.md": {
-    "hash": "15e70bec40fe74e5fab624c474cb4af4db0caf2f1a228f5c5be4b13ed8d8e7e0",
-    "doc_name": "uploaded:how-to-use-the-flash-message-app.md"
+  "how-to-use-the-emergency-messagealert-app.md": {
+    "hash": "655f427815f41ca9739f0dee57d6e7a57ad6ea64167d28e8ec768f8f2c6d7098",
+    "doc_name": "uploaded:how-to-use-the-emergency-messagealert-app.md"
+  },
+  "how-to-use-the-espn-news-app.md": {
+    "hash": "b46f61a58e85c7275b5119cdbc391cc4934f7c112dd30a84b8e6e9669ed314f5",
+    "doc_name": "uploaded:how-to-use-the-espn-news-app.md"
+  },
+  "how-to-use-the-eventbrite-events-app.md": {
+    "hash": "580d4089a43c2a4ed8ea8e457a8697ae2e9a641fd79423cfbae48c4147068164",
+    "doc_name": "uploaded:how-to-use-the-eventbrite-events-app.md"
   },
   "how-to-use-the-facebook-counter-app.md": {
     "hash": "124380f99a2831982b3a11b0eff072937af2b83ca4178cfdbe486b88f6f8a3df",
@@ -959,6 +943,10 @@
     "hash": "97f351206e3e45430c9bd5d2e4eb564eaca254ec928af17a711be76eb2dd86ed",
     "doc_name": "uploaded:how-to-use-the-facebook-page-app.md"
   },
+  "how-to-use-the-flash-message-app.md": {
+    "hash": "15e70bec40fe74e5fab624c474cb4af4db0caf2f1a228f5c5be4b13ed8d8e7e0",
+    "doc_name": "uploaded:how-to-use-the-flash-message-app.md"
+  },
   "how-to-use-the-follow-us-app.md": {
     "hash": "3cdf9e46731d68ccc4b324ef3ed876e84f27edf79f1d5f92f1af4a8df342f890",
     "doc_name": "uploaded:how-to-use-the-follow-us-app.md"
@@ -967,13 +955,13 @@
     "hash": "4b5faf7d37332dd4f075928f4692f7a4c31a752239eb834a8ee9f6457cbd3f16",
     "doc_name": "uploaded:how-to-use-the-google-ads-dashboard-app.md"
   },
-  "how-to-use-the-google-reviews-app.md": {
-    "hash": "f27724cf6a74a06a39a1f0cec63670d54176780eff9d5f4ba226eb7fa7a219ca",
-    "doc_name": "uploaded:how-to-use-the-google-reviews-app.md"
-  },
   "how-to-use-the-google-drive-app.md": {
     "hash": "00dbdcc94aa006848e9df3e00c69e7fc2e19ad75b3ab9c8dab14a3021f885b88",
     "doc_name": "uploaded:how-to-use-the-google-drive-app.md"
+  },
+  "how-to-use-the-google-reviews-app.md": {
+    "hash": "f27724cf6a74a06a39a1f0cec63670d54176780eff9d5f4ba226eb7fa7a219ca",
+    "doc_name": "uploaded:how-to-use-the-google-reviews-app.md"
   },
   "how-to-use-the-google-search-console-app.md": {
     "hash": "3aaf6fc48c7bce1e794ebeda49b27e6c3988b66263ad2901ee7dd7087faa2c54",
@@ -987,61 +975,69 @@
     "hash": "9bf01bac7a2ea77ade5454c793fb5460bb40dcb609674c5b4ec9f14b85a9b568",
     "doc_name": "uploaded:how-to-use-the-instagram-app.md"
   },
-  "how-to-use-the-mobile-app-for-remote-control.md": {
-    "hash": "4a716b699618f2e172d3e5d675b31114e5e8167b8ec6cd35916fcb4545067fcc",
-    "doc_name": "uploaded:how-to-use-the-mobile-app-for-remote-control.md"
-  },
   "how-to-use-the-instagram-business-app.md": {
     "hash": "dee2c250cf889d490c5c4a57a574b4b00325fd6e0032b7d4f35694bd4bc09fc9",
     "doc_name": "uploaded:how-to-use-the-instagram-business-app.md"
-  },
-  "how-to-use-the-matterport-app.md": {
-    "hash": "eac8f050542d7a257de36be8816e2376473541b8b936ce7dc2087f12f7380d0e",
-    "doc_name": "uploaded:how-to-use-the-matterport-app.md"
-  },
-  "how-to-use-the-live-tv-with-ads-app.md": {
-    "hash": "c1dd1bd91045edc182dbcc570a1b5a4ad79dada37a5f1573e6b9b0b1d6678d55",
-    "doc_name": "uploaded:how-to-use-the-live-tv-with-ads-app.md"
-  },
-  "how-to-use-the-microsoft-teams-meeting-app.md": {
-    "hash": "f405a719636b6cd6ea88e5abb70eec9b54a806acc80290f2a9b60b1676212b6d",
-    "doc_name": "uploaded:how-to-use-the-microsoft-teams-meeting-app.md"
   },
   "how-to-use-the-jira-app.md": {
     "hash": "76b1db0abdeafc6cb6b30c07354892f54fa9600eddc898f30a418b13939caff0",
     "doc_name": "uploaded:how-to-use-the-jira-app.md"
   },
-  "how-to-use-the-mindmeister-app.md": {
-    "hash": "ea03777b1bc9e09385f5c14ce4e7a48af3ff6ee5acd505fda2c96934dce0e820",
-    "doc_name": "uploaded:how-to-use-the-mindmeister-app.md"
-  },
   "how-to-use-the-linkedin-app.md": {
     "hash": "b9b5fcc36bd9a3c516f6d00833effe7a4640a4ea5e567cc1dd462a4866d436d0",
     "doc_name": "uploaded:how-to-use-the-linkedin-app.md"
   },
-  "how-to-use-the-microsoft-meeting-room-app.md": {
-    "hash": "326b6e53c1d637f979e71219616b8199e6ff80c38e1b02083f4cc73655d5dd79",
-    "doc_name": "uploaded:how-to-use-the-microsoft-meeting-room-app.md"
+  "how-to-use-the-live-tv-with-ads-app.md": {
+    "hash": "c1dd1bd91045edc182dbcc570a1b5a4ad79dada37a5f1573e6b9b0b1d6678d55",
+    "doc_name": "uploaded:how-to-use-the-live-tv-with-ads-app.md"
   },
   "how-to-use-the-local-folder-app-in-optisigns.md": {
     "hash": "285b436d5090d4982ea9881d6ce99668e2ffbd9ef793ac82c2c0f2b663728bf8",
     "doc_name": "uploaded:how-to-use-the-local-folder-app-in-optisigns.md"
   },
+  "how-to-use-the-matterport-app.md": {
+    "hash": "eac8f050542d7a257de36be8816e2376473541b8b936ce7dc2087f12f7380d0e",
+    "doc_name": "uploaded:how-to-use-the-matterport-app.md"
+  },
+  "how-to-use-the-microsoft-meeting-room-app.md": {
+    "hash": "326b6e53c1d637f979e71219616b8199e6ff80c38e1b02083f4cc73655d5dd79",
+    "doc_name": "uploaded:how-to-use-the-microsoft-meeting-room-app.md"
+  },
+  "how-to-use-the-microsoft-teams-meeting-app.md": {
+    "hash": "f405a719636b6cd6ea88e5abb70eec9b54a806acc80290f2a9b60b1676212b6d",
+    "doc_name": "uploaded:how-to-use-the-microsoft-teams-meeting-app.md"
+  },
+  "how-to-use-the-mindmeister-app.md": {
+    "hash": "ea03777b1bc9e09385f5c14ce4e7a48af3ff6ee5acd505fda2c96934dce0e820",
+    "doc_name": "uploaded:how-to-use-the-mindmeister-app.md"
+  },
+  "how-to-use-the-mobile-app-for-remote-control.md": {
+    "hash": "4a716b699618f2e172d3e5d675b31114e5e8167b8ec6cd35916fcb4545067fcc",
+    "doc_name": "uploaded:how-to-use-the-mobile-app-for-remote-control.md"
+  },
+  "how-to-use-the-mondaycom-app.md": {
+    "hash": "fcb45f9b3bf861efa2b08a6b3fc4e9980bbb994fb62c12a11c3036ab236b2ed8",
+    "doc_name": "uploaded:how-to-use-the-mondaycom-app.md"
+  },
   "how-to-use-the-motivational-quote-app.md": {
     "hash": "b1b11ed69c66b871098f68fcb74e98cd3c9459fb0131dda5555a1f79fc25663e",
     "doc_name": "uploaded:how-to-use-the-motivational-quote-app.md"
   },
-  "how-to-use-the-notion-app.md": {
-    "hash": "ef0ee9b02acfb3d73a9dd285c41e716121c2c0826539cbe9726406078dedb6e2",
-    "doc_name": "uploaded:how-to-use-the-notion-app.md"
+  "how-to-use-the-musthavemenus-app.md": {
+    "hash": "74bc9ee9713fc4ad6240701c18651cc7b72fb169a96f406ef2420bc8092b720d",
+    "doc_name": "uploaded:how-to-use-the-musthavemenus-app.md"
+  },
+  "how-to-use-the-new-york-times-app.md": {
+    "hash": "cecf0030c9b15cdbcdf1fb96cbfedc5e512e45150e8e1e1f4dc547ca841a303e",
+    "doc_name": "uploaded:how-to-use-the-new-york-times-app.md"
   },
   "how-to-use-the-news-app.md": {
     "hash": "5082550ee8c1393ba29dccd36dc40ba147729d3d1c430ebea0a46bc689f8189c",
     "doc_name": "uploaded:how-to-use-the-news-app.md"
   },
-  "how-to-use-the-musthavemenus-app.md": {
-    "hash": "74bc9ee9713fc4ad6240701c18651cc7b72fb169a96f406ef2420bc8092b720d",
-    "doc_name": "uploaded:how-to-use-the-musthavemenus-app.md"
+  "how-to-use-the-notion-app.md": {
+    "hash": "ef0ee9b02acfb3d73a9dd285c41e716121c2c0826539cbe9726406078dedb6e2",
+    "doc_name": "uploaded:how-to-use-the-notion-app.md"
   },
   "how-to-use-the-on-this-day-app.md": {
     "hash": "7e8f0c37cf187183a2b8e588e009561a0f957633dabb63f4cda8adf655f6fbdb",
@@ -1051,10 +1047,6 @@
     "hash": "664d02fdb3665a93e6220bfd6c8d3a9619b03a637ee4c4bab73ae7ba2ee263d3",
     "doc_name": "uploaded:how-to-use-the-onedrive-app.md"
   },
-  "how-to-use-the-mondaycom-app.md": {
-    "hash": "fcb45f9b3bf861efa2b08a6b3fc4e9980bbb994fb62c12a11c3036ab236b2ed8",
-    "doc_name": "uploaded:how-to-use-the-mondaycom-app.md"
-  },
   "how-to-use-the-optisigns-mobile-admin-app.md": {
     "hash": "d08b976972f76f94fd7b5c59357c58891e4072edea42285aa212c7d802c02c3a",
     "doc_name": "uploaded:how-to-use-the-optisigns-mobile-admin-app.md"
@@ -1062,34 +1054,6 @@
   "how-to-use-the-qr-scan-to-interact-touchless-qr-app.md": {
     "hash": "2d34b3ac74c48d73f8965c54785d3689262403e58dba21b81ace885bb437ad56",
     "doc_name": "uploaded:how-to-use-the-qr-scan-to-interact-touchless-qr-app.md"
-  },
-  "how-to-use-the-new-york-times-app.md": {
-    "hash": "cecf0030c9b15cdbcdf1fb96cbfedc5e512e45150e8e1e1f4dc547ca841a303e",
-    "doc_name": "uploaded:how-to-use-the-new-york-times-app.md"
-  },
-  "how-to-use-the-twitch-app.md": {
-    "hash": "1f1a890a8e81c7210979671257c50fccded1466cfba8e709f14f71d88babadf0",
-    "doc_name": "uploaded:how-to-use-the-twitch-app.md"
-  },
-  "how-to-use-the-techcrunch-news-app.md": {
-    "hash": "98c218becd3ce0a7074af9fd648533eb2500309a43ba21a7facab1888235118c",
-    "doc_name": "uploaded:how-to-use-the-techcrunch-news-app.md"
-  },
-  "how-to-use-the-taggbox-display-app.md": {
-    "hash": "7a049286330a763a74f3c711a71f912382fdf779dcef85b4e0cd8564cb78575d",
-    "doc_name": "uploaded:how-to-use-the-taggbox-display-app.md"
-  },
-  "how-to-use-the-slack-app.md": {
-    "hash": "a4293b0c52e45549a683d4b74bd19c30c7f9b88e3feec8c416e41b0b5c676430",
-    "doc_name": "uploaded:how-to-use-the-slack-app.md"
-  },
-  "how-to-use-the-trello-app.md": {
-    "hash": "d850e84ae341dcf542b3886b245c88f35656cdbcf8bbc7c1602827bb4b6ad156",
-    "doc_name": "uploaded:how-to-use-the-trello-app.md"
-  },
-  "how-to-use-the-tableau-app.md": {
-    "hash": "a3edaeb0ecec89ea9f79cdd0f3f920483e945eb58a947f2335f73e5e200747ba",
-    "doc_name": "uploaded:how-to-use-the-tableau-app.md"
   },
   "how-to-use-the-simple-calendar-app.md": {
     "hash": "4e1ea8ca8acb01343d3a447a53ad9a96122b549c4c5df6a3e6bf7b090d21f75d",
@@ -1099,6 +1063,10 @@
     "hash": "9a676a12e066cdac8979d25a4876d2e0c077414254333f159bf56235ce18f0e2",
     "doc_name": "uploaded:how-to-use-the-simple-clock-app.md"
   },
+  "how-to-use-the-slack-app.md": {
+    "hash": "a4293b0c52e45549a683d4b74bd19c30c7f9b88e3feec8c416e41b0b5c676430",
+    "doc_name": "uploaded:how-to-use-the-slack-app.md"
+  },
   "how-to-use-the-social-mix-app.md": {
     "hash": "1d24d0b9f0556431bd92f7b42147fc0351fc2e48b4b704587810a2d8b7f33038",
     "doc_name": "uploaded:how-to-use-the-social-mix-app.md"
@@ -1106,6 +1074,26 @@
   "how-to-use-the-stock-app.md": {
     "hash": "d0a1ff286f2d647139de786fac087de1f2ec0521ec3d5ed2e79ec3cc75f3e0d6",
     "doc_name": "uploaded:how-to-use-the-stock-app.md"
+  },
+  "how-to-use-the-tableau-app.md": {
+    "hash": "a3edaeb0ecec89ea9f79cdd0f3f920483e945eb58a947f2335f73e5e200747ba",
+    "doc_name": "uploaded:how-to-use-the-tableau-app.md"
+  },
+  "how-to-use-the-taggbox-display-app.md": {
+    "hash": "7a049286330a763a74f3c711a71f912382fdf779dcef85b4e0cd8564cb78575d",
+    "doc_name": "uploaded:how-to-use-the-taggbox-display-app.md"
+  },
+  "how-to-use-the-techcrunch-news-app.md": {
+    "hash": "98c218becd3ce0a7074af9fd648533eb2500309a43ba21a7facab1888235118c",
+    "doc_name": "uploaded:how-to-use-the-techcrunch-news-app.md"
+  },
+  "how-to-use-the-trello-app.md": {
+    "hash": "d850e84ae341dcf542b3886b245c88f35656cdbcf8bbc7c1602827bb4b6ad156",
+    "doc_name": "uploaded:how-to-use-the-trello-app.md"
+  },
+  "how-to-use-the-twitch-app.md": {
+    "hash": "1f1a890a8e81c7210979671257c50fccded1466cfba8e709f14f71d88babadf0",
+    "doc_name": "uploaded:how-to-use-the-twitch-app.md"
   },
   "how-to-use-the-video-stream-app.md": {
     "hash": "7253489536d02ebaca2f0f33e6632fe75deaa00cf92e1c5bd6b0dfdfe8af1711",
@@ -1115,45 +1103,37 @@
     "hash": "43b5f34064d72da96e7509aee359e39806d283c94a41247602a9d430962eb5e7",
     "doc_name": "uploaded:how-to-use-the-viva-engage-app-formerly-yammer-on-optisigns.md"
   },
-  "how-to-use-the-weather-radar-app.md": {
-    "hash": "0ea626780cffeb363b4275719328993a4297a982659aad7f69962652ee10f8f5",
-    "doc_name": "uploaded:how-to-use-the-weather-radar-app.md"
-  },
-  "how-to-use-the-website-app-and-display-urls-on-optisigns.md": {
-    "hash": "7d1a25021c745c1b989985262ae0d46b144b3d55bcb5fa3824245639b5d8e8f6",
-    "doc_name": "uploaded:how-to-use-the-website-app-and-display-urls-on-optisigns.md"
-  },
-  "how-to-use-the-weather-alert-app.md": {
-    "hash": "70f540791ff76dff3929a5814ceb59e6d3bbb05ab8063dc5113f718cc8abaa12",
-    "doc_name": "uploaded:how-to-use-the-weather-alert-app.md"
+  "how-to-use-the-waitwhile-app.md": {
+    "hash": "fd53f433ea46bf4ab1e5dd63dd6160f120a000bcdd162fdf88448c0ac7ee5a67",
+    "doc_name": "uploaded:how-to-use-the-waitwhile-app.md"
   },
   "how-to-use-the-wall-street-journal-app.md": {
     "hash": "e0406c439faf5180ac03fdd04ed8dcdb22b74a910a88dfdd9b019dc1ac55c434",
     "doc_name": "uploaded:how-to-use-the-wall-street-journal-app.md"
   },
-  "how-to-use-the-web-scripting-app.md": {
-    "hash": "98f3cc45ce212dcae764cc5a7f9b1a6a9a07a8826b78774045151253a6cebefd",
-    "doc_name": "uploaded:how-to-use-the-web-scripting-app.md"
-  },
   "how-to-use-the-wallsio-app.md": {
     "hash": "0e738162c3835e7f24dcfbdc8062257c7dc50bfae7e1c8f1545d4d93562d8d63",
     "doc_name": "uploaded:how-to-use-the-wallsio-app.md"
   },
-  "how-to-use-the-waitwhile-app.md": {
-    "hash": "fd53f433ea46bf4ab1e5dd63dd6160f120a000bcdd162fdf88448c0ac7ee5a67",
-    "doc_name": "uploaded:how-to-use-the-waitwhile-app.md"
+  "how-to-use-the-weather-alert-app.md": {
+    "hash": "70f540791ff76dff3929a5814ceb59e6d3bbb05ab8063dc5113f718cc8abaa12",
+    "doc_name": "uploaded:how-to-use-the-weather-alert-app.md"
+  },
+  "how-to-use-the-weather-radar-app.md": {
+    "hash": "0ea626780cffeb363b4275719328993a4297a982659aad7f69962652ee10f8f5",
+    "doc_name": "uploaded:how-to-use-the-weather-radar-app.md"
+  },
+  "how-to-use-the-web-scripting-app.md": {
+    "hash": "98f3cc45ce212dcae764cc5a7f9b1a6a9a07a8826b78774045151253a6cebefd",
+    "doc_name": "uploaded:how-to-use-the-web-scripting-app.md"
+  },
+  "how-to-use-the-website-app-and-display-urls-on-optisigns.md": {
+    "hash": "7d1a25021c745c1b989985262ae0d46b144b3d55bcb5fa3824245639b5d8e8f6",
+    "doc_name": "uploaded:how-to-use-the-website-app-and-display-urls-on-optisigns.md"
   },
   "how-to-use-the-website-screenshot-app.md": {
     "hash": "13d46f3c9d4d59e7eea9912a0bf1a011663d7a49148c1427ffea95820e6adf0d",
     "doc_name": "uploaded:how-to-use-the-website-screenshot-app.md"
-  },
-  "how-to-use-youtube-live-schedule-with-optisigns.md": {
-    "hash": "86dd5fd2ed7d5ca50f3cef1f10d53af4a543eb11118202965e4c0564411da270",
-    "doc_name": "uploaded:how-to-use-youtube-live-schedule-with-optisigns.md"
-  },
-  "how-to-use-the-zendesk-app.md": {
-    "hash": "572e49c595497b274b9ce0db786b0521ec79ca2fdc89328a53ab6902badbcc23",
-    "doc_name": "uploaded:how-to-use-the-zendesk-app.md"
   },
   "how-to-use-the-youtube-dashboard-app.md": {
     "hash": "4efbccf0e502c7a9a405e539a2d210b9940a6e5c34fd3d7488f465aca09c2597",
@@ -1163,9 +1143,21 @@
     "hash": "94f36cb53970d197313051ead15c7399cd126cea11b5f758a50ef1db8596a47a",
     "doc_name": "uploaded:how-to-use-the-youtube-playlist-app-with-optisigns.md"
   },
+  "how-to-use-the-zendesk-app.md": {
+    "hash": "572e49c595497b274b9ce0db786b0521ec79ca2fdc89328a53ab6902badbcc23",
+    "doc_name": "uploaded:how-to-use-the-zendesk-app.md"
+  },
   "how-to-use-toast-api-data-with-optisigns.md": {
     "hash": "ae58c0f907cf21587c75e5a5f1d2961fd62aead71b1a228b0f1178305e96b59b",
     "doc_name": "uploaded:how-to-use-toast-api-data-with-optisigns.md"
+  },
+  "how-to-use-trash-to-restore-deleted-content.md": {
+    "hash": "47f5f0feeaccf62e074f96d3990881646683ac3c5aec94029239669b0c13a595",
+    "doc_name": "uploaded:how-to-use-trash-to-restore-deleted-content.md"
+  },
+  "how-to-use-weather-apps-based-on-device-location.md": {
+    "hash": "a138ae08d5d271b636278e8e77729636d428048cf477f6e95ea1f391f6880f0e",
+    "doc_name": "uploaded:how-to-use-weather-apps-based-on-device-location.md"
   },
   "how-to-use-weather-apps-in-optisigns.md": {
     "hash": "7df4f89b79a024816a4c43a5863a31cf1337e7f9e7e354ffe36ec1ea31650fba",
@@ -1179,17 +1171,9 @@
     "hash": "5f2e4d4dafea4017d93cad4c260812f69005b6fc34fcaa5d218ec9547f7f75da",
     "doc_name": "uploaded:how-to-use-youtube-channel-with-optisigns.md"
   },
-  "how-to-use-weather-apps-based-on-device-location.md": {
-    "hash": "a138ae08d5d271b636278e8e77729636d428048cf477f6e95ea1f391f6880f0e",
-    "doc_name": "uploaded:how-to-use-weather-apps-based-on-device-location.md"
-  },
-  "i-received-the-optisigns-device-but-its-onhold-and-cannot-assign-content.md": {
-    "hash": "a447682082ec2be190f45aea7dc1bd7b8c610dd7344408d64999aae0dce82f63",
-    "doc_name": "uploaded:i-received-the-optisigns-device-but-its-onhold-and-cannot-assign-content.md"
-  },
-  "how-to-use-trash-to-restore-deleted-content.md": {
-    "hash": "47f5f0feeaccf62e074f96d3990881646683ac3c5aec94029239669b0c13a595",
-    "doc_name": "uploaded:how-to-use-trash-to-restore-deleted-content.md"
+  "how-to-use-youtube-live-schedule-with-optisigns.md": {
+    "hash": "86dd5fd2ed7d5ca50f3cef1f10d53af4a543eb11118202965e4c0564411da270",
+    "doc_name": "uploaded:how-to-use-youtube-live-schedule-with-optisigns.md"
   },
   "how-to-use-youtube-live-with-optisigns.md": {
     "hash": "d9b76e1806a41096903dde95bd44b537c7642c2d9633bf9d5acd6e4bc02c02bd",
@@ -1199,49 +1183,69 @@
     "hash": "0c6928441f4e517e03a0fcd8fcb33b4a3a294852d3d6253205d4f43230dd66b2",
     "doc_name": "uploaded:how-to-use-youtube-with-optisigns.md"
   },
-  "install-optisigns-as-channel-or-app-on-roku.md": {
-    "hash": "e959383d3fb45b0606dff7d6d70f34cb29a5dcef587df56fd93f9ec0dbea9141",
-    "doc_name": "uploaded:install-optisigns-as-channel-or-app-on-roku.md"
+  "i-received-the-optisigns-device-but-its-onhold-and-cannot-assign-content.md": {
+    "hash": "a447682082ec2be190f45aea7dc1bd7b8c610dd7344408d64999aae0dce82f63",
+    "doc_name": "uploaded:i-received-the-optisigns-device-but-its-onhold-and-cannot-assign-content.md"
   },
   "inbound-webhook-datasources-in-designer.md": {
     "hash": "ab9251dae4365fc37e7fd154af59b0a2424224e9e68fe90fd1abad0a733ee8b1",
     "doc_name": "uploaded:inbound-webhook-datasources-in-designer.md"
   },
-  "introduction.md": {
-    "hash": "8bbae0c7063c2b38f1e361782bcd7e6fba094859b94ebfbcc23c5debb3b6c45b",
-    "doc_name": "uploaded:introduction.md"
-  },
-  "integrating-point-of-sale-pos-systems-to-build-digital-menu-boards-with-optisync.md": {
-    "hash": "735a28453557e347c3091211ea248cb74505f5cfbe47b6a8ad5f8dbc735abc75",
-    "doc_name": "uploaded:integrating-point-of-sale-pos-systems-to-build-digital-menu-boards-with-optisync.md"
-  },
-  "installupdate-optisigns-player-on-rpi-via-script.md": {
-    "hash": "3bf7616a9b3255c70bd29ce5951d288296558fdb65e2c66cd78806a6fd233038",
-    "doc_name": "uploaded:installupdate-optisigns-player-on-rpi-via-script.md"
+  "install-optisigns-as-channel-or-app-on-roku.md": {
+    "hash": "e959383d3fb45b0606dff7d6d70f34cb29a5dcef587df56fd93f9ec0dbea9141",
+    "doc_name": "uploaded:install-optisigns-as-channel-or-app-on-roku.md"
   },
   "installing-optisigns-on-samsung-tizen-smart-tvs.md": {
     "hash": "ce9b74c0c4150d4c26832e423de2a704eddac2cab459e16d2ddc682adbdb7833",
     "doc_name": "uploaded:installing-optisigns-on-samsung-tizen-smart-tvs.md"
   },
+  "installupdate-optisigns-player-on-rpi-via-script.md": {
+    "hash": "3bf7616a9b3255c70bd29ce5951d288296558fdb65e2c66cd78806a6fd233038",
+    "doc_name": "uploaded:installupdate-optisigns-player-on-rpi-via-script.md"
+  },
+  "integrating-point-of-sale-pos-systems-to-build-digital-menu-boards-with-optisync.md": {
+    "hash": "735a28453557e347c3091211ea248cb74505f5cfbe47b6a8ad5f8dbc735abc75",
+    "doc_name": "uploaded:integrating-point-of-sale-pos-systems-to-build-digital-menu-boards-with-optisync.md"
+  },
+  "introduction.md": {
+    "hash": "8bbae0c7063c2b38f1e361782bcd7e6fba094859b94ebfbcc23c5debb3b6c45b",
+    "doc_name": "uploaded:introduction.md"
+  },
   "is-there-storage-limit-for-my-account.md": {
     "hash": "3f83e163b73a23178ec3a758bb03f5b8d0ef8e3b292b80f56049208e4e00aee9",
     "doc_name": "uploaded:is-there-storage-limit-for-my-account.md"
-  },
-  "kiosk32.md": {
-    "hash": "c2bb646e6627c3215212a21279d8e00c26a17bf171ec58af00f2134a06d9bb54",
-    "doc_name": "uploaded:kiosk32.md"
   },
   "kiosk-setup-hub.md": {
     "hash": "ee8898a7da0e71d2da441ae885e7dfa21dec6ccf60bad81950d7b91258bede73",
     "doc_name": "uploaded:kiosk-setup-hub.md"
   },
-  "linux.md": {
-    "hash": "8fe8707eda25cea9bce89d31149b07e209de638e69a677be4d132722214cf29b",
-    "doc_name": "uploaded:linux.md"
+  "kiosk10.md": {
+    "hash": "138b97a74e9b3006f16ea932ac318e7e7b7bfc7406dfca9c115b60badbfc32f5",
+    "doc_name": "uploaded:kiosk10.md"
+  },
+  "kiosk32.md": {
+    "hash": "c2bb646e6627c3215212a21279d8e00c26a17bf171ec58af00f2134a06d9bb54",
+    "doc_name": "uploaded:kiosk32.md"
+  },
+  "kiosk50.md": {
+    "hash": "af228dc1c7e267b71cc823c97a45ec4b3416487be435a21313c53cfd94458d72",
+    "doc_name": "uploaded:kiosk50.md"
   },
   "legacy-datasources.md": {
     "hash": "5c179edf60b655ecca015afced0c76e186a2fe878c860c921f58a0b8512c9785",
     "doc_name": "uploaded:legacy-datasources.md"
+  },
+  "lg-webos-signage-commercial-grade.md": {
+    "hash": "8fbee8c7965b4edb62ec98e472dac832be5e5d11d22e3c4a64ac5937ccd0005b",
+    "doc_name": "uploaded:lg-webos-signage-commercial-grade.md"
+  },
+  "linux.md": {
+    "hash": "8fe8707eda25cea9bce89d31149b07e209de638e69a677be4d132722214cf29b",
+    "doc_name": "uploaded:linux.md"
+  },
+  "list-of-supported-cities-for-weather-wall-city-themes.md": {
+    "hash": "d7d8977348e484ba14d52320a2e41c83ca92211934e4775983ae5ed1196a5098",
+    "doc_name": "uploaded:list-of-supported-cities-for-weather-wall-city-themes.md"
   },
   "macos.md": {
     "hash": "33eea9ae19a288f6cc639e4b99aaab33a1db080f1c33b86c7990ac5821f2b11e",
@@ -1251,25 +1255,13 @@
     "hash": "987e535515e0774cdb81dc088a7624752dd744379b66d0ce4efc50fb11e81f31",
     "doc_name": "uploaded:making-a-video-wall-with-optisigns-video-wall-app.md"
   },
-  "kiosk10.md": {
-    "hash": "138b97a74e9b3006f16ea932ac318e7e7b7bfc7406dfca9c115b60badbfc32f5",
-    "doc_name": "uploaded:kiosk10.md"
-  },
-  "list-of-supported-cities-for-weather-wall-city-themes.md": {
-    "hash": "d7d8977348e484ba14d52320a2e41c83ca92211934e4775983ae5ed1196a5098",
-    "doc_name": "uploaded:list-of-supported-cities-for-weather-wall-city-themes.md"
-  },
-  "kiosk50.md": {
-    "hash": "af228dc1c7e267b71cc823c97a45ec4b3416487be435a21313c53cfd94458d72",
-    "doc_name": "uploaded:kiosk50.md"
-  },
-  "lg-webos-signage-commercial-grade.md": {
-    "hash": "8fbee8c7965b4edb62ec98e472dac832be5e5d11d22e3c4a64ac5937ccd0005b",
-    "doc_name": "uploaded:lg-webos-signage-commercial-grade.md"
-  },
   "manually-control-playlist-playback-with-optisigns.md": {
     "hash": "477016532ba382439a5db0f0d9ae420d996956b867a93ed5122beff85f8642f4",
     "doc_name": "uploaded:manually-control-playlist-playback-with-optisigns.md"
+  },
+  "map-view-screen-location-settings.md": {
+    "hash": "fbf31f7db134f842a0fb7c764688e6c77268569353848bf1a8ff31c0bf0d9c6c",
+    "doc_name": "uploaded:map-view-screen-location-settings.md"
   },
   "move-screens-or-devices-from-one-account-to-another.md": {
     "hash": "7d8d6aa42a0ca05eb67e6fde8f1d7501b9e6403d6dace36e3ff133f2c4933d19",
@@ -1279,25 +1271,21 @@
     "hash": "b6521d2c556291f498cd11fcd053d3917cd211da76d6ce615be2c90bbd8f8ec4",
     "doc_name": "uploaded:multi-select-assets-in-filesassets-view.md"
   },
-  "navigating-through-optisigns-template-library.md": {
-    "hash": "0072f98685e6f007b4920bec041a3d7bf76f1adf80647cec5169534595edb79e",
-    "doc_name": "uploaded:navigating-through-optisigns-template-library.md"
+  "multi-users-invite-your-team-members-to-your-account.md": {
+    "hash": "2cf94c6be239e9166f9d14211056101cb372a925cdafc03a274cc2ff7b54efe4",
+    "doc_name": "uploaded:multi-users-invite-your-team-members-to-your-account.md"
   },
   "multilingual-and-multi-currency-options.md": {
     "hash": "95bff2011a023dcdee1662374f92bfc43deeac22c7bf2b9be20aa8209f8630a4",
     "doc_name": "uploaded:multilingual-and-multi-currency-options.md"
   },
-  "optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md": {
-    "hash": "5f3669750142dd9db6c32484e16bc0b2411c24393a92208b727d0c4a39de1ad0",
-    "doc_name": "uploaded:optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md"
+  "my-image-content-are-bleeding-off-the-screens-with-fire-tv-need-screen-calibrati.md": {
+    "hash": "5b32768db277a77b2a56c9d717211e559bb5e08545f72579455ededb00a92a63",
+    "doc_name": "uploaded:my-image-content-are-bleeding-off-the-screens-with-fire-tv-need-screen-calibrati.md"
   },
-  "multi-users-invite-your-team-members-to-your-account.md": {
-    "hash": "2cf94c6be239e9166f9d14211056101cb372a925cdafc03a274cc2ff7b54efe4",
-    "doc_name": "uploaded:multi-users-invite-your-team-members-to-your-account.md"
-  },
-  "map-view-screen-location-settings.md": {
-    "hash": "fbf31f7db134f842a0fb7c764688e6c77268569353848bf1a8ff31c0bf0d9c6c",
-    "doc_name": "uploaded:map-view-screen-location-settings.md"
+  "navigating-through-optisigns-template-library.md": {
+    "hash": "0072f98685e6f007b4920bec041a3d7bf76f1adf80647cec5169534595edb79e",
+    "doc_name": "uploaded:navigating-through-optisigns-template-library.md"
   },
   "operational-schedule-troubleshooting.md": {
     "hash": "c9ea0f916363d9a04e67a185fd17c3f9c4ea7f73d4e1418c55e557625bd8173b",
@@ -1307,6 +1295,42 @@
     "hash": "5278001957f9198e13bb363da21db07e9faef5c48fd676aa9c8ba8d95f792a93",
     "doc_name": "uploaded:optidev-add-on-free-trial-and-pricing.md"
   },
+  "optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md": {
+    "hash": "5f3669750142dd9db6c32484e16bc0b2411c24393a92208b727d0c4a39de1ad0",
+    "doc_name": "uploaded:optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md"
+  },
+  "optisigns-getting-started-guide.md": {
+    "hash": "f2403b8171f42a442744508741c8de2c8d66f81849bf04cd4577cf745e3c4ae2",
+    "doc_name": "uploaded:optisigns-getting-started-guide.md"
+  },
+  "optisigns-iot-sensor-add-on-quick-start.md": {
+    "hash": "e9ca42af06d18b516138a9ad53c98f970dd1f12484d34a500d16975c5b2fcfd2",
+    "doc_name": "uploaded:optisigns-iot-sensor-add-on-quick-start.md"
+  },
+  "optisigns-meeting-viewer-for-zoom.md": {
+    "hash": "7a0447ddabfdcb3312ba7c5c41471dffcf6b995a116fc123cfaa88490f8dd7f9",
+    "doc_name": "uploaded:optisigns-meeting-viewer-for-zoom.md"
+  },
+  "optisigns-pro-player-advanced-features.md": {
+    "hash": "fa28def611a5488a573bc721b7259f37f82fd5684864ed7157e40b76cbe35356",
+    "doc_name": "uploaded:optisigns-pro-player-advanced-features.md"
+  },
+  "optisigns-propromax-player-troubleshooting-guide.md": {
+    "hash": "950c2be667f6d86d2013644ebe323116b9218a3fa75a8170a36750bc894bcb53",
+    "doc_name": "uploaded:optisigns-propromax-player-troubleshooting-guide.md"
+  },
+  "optisigns-side-menu-options.md": {
+    "hash": "f5235a87a670196b9ff9228f202e5fa076204939d40d98c56a3376070ad6d581",
+    "doc_name": "uploaded:optisigns-side-menu-options.md"
+  },
+  "optistick-troubleshooting-guide.md": {
+    "hash": "b2b469cb68c9869d27149df51bd9641b3b55453c1299192966647a7d47fbb7a7",
+    "doc_name": "uploaded:optistick-troubleshooting-guide.md"
+  },
+  "optistick.md": {
+    "hash": "5e6ea974357342a9b1aa9a130d6bdaa673d9bf5168fbb49abdbcb2bf4286c9f6",
+    "doc_name": "uploaded:optistick.md"
+  },
   "organizing-your-files-assets-playlists-and-schedules-by-using-folders.md": {
     "hash": "f8194e4b3d20b5c7c54e31cb18c6c8773d7863f41bfa192ffe9cd1aed1193c1c",
     "doc_name": "uploaded:organizing-your-files-assets-playlists-and-schedules-by-using-folders.md"
@@ -1315,57 +1339,13 @@
     "hash": "53ba9e50d05c7cf8a65ddb7d6b2dd8b3e37d03e83d0801a2959abf14761c38ba",
     "doc_name": "uploaded:pagination.md"
   },
-  "optistick.md": {
-    "hash": "5e6ea974357342a9b1aa9a130d6bdaa673d9bf5168fbb49abdbcb2bf4286c9f6",
-    "doc_name": "uploaded:optistick.md"
-  },
-  "optisigns-side-menu-options.md": {
-    "hash": "f5235a87a670196b9ff9228f202e5fa076204939d40d98c56a3376070ad6d581",
-    "doc_name": "uploaded:optisigns-side-menu-options.md"
-  },
-  "optisigns-pro-player-advanced-features.md": {
-    "hash": "fa28def611a5488a573bc721b7259f37f82fd5684864ed7157e40b76cbe35356",
-    "doc_name": "uploaded:optisigns-pro-player-advanced-features.md"
-  },
-  "optisigns-getting-started-guide.md": {
-    "hash": "f2403b8171f42a442744508741c8de2c8d66f81849bf04cd4577cf745e3c4ae2",
-    "doc_name": "uploaded:optisigns-getting-started-guide.md"
-  },
-  "optisigns-meeting-viewer-for-zoom.md": {
-    "hash": "7a0447ddabfdcb3312ba7c5c41471dffcf6b995a116fc123cfaa88490f8dd7f9",
-    "doc_name": "uploaded:optisigns-meeting-viewer-for-zoom.md"
-  },
-  "optisigns-propromax-player-troubleshooting-guide.md": {
-    "hash": "950c2be667f6d86d2013644ebe323116b9218a3fa75a8170a36750bc894bcb53",
-    "doc_name": "uploaded:optisigns-propromax-player-troubleshooting-guide.md"
-  },
-  "optisigns-iot-sensor-add-on-quick-start.md": {
-    "hash": "e9ca42af06d18b516138a9ad53c98f970dd1f12484d34a500d16975c5b2fcfd2",
-    "doc_name": "uploaded:optisigns-iot-sensor-add-on-quick-start.md"
-  },
-  "optistick-troubleshooting-guide.md": {
-    "hash": "b2b469cb68c9869d27149df51bd9641b3b55453c1299192966647a7d47fbb7a7",
-    "doc_name": "uploaded:optistick-troubleshooting-guide.md"
-  },
-  "photos-gifs-and-qr-codes-in-designer.md": {
-    "hash": "dea7c0047371a24d8606b6e605b8cf10a6975cec2e56e80194b4679ed8c42b5b",
-    "doc_name": "uploaded:photos-gifs-and-qr-codes-in-designer.md"
-  },
   "performancestability-issues-on-android-devices-and-best-practices.md": {
     "hash": "c4cd6faf028b5c0fbb3801cadc3505a072c229994b0ce6917a017348caff2abe",
     "doc_name": "uploaded:performancestability-issues-on-android-devices-and-best-practices.md"
   },
-  "pre-configure-wi-fi-with-optisigns-devices.md": {
-    "hash": "4c15370a2148ec5b4e57efa131b54c449c1895059c35fcf8b968314111d9d31b",
-    "doc_name": "uploaded:pre-configure-wi-fi-with-optisigns-devices.md"
-  },
-  "preventing-the-optisigns-app-from-turning-on-your-screen.md": {
-    "hash": "82283befca94a3cf2959e3ed401b34a7630972bd89efd3bb4a5902f947077d79",
-    "doc_name": "uploaded:preventing-the-optisigns-app-from-turning-on-your-screen.md"
-  },
-  "promax.md": {
-    "hash": "f3ae6d393195e6a2a2b076603307912dc9643a112ea3bce5c8e4ff04ffd0f360",
-    "doc_name": "uploaded:promax.md"
+  "photos-gifs-and-qr-codes-in-designer.md": {
+    "hash": "dea7c0047371a24d8606b6e605b8cf10a6975cec2e56e80194b4679ed8c42b5b",
+    "doc_name": "uploaded:photos-gifs-and-qr-codes-in-designer.md"
   },
   "powerpoint-resolution-size-for-use-with-digital-signage.md": {
     "hash": "59b774f5941c545feb847fe42bc6d2f5878f156e7552b4c82772703e69e1ace4",
@@ -1375,169 +1355,185 @@
     "hash": "6e12f111aaabcc0cd3b84c55c66320767c3f4bfec3a35690a00218769d9c349b",
     "doc_name": "uploaded:powerpoint-transition-and-animation-effect.md"
   },
-  "proplayer.md": {
-    "hash": "76e3df007d99adf18ed1ea96de37e7da63f975a53194bec97b6329883b151903",
-    "doc_name": "uploaded:proplayer.md"
+  "pre-configure-wi-fi-with-optisigns-devices.md": {
+    "hash": "4c15370a2148ec5b4e57efa131b54c449c1895059c35fcf8b968314111d9d31b",
+    "doc_name": "uploaded:pre-configure-wi-fi-with-optisigns-devices.md"
   },
   "present-or-share-your-screen-with-optisigns-and-the-aericast-add-on.md": {
     "hash": "5bdcb0b2125f5a07cf074e7fcc77b5da28ca96460d9439dddf6cfe25a830a545",
     "doc_name": "uploaded:present-or-share-your-screen-with-optisigns-and-the-aericast-add-on.md"
   },
+  "preventing-the-optisigns-app-from-turning-on-your-screen.md": {
+    "hash": "82283befca94a3cf2959e3ed401b34a7630972bd89efd3bb4a5902f947077d79",
+    "doc_name": "uploaded:preventing-the-optisigns-app-from-turning-on-your-screen.md"
+  },
+  "promax.md": {
+    "hash": "f3ae6d393195e6a2a2b076603307912dc9643a112ea3bce5c8e4ff04ffd0f360",
+    "doc_name": "uploaded:promax.md"
+  },
+  "proplayer.md": {
+    "hash": "76e3df007d99adf18ed1ea96de37e7da63f975a53194bec97b6329883b151903",
+    "doc_name": "uploaded:proplayer.md"
+  },
   "push-contents-to-your-screens.md": {
     "hash": "3d271f2008bb233c57ffc45e2a7e4d285070844a66d9dd6fe1b58862370ce03e",
     "doc_name": "uploaded:push-contents-to-your-screens.md"
-  },
-  "refer-earn-optisigns-referral-program.md": {
-    "hash": "a7f6916106f00cc4b919facf97404edd559771377a71564a46c25fc24ca83235",
-    "doc_name": "uploaded:refer-earn-optisigns-referral-program.md"
-  },
-  "saml-integration-strategies-best-practices.md": {
-    "hash": "3db561173bb77566295cdc26ff117b5a91cfeb1e7b1d39f3242f0f3b290a9e28",
-    "doc_name": "uploaded:saml-integration-strategies-best-practices.md"
-  },
-  "roku-troubleshooting-guide.md": {
-    "hash": "34f7f0090f79b16c9096d94346c008c21e09be7ccf6c648a5beb1da0e5e37504",
-    "doc_name": "uploaded:roku-troubleshooting-guide.md"
-  },
-  "remotely-control-and-command-optisigns-devices.md": {
-    "hash": "35ab235ffdfd1269a5f1bc027029c8cbd55f46976785f4b450484e165ab0ad4b",
-    "doc_name": "uploaded:remotely-control-and-command-optisigns-devices.md"
-  },
-  "roku-release-notes-limitation.md": {
-    "hash": "df87a227aa472e9e8d77399c8b55005b1b507f82ebe2f85d3ccc748da259c427",
-    "doc_name": "uploaded:roku-release-notes-limitation.md"
-  },
-  "samsung-smart-signage-platform-sssp-supported-model-list.md": {
-    "hash": "dc75f84713c15f2fb0483a5d98b1b8456db67c2931ec61ae9e46708959cab37e",
-    "doc_name": "uploaded:samsung-smart-signage-platform-sssp-supported-model-list.md"
-  },
-  "room-integrations-turn-your-meeting-rooms-into-digital-signage.md": {
-    "hash": "f0feb0a5f824bbe2bae90acbcd53be3fcd379ee2d7a1e2b390f29282999d332c",
-    "doc_name": "uploaded:room-integrations-turn-your-meeting-rooms-into-digital-signage.md"
-  },
-  "resolve-autostart-issues-on-your-android-tv-devices.md": {
-    "hash": "c57abd6315dd321817ee2c858ee1ddc656976ac1631b2244de1f37ed54be92a1",
-    "doc_name": "uploaded:resolve-autostart-issues-on-your-android-tv-devices.md"
   },
   "raspberry-pi.md": {
     "hash": "a18a7178edfea854233203bcac4566aea7b0fd2e6f3062e2ea111dd29ddacc26",
     "doc_name": "uploaded:raspberry-pi.md"
   },
+  "refer-earn-optisigns-referral-program.md": {
+    "hash": "a7f6916106f00cc4b919facf97404edd559771377a71564a46c25fc24ca83235",
+    "doc_name": "uploaded:refer-earn-optisigns-referral-program.md"
+  },
+  "remotely-control-and-command-optisigns-devices.md": {
+    "hash": "35ab235ffdfd1269a5f1bc027029c8cbd55f46976785f4b450484e165ab0ad4b",
+    "doc_name": "uploaded:remotely-control-and-command-optisigns-devices.md"
+  },
+  "resolve-autostart-issues-on-your-android-tv-devices.md": {
+    "hash": "c57abd6315dd321817ee2c858ee1ddc656976ac1631b2244de1f37ed54be92a1",
+    "doc_name": "uploaded:resolve-autostart-issues-on-your-android-tv-devices.md"
+  },
+  "roku-release-notes-limitation.md": {
+    "hash": "df87a227aa472e9e8d77399c8b55005b1b507f82ebe2f85d3ccc748da259c427",
+    "doc_name": "uploaded:roku-release-notes-limitation.md"
+  },
+  "roku-troubleshooting-guide.md": {
+    "hash": "34f7f0090f79b16c9096d94346c008c21e09be7ccf6c648a5beb1da0e5e37504",
+    "doc_name": "uploaded:roku-troubleshooting-guide.md"
+  },
+  "room-integrations-turn-your-meeting-rooms-into-digital-signage.md": {
+    "hash": "f0feb0a5f824bbe2bae90acbcd53be3fcd379ee2d7a1e2b390f29282999d332c",
+    "doc_name": "uploaded:room-integrations-turn-your-meeting-rooms-into-digital-signage.md"
+  },
+  "saml-integration-strategies-best-practices.md": {
+    "hash": "3db561173bb77566295cdc26ff117b5a91cfeb1e7b1d39f3242f0f3b290a9e28",
+    "doc_name": "uploaded:saml-integration-strategies-best-practices.md"
+  },
+  "samsung-smart-signage-platform-sssp-supported-model-list.md": {
+    "hash": "dc75f84713c15f2fb0483a5d98b1b8456db67c2931ec61ae9e46708959cab37e",
+    "doc_name": "uploaded:samsung-smart-signage-platform-sssp-supported-model-list.md"
+  },
   "samsung-tizen-tvs-troubleshooting-guide.md": {
     "hash": "e17eaf3c662c403ed6367a1ca6b4a75f89e71413ba4cd79cb4f91908223fb81a",
     "doc_name": "uploaded:samsung-tizen-tvs-troubleshooting-guide.md"
-  },
-  "setting-up-audit-logging.md": {
-    "hash": "56afa007ee65fc19f97f386f4e0de8503e6d660c4abd0f26e005925e22ed08a5",
-    "doc_name": "uploaded:setting-up-audit-logging.md"
-  },
-  "show-offline-indicator-feature.md": {
-    "hash": "c8af23065adeafce7d58729639406924bfbd857d7ab6ae7d3a5c9ff3b78450cd",
-    "doc_name": "uploaded:show-offline-indicator-feature.md"
-  },
-  "set-up-add-or-unpair-a-screen.md": {
-    "hash": "3f5c1ac1748cf5d6e8c400aa72bee375227d2d3bcfe7b33de2c26af6ef70aea6",
-    "doc_name": "uploaded:set-up-add-or-unpair-a-screen.md"
-  },
-  "set-optisigns-as-screensaver-on-windows.md": {
-    "hash": "d6dec224c6f7a69d3a9c8eefda205ccd2857944920c37959de24630ff69a779d",
-    "doc_name": "uploaded:set-optisigns-as-screensaver-on-windows.md"
-  },
-  "silent-installation-process-for-optisigns-player-on-windows.md": {
-    "hash": "af960f0c082519654037a7f6415778af9f7117a6530aef76f5da22b02bb3e53d",
-    "doc_name": "uploaded:silent-installation-process-for-optisigns-player-on-windows.md"
-  },
-  "shapes-and-elements.md": {
-    "hash": "7de8bd5df059012b72f1a15d1e725f1a4a6ab03b4cd1e0c34a4a50f34052a99d",
-    "doc_name": "uploaded:shapes-and-elements.md"
   },
   "screen-calibration-fix-content-bleeding-off-the-screen.md": {
     "hash": "34b4a025f2ef935e3cb10b50b781de4e827b89814d988d664afd75cd6791f244",
     "doc_name": "uploaded:screen-calibration-fix-content-bleeding-off-the-screen.md"
   },
+  "set-optisigns-as-screensaver-on-windows.md": {
+    "hash": "d6dec224c6f7a69d3a9c8eefda205ccd2857944920c37959de24630ff69a779d",
+    "doc_name": "uploaded:set-optisigns-as-screensaver-on-windows.md"
+  },
+  "set-up-add-or-unpair-a-screen.md": {
+    "hash": "3f5c1ac1748cf5d6e8c400aa72bee375227d2d3bcfe7b33de2c26af6ef70aea6",
+    "doc_name": "uploaded:set-up-add-or-unpair-a-screen.md"
+  },
+  "setting-up-audit-logging.md": {
+    "hash": "56afa007ee65fc19f97f386f4e0de8503e6d660c4abd0f26e005925e22ed08a5",
+    "doc_name": "uploaded:setting-up-audit-logging.md"
+  },
   "setting-up-your-samsung-smart-signage-platform-sssp-commercial-grade.md": {
     "hash": "8232aedaab1868d893479a65b7453995e16471d85b3c1c9a2c25d510bb15029a",
     "doc_name": "uploaded:setting-up-your-samsung-smart-signage-platform-sssp-commercial-grade.md"
   },
-  "showhide-downloading-status-on-your-player.md": {
-    "hash": "7da0e78bddf22ceb6ce4d3e9bf266562bbb733bf4c1a2dec39eab1623fff4001",
-    "doc_name": "uploaded:showhide-downloading-status-on-your-player.md"
+  "shapes-and-elements.md": {
+    "hash": "7de8bd5df059012b72f1a15d1e725f1a4a6ab03b4cd1e0c34a4a50f34052a99d",
+    "doc_name": "uploaded:shapes-and-elements.md"
   },
   "sharing-playlists-and-folders-with-external-users.md": {
     "hash": "68e6aa43a6c710605c01725c794c89c5fe6a2191b598afdfbbfc0540f5107eff",
     "doc_name": "uploaded:sharing-playlists-and-folders-with-external-users.md"
   },
-  "synchronized-playback-sync-play-feature.md": {
-    "hash": "b4e74466dc6b1a0dc2b53a840c9e0340308614fe798ce9e6bab517e50b712a6a",
-    "doc_name": "uploaded:synchronized-playback-sync-play-feature.md"
+  "show-offline-indicator-feature.md": {
+    "hash": "c8af23065adeafce7d58729639406924bfbd857d7ab6ae7d3a5c9ff3b78450cd",
+    "doc_name": "uploaded:show-offline-indicator-feature.md"
   },
-  "theres-no-sounds-output-for-my-raspberry-pi.md": {
-    "hash": "be3f7062ef8617248463e12b8a104cfe7732b9685fb2cc6019fe95b02d90b9a2",
-    "doc_name": "uploaded:theres-no-sounds-output-for-my-raspberry-pi.md"
+  "show-youtube-videos-subtitleclosed-caption.md": {
+    "hash": "b99cd84dca09b423d239f90c5e6c813f6e84a211b5d4792297143ca7c5608bc3",
+    "doc_name": "uploaded:show-youtube-videos-subtitleclosed-caption.md"
+  },
+  "showhide-downloading-status-on-your-player.md": {
+    "hash": "7da0e78bddf22ceb6ce4d3e9bf266562bbb733bf4c1a2dec39eab1623fff4001",
+    "doc_name": "uploaded:showhide-downloading-status-on-your-player.md"
+  },
+  "silent-installation-process-for-optisigns-player-on-windows.md": {
+    "hash": "af960f0c082519654037a7f6415778af9f7117a6530aef76f5da22b02bb3e53d",
+    "doc_name": "uploaded:silent-installation-process-for-optisigns-player-on-windows.md"
   },
   "subscription-function-in-graphql.md": {
     "hash": "1af58ce1c02c5d511ef35575bbfc2006562823b2d2dea274a52271fe57c0988b",
     "doc_name": "uploaded:subscription-function-in-graphql.md"
   },
-  "update-optisigns-player-on-optisigns-pro-player-gen-2-via-script.md": {
-    "hash": "537ecd97d7fd37c20d66f341a6de5baaf981f580c1ca0639c7ab176979c27c02",
-    "doc_name": "uploaded:update-optisigns-player-on-optisigns-pro-player-gen-2-via-script.md"
+  "synchronized-playback-sync-play-feature.md": {
+    "hash": "b4e74466dc6b1a0dc2b53a840c9e0340308614fe798ce9e6bab517e50b712a6a",
+    "doc_name": "uploaded:synchronized-playback-sync-play-feature.md"
   },
   "tagging-in-optisigns.md": {
     "hash": "7c24e45ff3b0a2fb7a30f36131c490e8a7340dc1ff27ebb15568c22683bb583c",
     "doc_name": "uploaded:tagging-in-optisigns.md"
   },
-  "use-your-macwindows-device-as-a-test-screen.md": {
-    "hash": "6b880647d490e8c4174ec2e159bf62ee35c661b063854a9ba1c950699065400a",
-    "doc_name": "uploaded:use-your-macwindows-device-as-a-test-screen.md"
-  },
   "the-new-designer-complete-feature-guide.md": {
     "hash": "845d51b04559301bda3e42db50fb98eea7c0a6b4b3129ff25c667b578ffd97c5",
     "doc_name": "uploaded:the-new-designer-complete-feature-guide.md"
+  },
+  "theres-no-sounds-output-for-my-raspberry-pi.md": {
+    "hash": "be3f7062ef8617248463e12b8a104cfe7732b9685fb2cc6019fe95b02d90b9a2",
+    "doc_name": "uploaded:theres-no-sounds-output-for-my-raspberry-pi.md"
   },
   "tutorial-create-update-add-remove-items-from-playlists.md": {
     "hash": "9003be49f3a32c4c9bace4613d2cbaad367d08142c6392d211f3e4ef181bea19",
     "doc_name": "uploaded:tutorial-create-update-add-remove-items-from-playlists.md"
   },
+  "tutorial-creating-or-updating-website-assets-using-graphql.md": {
+    "hash": "61896d58eedbfc5f4606272ec036fa30bab9f6005b3e49fd0caa96f19a57c19c",
+    "doc_name": "uploaded:tutorial-creating-or-updating-website-assets-using-graphql.md"
+  },
   "tutorial-creating-schedules-and-adding-schedule-items-using-graphql.md": {
     "hash": "6ca03446dac9411e575674736094bb44a001f0dd536ca6d96f29cf7682216fea",
     "doc_name": "uploaded:tutorial-creating-schedules-and-adding-schedule-items-using-graphql.md"
   },
-  "using-the-flight-schedule-app.md": {
-    "hash": "2671b5539035c806f85ae7a7d4da6ab40e231d23b308bb06ac49f055dc65652d",
-    "doc_name": "uploaded:using-the-flight-schedule-app.md"
+  "update-optisigns-player-on-optisigns-pro-player-gen-2-via-script.md": {
+    "hash": "537ecd97d7fd37c20d66f341a6de5baaf981f580c1ca0639c7ab176979c27c02",
+    "doc_name": "uploaded:update-optisigns-player-on-optisigns-pro-player-gen-2-via-script.md"
   },
-  "using-an-enterprise-network-8021x-with-optisigns.md": {
-    "hash": "acaf227078b0417c73cd8d35003cf926fe913623486e501029ee51231066c4c5",
-    "doc_name": "uploaded:using-an-enterprise-network-8021x-with-optisigns.md"
-  },
-  "using-the-japan-earthquake-app.md": {
-    "hash": "88cbcd22c3d988d5925edceeb818adde9e54cc24392824d263d09f66555c2b7b",
-    "doc_name": "uploaded:using-the-japan-earthquake-app.md"
-  },
-  "video-codec-or-video-playback-issues-and-how-to-re-encode-videos.md": {
-    "hash": "385f74cb0bc5d431d773b4706b20effbfa086f2d5c2dade2b99abf208244a1a0",
-    "doc_name": "uploaded:video-codec-or-video-playback-issues-and-how-to-re-encode-videos.md"
-  },
-  "using-the-japan-transit-app.md": {
-    "hash": "fa1aa647e6337e10b090f06ca6e3142159be0d217d0a6c9c4f539237af79d23a",
-    "doc_name": "uploaded:using-the-japan-transit-app.md"
-  },
-  "using-rs232-to-schedule-tv-power-onoff-or-other-commands.md": {
-    "hash": "ef8b385571245edfe869d2e63d3bc7bb8f5083a489f738f799f0dc6304897921",
-    "doc_name": "uploaded:using-rs232-to-schedule-tv-power-onoff-or-other-commands.md"
-  },
-  "tutorial-creating-or-updating-website-assets-using-graphql.md": {
-    "hash": "61896d58eedbfc5f4606272ec036fa30bab9f6005b3e49fd0caa96f19a57c19c",
-    "doc_name": "uploaded:tutorial-creating-or-updating-website-assets-using-graphql.md"
+  "use-your-macwindows-device-as-a-test-screen.md": {
+    "hash": "6b880647d490e8c4174ec2e159bf62ee35c661b063854a9ba1c950699065400a",
+    "doc_name": "uploaded:use-your-macwindows-device-as-a-test-screen.md"
   },
   "user-management-example-chain-restaurant-or-retail-store-with-multiple-locations.md": {
     "hash": "55e0784473b2363a87674ba468e355e79cc3747786c5d2d63cc454737036fc46",
     "doc_name": "uploaded:user-management-example-chain-restaurant-or-retail-store-with-multiple-locations.md"
   },
+  "using-an-enterprise-network-8021x-with-optisigns.md": {
+    "hash": "acaf227078b0417c73cd8d35003cf926fe913623486e501029ee51231066c4c5",
+    "doc_name": "uploaded:using-an-enterprise-network-8021x-with-optisigns.md"
+  },
+  "using-rs232-to-schedule-tv-power-onoff-or-other-commands.md": {
+    "hash": "ef8b385571245edfe869d2e63d3bc7bb8f5083a489f738f799f0dc6304897921",
+    "doc_name": "uploaded:using-rs232-to-schedule-tv-power-onoff-or-other-commands.md"
+  },
+  "using-the-flight-schedule-app.md": {
+    "hash": "2671b5539035c806f85ae7a7d4da6ab40e231d23b308bb06ac49f055dc65652d",
+    "doc_name": "uploaded:using-the-flight-schedule-app.md"
+  },
+  "using-the-japan-earthquake-app.md": {
+    "hash": "88cbcd22c3d988d5925edceeb818adde9e54cc24392824d263d09f66555c2b7b",
+    "doc_name": "uploaded:using-the-japan-earthquake-app.md"
+  },
+  "using-the-japan-transit-app.md": {
+    "hash": "fa1aa647e6337e10b090f06ca6e3142159be0d217d0a6c9c4f539237af79d23a",
+    "doc_name": "uploaded:using-the-japan-transit-app.md"
+  },
   "using-the-x-social-app-add-on.md": {
     "hash": "330b4265d1eb4016b9cf2ba4320991e2c27a43e4510eca84c5757c847385acaa",
     "doc_name": "uploaded:using-the-x-social-app-add-on.md"
+  },
+  "video-codec-or-video-playback-issues-and-how-to-re-encode-videos.md": {
+    "hash": "385f74cb0bc5d431d773b4706b20effbfa086f2d5c2dade2b99abf208244a1a0",
+    "doc_name": "uploaded:video-codec-or-video-playback-issues-and-how-to-re-encode-videos.md"
   },
   "web-browser-as-optisigns-player.md": {
     "hash": "6e9bf9373840a9958e42d932ded245fc54ce551c213472e94cc6682c2725a328",
@@ -1547,37 +1543,33 @@
     "hash": "60d5fa88f82ec054a854f909eee3f679025974d27a902c8c14a4e700cafe9fae",
     "doc_name": "uploaded:what-access-does-optisigns-have-to-my-account-and-devices.md"
   },
-  "what-happen-if-internet-connection-is-lost.md": {
-    "hash": "c7c259e1df4dce355b93ab1ac869c6ebec89f46b57ae30350230dde4e96f9248",
-    "doc_name": "uploaded:what-happen-if-internet-connection-is-lost.md"
-  },
-  "where-to-buy-optisigns-devices.md": {
-    "hash": "b3c8ac6cb694a132bcde86fc82327dc9cd4d41e961dfcc24bafa80a02c4792fa",
-    "doc_name": "uploaded:where-to-buy-optisigns-devices.md"
-  },
-  "what-types-of-files-are-supported.md": {
-    "hash": "d0fedb8fabca15ea0bf5c9e82fdde93716ff3c7db74d366647a7c03ea881764c",
-    "doc_name": "uploaded:what-types-of-files-are-supported.md"
-  },
-  "windows.md": {
-    "hash": "1febb80eb1fbc598539b0e49384d11a472e1497fa3436ce4f7a51409fe7718a7",
-    "doc_name": "uploaded:windows.md"
-  },
   "what-do-i-get-with-an-optisigns-free-plan.md": {
     "hash": "4dca519470f7fdc76f7659085331441fd7720265b4a8e645bbade48ac7d7974d",
     "doc_name": "uploaded:what-do-i-get-with-an-optisigns-free-plan.md"
   },
-  "whitelist-optisigns-ip-addresses-ports.md": {
-    "hash": "d268c467dcc84aa7710afba1d0c9e4068147a60d367329269383e16a1198890f",
-    "doc_name": "uploaded:whitelist-optisigns-ip-addresses-ports.md"
+  "what-happen-if-internet-connection-is-lost.md": {
+    "hash": "c7c259e1df4dce355b93ab1ac869c6ebec89f46b57ae30350230dde4e96f9248",
+    "doc_name": "uploaded:what-happen-if-internet-connection-is-lost.md"
   },
   "what-hardware-and-devices-are-supported.md": {
     "hash": "a10a569dbca4e6ca2154afb06bea5ac4674ef8ba0375c35eae49998e353a98f5",
     "doc_name": "uploaded:what-hardware-and-devices-are-supported.md"
   },
-  "working-with-teams-and-security-levels.md": {
-    "hash": "2979656f5000211eddc64504c04dea454e3bf9d90f94a4b099b3386baf01bdf7",
-    "doc_name": "uploaded:working-with-teams-and-security-levels.md"
+  "what-if-the-optisigns-app-does-not-auto-start-on-an-android-tv.md": {
+    "hash": "2c80c756e6555fa68e2e80c5732e650b5110b6bec57bd8c7bb57b70ddf1ec81e",
+    "doc_name": "uploaded:what-if-the-optisigns-app-does-not-auto-start-on-an-android-tv.md"
+  },
+  "what-types-of-files-are-supported.md": {
+    "hash": "d0fedb8fabca15ea0bf5c9e82fdde93716ff3c7db74d366647a7c03ea881764c",
+    "doc_name": "uploaded:what-types-of-files-are-supported.md"
+  },
+  "where-to-buy-optisigns-devices.md": {
+    "hash": "b3c8ac6cb694a132bcde86fc82327dc9cd4d41e961dfcc24bafa80a02c4792fa",
+    "doc_name": "uploaded:where-to-buy-optisigns-devices.md"
+  },
+  "whitelist-optisigns-ip-addresses-ports.md": {
+    "hash": "d268c467dcc84aa7710afba1d0c9e4068147a60d367329269383e16a1198890f",
+    "doc_name": "uploaded:whitelist-optisigns-ip-addresses-ports.md"
   },
   "why-does-my-screen-show-as-offline-on-the-web-portal.md": {
     "hash": "be13f459bf326f0029c1a8f60b13b5072e50069332685a0d1a206810a8f5dd44",
@@ -1586,6 +1578,14 @@
   "widgets-in-designer.md": {
     "hash": "e875daa50657fc16da60a57fa6637e70240f880e5f346e0d23bb1940fdd25d61",
     "doc_name": "uploaded:widgets-in-designer.md"
+  },
+  "windows.md": {
+    "hash": "1febb80eb1fbc598539b0e49384d11a472e1497fa3436ce4f7a51409fe7718a7",
+    "doc_name": "uploaded:windows.md"
+  },
+  "working-with-teams-and-security-levels.md": {
+    "hash": "2979656f5000211eddc64504c04dea454e3bf9d90f94a4b099b3386baf01bdf7",
+    "doc_name": "uploaded:working-with-teams-and-security-levels.md"
   },
   "your-facebook-page-doesnt-show-in-the-dropdown-list.md": {
     "hash": "7eddbfd5b30142e4696c89ef60d57066f78b824776e9c9f31c1f4f6037cee215",
