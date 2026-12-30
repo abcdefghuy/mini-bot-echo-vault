@@ -19,6 +19,10 @@
     "hash": "002e8ee2df33b5c40076fdde3800a7aebd187e433bb2c20b9141d3f164b26a7c",
     "doc_name": "uploaded:advanced-custom-domain-mapping.md"
   },
+  "advanced-enforce-sso-login-for-your-account.md": {
+    "hash": "5cea9c09394f8ff7a28d17d22298d4353a4343d1577486844bdce0fcc9b3734e",
+    "doc_name": "uploaded:advanced-enforce-sso-login-for-your-account.md"
+  },
   "advanced-how-to-assign-security-for-users-to-only-edit-certain-zones-of-the-scre.md": {
     "hash": "34035e546f34019ab06434404a4fb926695a29d74fb1909e2ea166b2ca189939",
     "doc_name": "uploaded:advanced-how-to-assign-security-for-users-to-only-edit-certain-zones-of-the-scre.md"
@@ -38,6 +42,10 @@
   "advanced-proof-of-play-or-playback-report.md": {
     "hash": "245c2628b24bdd35dd0bae2fca836fa39fe20bced84d4416e430911033a5c24b",
     "doc_name": "uploaded:advanced-proof-of-play-or-playback-report.md"
+  },
+  "advanced-security-managing-user-roles.md": {
+    "hash": "48dd598d66dbe0de2318f7aa95b5f23ae655a03af6b38b51379f64f3b6ed655e",
+    "doc_name": "uploaded:advanced-security-managing-user-roles.md"
   },
   "ai-camera-app-quick-start.md": {
     "hash": "04558c416edd768affdc87558ef5a9a97ee2eb02a292b6038e91337f78a1a991",
@@ -86,6 +94,10 @@
   "audience-intelligence-ai-camera-faqs.md": {
     "hash": "4e1a15bd2029d460c5e0c3d6573ce1f0feff75e8efbd3fa2f74d719bc147b52d",
     "doc_name": "uploaded:audience-intelligence-ai-camera-faqs.md"
+  },
+  "billing-changing-plans-or-screen-counts.md": {
+    "hash": "3be49a9ba55ee8e68eebe85693ee7570ea264f7fe4ddb730f1359f302dd3d9d3",
+    "doc_name": "uploaded:billing-changing-plans-or-screen-counts.md"
   },
   "billing-details-failed-payments-receipts.md": {
     "hash": "6bed0568b81c758a1740cb1d00caee8cec388dc9ec6aa8b7e6f53efa6e166ba4",
@@ -167,6 +179,10 @@
     "hash": "dbde7e25e6e52054e4c9d02e4879f62911c4dd2cce8fd1deec9f91060068cb3b",
     "doc_name": "uploaded:connect-zoom-rooms-to-optisigns-digital-signage.md"
   },
+  "creating-and-using-schedules-with-optisigns.md": {
+    "hash": "1fb872a5528855e3be7bf15ceeaccc0c5793517419c3914c97835dcb6b443851",
+    "doc_name": "uploaded:creating-and-using-schedules-with-optisigns.md"
+  },
   "custom-branding-settings-and-branded-portals.md": {
     "hash": "98fc135adb888d6e10730fbf66b188ae0970ed791312c2598ced23b3da16e18b",
     "doc_name": "uploaded:custom-branding-settings-and-branded-portals.md"
@@ -182,6 +198,10 @@
   "designer-20-new-features.md": {
     "hash": "b9c7abe798e577aa9e23bacf2c42222a6d184926fbc7a6dc1ca55d16bb06d424",
     "doc_name": "uploaded:designer-20-new-features.md"
+  },
+  "device-management-and-mass-provisioning.md": {
+    "hash": "1611bc7b7ae77dcd20f5eb3f0b9299e37b2a834f713fc52e706f455be803e909",
+    "doc_name": "uploaded:device-management-and-mass-provisioning.md"
   },
   "disk-encryption.md": {
     "hash": "495e0966cad658a16c254519d80af61b98a73eaa2616bd2b03b8ed398c42faa1",
@@ -202,6 +222,10 @@
   "does-optisigns-offer-non-profiteducation-discount.md": {
     "hash": "358d8cc8b3e409b75dde3576b2c69643923d6097c42b03184ced5fe6b2b8c096",
     "doc_name": "uploaded:does-optisigns-offer-non-profiteducation-discount.md"
+  },
+  "edit-screen-what-does-each-option-do.md": {
+    "hash": "1cbbe11432b97a13645d8ede449ad9b91014a0db58b9dff9c640bac001326899",
+    "doc_name": "uploaded:edit-screen-what-does-each-option-do.md"
   },
   "enabling-lock-down-mode-on-touch-screen-devices.md": {
     "hash": "7684046829c63d5ff7da79b3523dda53e3ac800354db1b28c58bba0375ec2808",
@@ -238,6 +262,22 @@
   "folder-level-permissions.md": {
     "hash": "e259c7d7db2bc91f083ccf782944a7493b77f88f01b014472b857a050cdca0d1",
     "doc_name": "uploaded:folder-level-permissions.md"
+  },
+  "forgot-your-password-or-didnt-get-the-reset-email.md": {
+    "hash": "b6ca3bb76def2abd05755d41fc44bcaba401ae0e23b4f56c50a01667504ddd68",
+    "doc_name": "uploaded:forgot-your-password-or-didnt-get-the-reset-email.md"
+  },
+  "generate-manage-an-optisigns-api-key.md": {
+    "hash": "fdc9cbe5ff7eab7b39d7c620cfb2eaf0592a96b5d82a4224f9fda3727eb6cc23",
+    "doc_name": "uploaded:generate-manage-an-optisigns-api-key.md"
+  },
+  "get-a-new-pairing-code-for-your-screen.md": {
+    "hash": "fa038ada5083607cd111d81b5bb0d281e0f00e09e44252c57cf0548cd6f01591",
+    "doc_name": "uploaded:get-a-new-pairing-code-for-your-screen.md"
+  },
+  "get-started-with-optisigns-api.md": {
+    "hash": "d3d6eae1a32e597444f946ab47f65752d09b6af0339c75ed76270824969f1538",
+    "doc_name": "uploaded:get-started-with-optisigns-api.md"
   },
   "getting-started-with-an-optisigns-free-trial.md": {
     "hash": "b54c43d565b7ebbf58515ecade296f066d48431d69606c908419baf5558372b7",
@@ -311,6 +351,10 @@
     "hash": "b37c8a85741701b5c0ab4422e87a78db726e41332f982a14d9080cd77abd0746",
     "doc_name": "uploaded:how-to-best-use-canva-with-optisigns.md"
   },
+  "how-to-change-account-owners.md": {
+    "hash": "ca6f0409c9b7c2f855fa1e4cf068d4dd9789b816fdf82d3b94198368774f7935",
+    "doc_name": "uploaded:how-to-change-account-owners.md"
+  },
   "how-to-change-engagekiosk-style-preferences.md": {
     "hash": "6b4c2c57f1e35ee9ce077fd70521993e3bb200e2ec1e61238466c8a19ffd9c65",
     "doc_name": "uploaded:how-to-change-engagekiosk-style-preferences.md"
@@ -342,6 +386,10 @@
   "how-to-connect-to-wifi-for-raspberry-pi.md": {
     "hash": "286775546115e27de115ae45da3be872e6ea6283e9210b8ce7bf710f9cd4d75e",
     "doc_name": "uploaded:how-to-connect-to-wifi-for-raspberry-pi.md"
+  },
+  "how-to-contact-optisigns-support.md": {
+    "hash": "aab9de2c9d18daf39da1f4275063dfbd4c75fb6a7609726009714105f6013c97",
+    "doc_name": "uploaded:how-to-contact-optisigns-support.md"
   },
   "how-to-control-and-schedule-playlist-items.md": {
     "hash": "a9c691603aa78e086cad9e64290a43478cf6980a48b909608bdee3d119ed68c6",
@@ -415,9 +463,17 @@
     "hash": "5ce1695cba548776edce1c773947b0784e2a647e29d910988bf4057e64c351df",
     "doc_name": "uploaded:how-to-display-birthday-lists-with-optisync-data-mapping-and-google-sheets.md"
   },
+  "how-to-display-content-from-websites-that-require-a-login.md": {
+    "hash": "c72f275db835519d0d185c18cdbaf510646b6b6b856ce7276ef92f09842b9e09",
+    "doc_name": "uploaded:how-to-display-content-from-websites-that-require-a-login.md"
+  },
   "how-to-display-databricks-dashboards-on-optisigns.md": {
     "hash": "976573e2de28cc38d20d761d822b92122ea562778f82418633aa8d8aada891e3",
     "doc_name": "uploaded:how-to-display-databricks-dashboards-on-optisigns.md"
+  },
+  "how-to-display-datadog-dashboards-on-optisigns.md": {
+    "hash": "1ea49b3d952e6fc8473d3aa1d75401429721f15c41bf675c2b1e1cb7ef2be482",
+    "doc_name": "uploaded:how-to-display-datadog-dashboards-on-optisigns.md"
   },
   "how-to-display-dynamic-event-schedules-using-optisync.md": {
     "hash": "e25cebb39d3523d45ba107e38a61aaa5b016d585179b49503f2c3db3932fd7ed",
@@ -426,6 +482,14 @@
   "how-to-display-google-slide-in-portrait-mode.md": {
     "hash": "7f3d0327c5b3015b167d952ee59e1dc70841b594526635b20a8653ab54620f64",
     "doc_name": "uploaded:how-to-display-google-slide-in-portrait-mode.md"
+  },
+  "how-to-display-grafana-dashboards-on-optisigns.md": {
+    "hash": "e19f7d8836128ecc4bb748a91e89d945e65c86a079274c13ad6732901ed0e448",
+    "doc_name": "uploaded:how-to-display-grafana-dashboards-on-optisigns.md"
+  },
+  "how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns.md": {
+    "hash": "d05d6d55a1f0a8bcd8eb24e57e72c4fba93df7b99d9b7404ff953e95ac698106",
+    "doc_name": "uploaded:how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns.md"
   },
   "how-to-display-microsoft-teams-chat-on-optisigns.md": {
     "hash": "bc6f2ad91ad952e90b7dceca673f8ee6e76475f91392f0035cf15b2752ff4347",
@@ -1207,13 +1271,25 @@
     "hash": "fbf31f7db134f842a0fb7c764688e6c77268569353848bf1a8ff31c0bf0d9c6c",
     "doc_name": "uploaded:map-view-screen-location-settings.md"
   },
+  "move-screens-or-devices-from-one-account-to-another.md": {
+    "hash": "2c0eb1f57df7e91b705277bb164926ebfaf3efe7ba199c87dbb44d7f3d8ff320",
+    "doc_name": "uploaded:move-screens-or-devices-from-one-account-to-another.md"
+  },
   "multi-select-assets-in-filesassets-view.md": {
     "hash": "b6521d2c556291f498cd11fcd053d3917cd211da76d6ce615be2c90bbd8f8ec4",
     "doc_name": "uploaded:multi-select-assets-in-filesassets-view.md"
   },
+  "multi-users-invite-your-team-members-to-your-account.md": {
+    "hash": "8ac3bdde9911cc6ac333030803a31e23488ad227450faebb3259bb687f7340a7",
+    "doc_name": "uploaded:multi-users-invite-your-team-members-to-your-account.md"
+  },
   "multilingual-and-multi-currency-options.md": {
     "hash": "95bff2011a023dcdee1662374f92bfc43deeac22c7bf2b9be20aa8209f8630a4",
     "doc_name": "uploaded:multilingual-and-multi-currency-options.md"
+  },
+  "mute-a-screen-or-change-its-volume.md": {
+    "hash": "62776dd858670bcdcbf495239efa144e05fb1f31bcb7aa9ebb873f51b3a7ada7",
+    "doc_name": "uploaded:mute-a-screen-or-change-its-volume.md"
   },
   "my-image-content-are-bleeding-off-the-screens-with-fire-tv-need-screen-calibrati.md": {
     "hash": "5b32768db277a77b2a56c9d717211e559bb5e08545f72579455ededb00a92a63",
@@ -1235,6 +1311,10 @@
     "hash": "5f3669750142dd9db6c32484e16bc0b2411c24393a92208b727d0c4a39de1ad0",
     "doc_name": "uploaded:optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md"
   },
+  "optisigns-getting-started-guide.md": {
+    "hash": "2608c17190b81078dfa5b5ef15ef20b6dfd23f6d82a750f00e3f8a812673ba81",
+    "doc_name": "uploaded:optisigns-getting-started-guide.md"
+  },
   "optisigns-iot-sensor-add-on-quick-start.md": {
     "hash": "e9ca42af06d18b516138a9ad53c98f970dd1f12484d34a500d16975c5b2fcfd2",
     "doc_name": "uploaded:optisigns-iot-sensor-add-on-quick-start.md"
@@ -1242,6 +1322,22 @@
   "optisigns-meeting-viewer-for-zoom.md": {
     "hash": "7a0447ddabfdcb3312ba7c5c41471dffcf6b995a116fc123cfaa88490f8dd7f9",
     "doc_name": "uploaded:optisigns-meeting-viewer-for-zoom.md"
+  },
+  "optisigns-plans-and-pricing.md": {
+    "hash": "02e3744eb11900430d5c8eff567f9c0ca05b17591f73dedbf93c701da74a5fff",
+    "doc_name": "uploaded:optisigns-plans-and-pricing.md"
+  },
+  "optisigns-pro-player-advanced-features.md": {
+    "hash": "3cb221a4332b5702ef1c357786d1db7b2e968c4dfa1f2c491fb86c05c93db94c",
+    "doc_name": "uploaded:optisigns-pro-player-advanced-features.md"
+  },
+  "optisigns-propromax-player-troubleshooting-guide.md": {
+    "hash": "a981bd1e4960c6090177c54f9fbcd976fb9c318a0f07e772575702ac785a0bc8",
+    "doc_name": "uploaded:optisigns-propromax-player-troubleshooting-guide.md"
+  },
+  "optisigns-side-menu-options.md": {
+    "hash": "461ed4964482fe3148fc419f6427e35801f129eb51b8783016da5a7f6dd5b601",
+    "doc_name": "uploaded:optisigns-side-menu-options.md"
   },
   "optistick-troubleshooting-guide.md": {
     "hash": "b2b469cb68c9869d27149df51bd9641b3b55453c1299192966647a7d47fbb7a7",
@@ -1307,6 +1403,10 @@
     "hash": "a7f6916106f00cc4b919facf97404edd559771377a71564a46c25fc24ca83235",
     "doc_name": "uploaded:refer-earn-optisigns-referral-program.md"
   },
+  "remotely-control-and-command-optisigns-devices.md": {
+    "hash": "a7d464af4d29b704d550e26de146cc64e5c7affebd604007df39d266b9628fd3",
+    "doc_name": "uploaded:remotely-control-and-command-optisigns-devices.md"
+  },
   "resolve-autostart-issues-on-your-android-tv-devices.md": {
     "hash": "c57abd6315dd321817ee2c858ee1ddc656976ac1631b2244de1f37ed54be92a1",
     "doc_name": "uploaded:resolve-autostart-issues-on-your-android-tv-devices.md"
@@ -1342,6 +1442,10 @@
   "set-optisigns-as-screensaver-on-windows.md": {
     "hash": "d6dec224c6f7a69d3a9c8eefda205ccd2857944920c37959de24630ff69a779d",
     "doc_name": "uploaded:set-optisigns-as-screensaver-on-windows.md"
+  },
+  "set-up-add-or-unpair-a-screen.md": {
+    "hash": "28d8c867175444d4b7bd1d14c54dcd93b9f5a5e1840d059c91e082999d3fbcf1",
+    "doc_name": "uploaded:set-up-add-or-unpair-a-screen.md"
   },
   "setting-up-audit-logging.md": {
     "hash": "56afa007ee65fc19f97f386f4e0de8503e6d660c4abd0f26e005925e22ed08a5",
@@ -1382,6 +1486,10 @@
   "synchronized-playback-sync-play-feature.md": {
     "hash": "b4e74466dc6b1a0dc2b53a840c9e0340308614fe798ce9e6bab517e50b712a6a",
     "doc_name": "uploaded:synchronized-playback-sync-play-feature.md"
+  },
+  "tagging-in-optisigns.md": {
+    "hash": "81e9a44f39533a9ba5ec0c8d5c2944f64e95dfbd73bf215e8c90b3af6c6935d0",
+    "doc_name": "uploaded:tagging-in-optisigns.md"
   },
   "the-new-designer-complete-feature-guide.md": {
     "hash": "845d51b04559301bda3e42db50fb98eea7c0a6b4b3129ff25c667b578ffd97c5",
@@ -1487,6 +1595,10 @@
     "hash": "1febb80eb1fbc598539b0e49384d11a472e1497fa3436ce4f7a51409fe7718a7",
     "doc_name": "uploaded:windows.md"
   },
+  "working-with-teams-and-security-levels.md": {
+    "hash": "aedb89371f0fab03f08ddcf4ae061e1a4171becc9de0199342ced19829614ab8",
+    "doc_name": "uploaded:working-with-teams-and-security-levels.md"
+  },
   "your-facebook-page-doesnt-show-in-the-dropdown-list.md": {
     "hash": "7eddbfd5b30142e4696c89ef60d57066f78b824776e9c9f31c1f4f6037cee215",
     "doc_name": "uploaded:your-facebook-page-doesnt-show-in-the-dropdown-list.md"
@@ -1495,120 +1607,8 @@
     "hash": "cd090f225907efc271d540129169c075f7cc7f786c4ebdc34483927da35dae92",
     "doc_name": "uploaded:your-templates.md"
   },
-  "edit-screen-what-does-each-option-do.md": {
-    "hash": "1cbbe11432b97a13645d8ede449ad9b91014a0db58b9dff9c640bac001326899",
-    "doc_name": "uploaded:edit-screen-what-does-each-option-do.md"
-  },
-  "get-started-with-optisigns-api.md": {
-    "hash": "d3d6eae1a32e597444f946ab47f65752d09b6af0339c75ed76270824969f1538",
-    "doc_name": "uploaded:get-started-with-optisigns-api.md"
-  },
-  "generate-manage-an-optisigns-api-key.md": {
-    "hash": "fdc9cbe5ff7eab7b39d7c620cfb2eaf0592a96b5d82a4224f9fda3727eb6cc23",
-    "doc_name": "uploaded:generate-manage-an-optisigns-api-key.md"
-  },
-  "get-a-new-pairing-code-for-your-screen.md": {
-    "hash": "fa038ada5083607cd111d81b5bb0d281e0f00e09e44252c57cf0548cd6f01591",
-    "doc_name": "uploaded:get-a-new-pairing-code-for-your-screen.md"
-  },
-  "advanced-security-managing-user-roles.md": {
-    "hash": "48dd598d66dbe0de2318f7aa95b5f23ae655a03af6b38b51379f64f3b6ed655e",
-    "doc_name": "uploaded:advanced-security-managing-user-roles.md"
-  },
-  "forgot-your-password-or-didnt-get-the-reset-email.md": {
-    "hash": "b6ca3bb76def2abd05755d41fc44bcaba401ae0e23b4f56c50a01667504ddd68",
-    "doc_name": "uploaded:forgot-your-password-or-didnt-get-the-reset-email.md"
-  },
-  "billing-changing-plans-or-screen-counts.md": {
-    "hash": "3be49a9ba55ee8e68eebe85693ee7570ea264f7fe4ddb730f1359f302dd3d9d3",
-    "doc_name": "uploaded:billing-changing-plans-or-screen-counts.md"
-  },
-  "creating-and-using-schedules-with-optisigns.md": {
-    "hash": "1fb872a5528855e3be7bf15ceeaccc0c5793517419c3914c97835dcb6b443851",
-    "doc_name": "uploaded:creating-and-using-schedules-with-optisigns.md"
-  },
-  "advanced-enforce-sso-login-for-your-account.md": {
-    "hash": "5cea9c09394f8ff7a28d17d22298d4353a4343d1577486844bdce0fcc9b3734e",
-    "doc_name": "uploaded:advanced-enforce-sso-login-for-your-account.md"
-  },
-  "device-management-and-mass-provisioning.md": {
-    "hash": "1611bc7b7ae77dcd20f5eb3f0b9299e37b2a834f713fc52e706f455be803e909",
-    "doc_name": "uploaded:device-management-and-mass-provisioning.md"
-  },
-  "how-to-contact-optisigns-support.md": {
-    "hash": "aab9de2c9d18daf39da1f4275063dfbd4c75fb6a7609726009714105f6013c97",
-    "doc_name": "uploaded:how-to-contact-optisigns-support.md"
-  },
-  "how-to-change-account-owners.md": {
-    "hash": "ca6f0409c9b7c2f855fa1e4cf068d4dd9789b816fdf82d3b94198368774f7935",
-    "doc_name": "uploaded:how-to-change-account-owners.md"
-  },
-  "move-screens-or-devices-from-one-account-to-another.md": {
-    "hash": "2c0eb1f57df7e91b705277bb164926ebfaf3efe7ba199c87dbb44d7f3d8ff320",
-    "doc_name": "uploaded:move-screens-or-devices-from-one-account-to-another.md"
-  },
-  "how-to-display-datadog-dashboards-on-optisigns.md": {
-    "hash": "1ea49b3d952e6fc8473d3aa1d75401429721f15c41bf675c2b1e1cb7ef2be482",
-    "doc_name": "uploaded:how-to-display-datadog-dashboards-on-optisigns.md"
-  },
-  "how-to-display-content-from-websites-that-require-a-login.md": {
-    "hash": "c72f275db835519d0d185c18cdbaf510646b6b6b856ce7276ef92f09842b9e09",
-    "doc_name": "uploaded:how-to-display-content-from-websites-that-require-a-login.md"
-  },
-  "mute-a-screen-or-change-its-volume.md": {
-    "hash": "62776dd858670bcdcbf495239efa144e05fb1f31bcb7aa9ebb873f51b3a7ada7",
-    "doc_name": "uploaded:mute-a-screen-or-change-its-volume.md"
-  },
-  "how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns.md": {
-    "hash": "d05d6d55a1f0a8bcd8eb24e57e72c4fba93df7b99d9b7404ff953e95ac698106",
-    "doc_name": "uploaded:how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns.md"
-  },
-  "optisigns-getting-started-guide.md": {
-    "hash": "2608c17190b81078dfa5b5ef15ef20b6dfd23f6d82a750f00e3f8a812673ba81",
-    "doc_name": "uploaded:optisigns-getting-started-guide.md"
-  },
-  "multi-users-invite-your-team-members-to-your-account.md": {
-    "hash": "8ac3bdde9911cc6ac333030803a31e23488ad227450faebb3259bb687f7340a7",
-    "doc_name": "uploaded:multi-users-invite-your-team-members-to-your-account.md"
-  },
-  "how-to-display-grafana-dashboards-on-optisigns.md": {
-    "hash": "e19f7d8836128ecc4bb748a91e89d945e65c86a079274c13ad6732901ed0e448",
-    "doc_name": "uploaded:how-to-display-grafana-dashboards-on-optisigns.md"
-  },
-  "optisigns-pro-player-advanced-features.md": {
-    "hash": "3cb221a4332b5702ef1c357786d1db7b2e968c4dfa1f2c491fb86c05c93db94c",
-    "doc_name": "uploaded:optisigns-pro-player-advanced-features.md"
-  },
-  "working-with-teams-and-security-levels.md": {
-    "hash": "aedb89371f0fab03f08ddcf4ae061e1a4171becc9de0199342ced19829614ab8",
-    "doc_name": "uploaded:working-with-teams-and-security-levels.md"
-  },
-  "optisigns-propromax-player-troubleshooting-guide.md": {
-    "hash": "a981bd1e4960c6090177c54f9fbcd976fb9c318a0f07e772575702ac785a0bc8",
-    "doc_name": "uploaded:optisigns-propromax-player-troubleshooting-guide.md"
-  },
   "what-do-i-get-with-an-optisigns-free-plan.md": {
-    "hash": "8c6f3b7f2d385ac66e5531987924b07ea247f4b133e5b0dae1a7eda03aef7ae1",
+    "hash": "b1911a47dbd31542f21b1c8793267e17ca545e1a7005c84c89a633d3cd3d92f5",
     "doc_name": "uploaded:what-do-i-get-with-an-optisigns-free-plan.md"
-  },
-  "set-up-add-or-unpair-a-screen.md": {
-    "hash": "28d8c867175444d4b7bd1d14c54dcd93b9f5a5e1840d059c91e082999d3fbcf1",
-    "doc_name": "uploaded:set-up-add-or-unpair-a-screen.md"
-  },
-  "optisigns-plans-and-pricing.md": {
-    "hash": "02e3744eb11900430d5c8eff567f9c0ca05b17591f73dedbf93c701da74a5fff",
-    "doc_name": "uploaded:optisigns-plans-and-pricing.md"
-  },
-  "optisigns-side-menu-options.md": {
-    "hash": "461ed4964482fe3148fc419f6427e35801f129eb51b8783016da5a7f6dd5b601",
-    "doc_name": "uploaded:optisigns-side-menu-options.md"
-  },
-  "remotely-control-and-command-optisigns-devices.md": {
-    "hash": "a7d464af4d29b704d550e26de146cc64e5c7affebd604007df39d266b9628fd3",
-    "doc_name": "uploaded:remotely-control-and-command-optisigns-devices.md"
-  },
-  "tagging-in-optisigns.md": {
-    "hash": "81e9a44f39533a9ba5ec0c8d5c2944f64e95dfbd73bf215e8c90b3af6c6935d0",
-    "doc_name": "uploaded:tagging-in-optisigns.md"
   }
 }
