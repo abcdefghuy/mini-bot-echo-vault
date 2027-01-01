@@ -179,6 +179,10 @@
     "hash": "dbde7e25e6e52054e4c9d02e4879f62911c4dd2cce8fd1deec9f91060068cb3b",
     "doc_name": "uploaded:connect-zoom-rooms-to-optisigns-digital-signage.md"
   },
+  "content-approval-with-revue.md": {
+    "hash": "c087cafbccb281f792b9b85dac79184229ccf3f95435924432d07276bedc0567",
+    "doc_name": "uploaded:content-approval-with-revue.md"
+  },
   "creating-and-using-schedules-with-optisigns.md": {
     "hash": "1fb872a5528855e3be7bf15ceeaccc0c5793517419c3914c97835dcb6b443851",
     "doc_name": "uploaded:creating-and-using-schedules-with-optisigns.md"
@@ -390,6 +394,10 @@
   "how-to-contact-optisigns-support.md": {
     "hash": "aab9de2c9d18daf39da1f4275063dfbd4c75fb6a7609726009714105f6013c97",
     "doc_name": "uploaded:how-to-contact-optisigns-support.md"
+  },
+  "how-to-control-and-schedule-playlist-items.md": {
+    "hash": "3081c159e6d0c718fe709b2ac4241f4abd9c9f564fc0364ff89d1d6ec47b82dd",
+    "doc_name": "uploaded:how-to-control-and-schedule-playlist-items.md"
   },
   "how-to-create-a-content-library-kiosk.md": {
     "hash": "4ee26d4073928ae7639d42a5fc1ee91eaf39e8cd54676a4b062c7d7ee4fcd184",
@@ -702,6 +710,10 @@
   "how-to-unpin-optisigns-app-on-your-managed-android-stick-player.md": {
     "hash": "596b926d54533e6f41ed062e0db9f7ba0bdf428b9e635e080ee36893f5778aef",
     "doc_name": "uploaded:how-to-unpin-optisigns-app-on-your-managed-android-stick-player.md"
+  },
+  "how-to-upload-manage-your-files-assets.md": {
+    "hash": "caec2d2d8afd1d018d8c0a65a2d19e8b7e39a4ba15c8855af6e1d45d9dd17dce",
+    "doc_name": "uploaded:how-to-upload-manage-your-files-assets.md"
   },
   "how-to-use-a-pdf-with-optisigns.md": {
     "hash": "d795a280ac50075171672d7b27d80d8e74a25159092df438371848e66073fde3",
@@ -1383,6 +1395,10 @@
     "hash": "76e3df007d99adf18ed1ea96de37e7da63f975a53194bec97b6329883b151903",
     "doc_name": "uploaded:proplayer.md"
   },
+  "push-contents-to-your-screens.md": {
+    "hash": "df48fd4e1a035e58fe3d53e63c845223f6cbe5efc4a633c543c2aee06d7bd77c",
+    "doc_name": "uploaded:push-contents-to-your-screens.md"
+  },
   "raspberry-pi.md": {
     "hash": "a18a7178edfea854233203bcac4566aea7b0fd2e6f3062e2ea111dd29ddacc26",
     "doc_name": "uploaded:raspberry-pi.md"
@@ -1390,10 +1406,6 @@
   "refer-earn-optisigns-referral-program.md": {
     "hash": "a7f6916106f00cc4b919facf97404edd559771377a71564a46c25fc24ca83235",
     "doc_name": "uploaded:refer-earn-optisigns-referral-program.md"
-  },
-  "remotely-control-and-command-optisigns-devices.md": {
-    "hash": "a7d464af4d29b704d550e26de146cc64e5c7affebd604007df39d266b9628fd3",
-    "doc_name": "uploaded:remotely-control-and-command-optisigns-devices.md"
   },
   "resolve-autostart-issues-on-your-android-tv-devices.md": {
     "hash": "c57abd6315dd321817ee2c858ee1ddc656976ac1631b2244de1f37ed54be92a1",
@@ -1599,20 +1611,8 @@
     "hash": "cd090f225907efc271d540129169c075f7cc7f786c4ebdc34483927da35dae92",
     "doc_name": "uploaded:your-templates.md"
   },
-  "content-approval-with-revue.md": {
-    "hash": "c087cafbccb281f792b9b85dac79184229ccf3f95435924432d07276bedc0567",
-    "doc_name": "uploaded:content-approval-with-revue.md"
-  },
-  "how-to-control-and-schedule-playlist-items.md": {
-    "hash": "3081c159e6d0c718fe709b2ac4241f4abd9c9f564fc0364ff89d1d6ec47b82dd",
-    "doc_name": "uploaded:how-to-control-and-schedule-playlist-items.md"
-  },
-  "push-contents-to-your-screens.md": {
-    "hash": "df48fd4e1a035e58fe3d53e63c845223f6cbe5efc4a633c543c2aee06d7bd77c",
-    "doc_name": "uploaded:push-contents-to-your-screens.md"
-  },
-  "how-to-upload-manage-your-files-assets.md": {
-    "hash": "caec2d2d8afd1d018d8c0a65a2d19e8b7e39a4ba15c8855af6e1d45d9dd17dce",
-    "doc_name": "uploaded:how-to-upload-manage-your-files-assets.md"
+  "remotely-control-and-command-optisigns-devices.md": {
+    "hash": "11a85bb58aa530ca128be3296b854f5b9aa3172b43bdbb840ded8ae904a38596",
+    "doc_name": "uploaded:remotely-control-and-command-optisigns-devices.md"
   }
 }
