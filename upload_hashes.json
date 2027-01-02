@@ -1407,6 +1407,10 @@
     "hash": "a7f6916106f00cc4b919facf97404edd559771377a71564a46c25fc24ca83235",
     "doc_name": "uploaded:refer-earn-optisigns-referral-program.md"
   },
+  "remotely-control-and-command-optisigns-devices.md": {
+    "hash": "11a85bb58aa530ca128be3296b854f5b9aa3172b43bdbb840ded8ae904a38596",
+    "doc_name": "uploaded:remotely-control-and-command-optisigns-devices.md"
+  },
   "resolve-autostart-issues-on-your-android-tv-devices.md": {
     "hash": "c57abd6315dd321817ee2c858ee1ddc656976ac1631b2244de1f37ed54be92a1",
     "doc_name": "uploaded:resolve-autostart-issues-on-your-android-tv-devices.md"
@@ -1610,9 +1614,5 @@
   "your-templates.md": {
     "hash": "cd090f225907efc271d540129169c075f7cc7f786c4ebdc34483927da35dae92",
     "doc_name": "uploaded:your-templates.md"
-  },
-  "remotely-control-and-command-optisigns-devices.md": {
-    "hash": "11a85bb58aa530ca128be3296b854f5b9aa3172b43bdbb840ded8ae904a38596",
-    "doc_name": "uploaded:remotely-control-and-command-optisigns-devices.md"
   }
 }
